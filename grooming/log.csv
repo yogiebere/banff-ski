@@ -1250,6 +1250,145 @@ date,weekday,resort,run,map_names,difficulty,area,pod,guessed,open,groomed,groom
 2026-11-30,Mon,sunshine,Wolverine Liftline,Wolverine Liftline,black,Goat's Eye Mountain,Wolverine,never,N,N,N,,1,2026-11-30T10:25:00-06:00,0.4,0.4,,,resort,16.0,24,,0.0,3
 2026-11-30,Mon,sunshine,World Cup Downhill,World Cup Downhill,blue,Lookout Mountain,Great Divide,always,N,N,N,,1,2026-11-30T10:25:00-06:00,0.4,0.4,,,resort,16.0,24,,0.0,3
 2026-11-30,Mon,sunshine,Yellowhead North,(no line on the map),blue,Lookout Mountain,,,N,N,N,,1,2026-11-30T10:25:00-06:00,0.4,0.4,,,resort,16.0,24,,0.0,3
+2026-12-02,Wed,sunshine,Afterburner,Afterburner,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Angel Flight,Angel Flight,black,Lookout Mountain,Angel,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Angel Gully,Angel Gully,green,Mount Standish,Great Divide,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Assiniboine Trail,Assiniboine Trail,green,Lookout Mountain,Angel,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,B-Line,(no line on the map),blue,Goat's Eye Mountain,,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Banff Ave,Banff Avenue,green,Goat's Eye Mountain,Wolverine,always,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Barners,Barners,blue,Lookout Mountain,Gondola to base,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Big Angel,Big Angel,black,Lookout Mountain,Angel,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Big Bunkers,Big Bunkers,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Birdcage,Birdcage,black,Mount Standish,Wawa,rotational,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Bluebell,Bluebell,blue,Goat's Eye Mountain,Wolverine,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Borderline,Borderline,green,Mount Standish,Standish,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Boundary Bowl,Boundry Bowl,black,Lookout Mountain,Angel,rarely,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Boutry's Bowl,Bounty's Bowl,blue,Lookout Mountain,Strawberry,,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Bronze Ecstasy,Ecstasy,blue,Lookout Mountain,Teepee Town,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Bunkers,Bunkers,blue,Mount Standish,Standish,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Bushwackers,Bushwackers,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Bye Bye Bowl,Bye Bye Bowl,black,Lookout Mountain,Great Divide,rarely,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Cayuse Creek,Cayuse Creek,green,Goat's Eye Mountain,Gondola to base,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Cherub,Cherub,blue,Lookout Mountain,Angel,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Chicken,Chicken,blue,Goat's Eye Mountain,Goat's Eye,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Christmas Tree,Christmas Trees,blue,Goat's Eye Mountain,Wolverine,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Cleavage,Cleavage,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Corral Cut-off,Corral Cut-off,green,Goat's Eye Mountain,Wawa,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Cottontail,Cottontail,green,Goat's Eye Mountain,Jackrabbit,,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Creek Run,Creek Run,green,Mount Standish,Standish,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Delirium Dive,Delirium,double,Lookout Mountain,Freeride zones,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Dirty Little Corner,Dirty Little Corner,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Divide Terrain Park,Rockstar Terrain Park,black,Lookout Mountain,Terrain parks,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Donkey's Tail,Donkey's Tail,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Eagle,Eagle,blue,Goat's Eye Mountain,Goat's Eye,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Eagle Creek,Eagle Creek,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Eagle Glades,Eagle Glades,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Ewe First,Ewe First,black,Goat's Eye Mountain,Goat's Eye,rarely,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Fall Line,Fall Line,black,Goat's Eye Mountain,Goat's Eye,rotational,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Farside,Farside,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Fire Weed,Fireweed,black,Goat's Eye Mountain,Jackrabbit,rotational,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Forget Me Not,Forget-Me-Not,green,Goat's Eye Mountain,Wolverine,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Freefall,Freefall,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Garbage Chutes,Garbage Chutes,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Gladerunner,Glade Runner,black,Goat's Eye Mountain,Goat's Eye,rotational,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Goat Chicken Glade,Goatchicken Glade,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Goat Chicken Gully,Goat Chicken Gully,black,Goat's Eye Mountain,Wolverine,rotational,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Goat Sucker Glade,Goatsucker Glade,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Goat's Head Soup,Goat's Head Soup,black,Goat's Eye Mountain,Goat's Eye,rarely,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Gold Ecstasy,Ecstasy,black,Lookout Mountain,Teepee Town,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Green Run,Green Run,green,Lookout Mountain,Angel,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Grizzly,Grizzly,green,Lookout Mountain,Angel,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Grizzly Terrain Park,Grizzly XL Terrain Park,double,Lookout Mountain,Terrain parks,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Headwall,Headwall,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Hell's Kitchen,Hell's Kitchen,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Highway One,Highway One,blue,Lookout Mountain,Strawberry,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Horto's Revenge,Horto's Revenge,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Jackrabbit,Jackrabbit,black,Goat's Eye Mountain,Jackrabbit,rotational,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Jerry's Run,Jerry's Run,black,Mount Standish,Standish,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Juniper,Juniper,green,Goat's Eye Mountain,Wolverine,,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Kid's Play,Kid's Play,green,Goat's Eye Mountain,Wolverine,,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Kid's Play Terrain Park,Kid's Play,green,Goat's Eye Mountain,Wolverine,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Larch Glade,Larch Glade,green,Goat's Eye Mountain,Jackrabbit,,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Laryx,Laryx,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Little Angel,Little Angel,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Little Bunkers,Little Bunkers,blue,Mount Standish,Standish,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Lower Canyon,Lower Canyon,blue,Goat's Eye Mountain,Gondola to base,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Meadow Park,Meadow Park,green,Mount Standish,Wawa,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Middle Canyon,Middle Canyon,black,Goat's Eye Mountain,Gondola to base,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Miss Gratz,Miss Gratz,green,Goat's Eye Mountain,Jackrabbit,,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Mitey Mite Learning Area,(no line on the map),green,Mount Standish,,,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Mother In Law,Mother-In-Law,black,Goat's Eye Mountain,Goat's Eye,rarely,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,N. Pocket,North Pocket,black,Lookout Mountain,Angel,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,North Divide,North Divide,black,Lookout Mountain,Great Divide,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,OS Pitch,OS Pitch,black,Lookout Mountain,Angel,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Old T-Bar,Old T-Bar,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Packers,Packers,green,Lookout Mountain,Gondola to base,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Paris Basin,Paris,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Paris One,Paris One,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Paris Two,Paris Two,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Pilgrims,Pilgrims,green,Lookout Mountain,Gondola to base,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Piste Noir,Piste Noir,black,Lookout Mountain,Angel,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Powerline,Power Line,green,Goat's Eye Mountain,Gondola to base,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Prune Pickers Pass,Prune Pickers Pass,green,Mount Standish,Standish,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Raptor,Raptor,blue,Goat's Eye Mountain,Goat's Eye,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Red 90,Red 90,blue,Lookout Mountain,Angel,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Renegade,Renegade,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Rock Isle Road,Rock Isle Road,green,Mount Standish,Strawberry,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Rock Ledges,Rock Ledges,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Roller Coaster,Roller Coaster,blue,Goat's Eye Mountain,Wolverine,rarely,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Rolling Thunder,Rolling Thunder,black,Goat's Eye Mountain,Goat's Eye,rotational,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,S. Pocket,South Pocket,black,Lookout Mountain,Angel,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Sasquatch,Sasquatch,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Scapegoat,Scapegoat,blue,Goat's Eye Mountain,Goat's Eye,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Schoolmarm,Schoolmarm,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Sergie's Shortcut,Sergie's Shortcut,blue,Goat's Eye Mountain,Wolverine,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Shaken Not Stirred,Shaken Not Stirred,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Short and Sweet,Short & Sweet,blue,Goat's Eye Mountain,Jackrabbit,always,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Showboat,(no line on the map),black,Mount Standish,,,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Sidewall,Sidewall,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Silver Ecstasy,Ecstasy,black,Lookout Mountain,Teepee Town,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Sky Dive,Sky Dive,black,Goat's Eye Mountain,Goat's Eye,rotational,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Slush Cup,Slush Cup,green,Lookout Mountain,Gondola to base,,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Snowsnake,Snowsnake,blue,Mount Standish,Strawberry,,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,South 205,South 205,black,Lookout Mountain,Angel,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,South Divide,South Divide,blue,Lookout Mountain,Great Divide,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Springhill,Springhill,green,Mount Standish,Strawberry,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Springhill Terrain Park,(no line on the map),blue,Lookout Mountain,,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Stampede,Stampede,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Stampeders Way,Stampeders Way,blue,Goat's Eye Mountain,Goat's Eye,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Standish,Standish,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Standish Face,Standish Face,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Star Trek,Star Trek,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Strawberry Face,Strawberry Face,blue,Mount Standish,Strawberry,,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Strawberry Surprise,Strawberry Surprise,blue,Mount Standish,Strawberry,rarely,Y,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Strawberry Terrain Park,(no line on the map),blue,Mount Standish,,,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Sunshine Coast,Sunshine Coast,blue,Goat's Eye Mountain,Goat's Eye,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Supermodel,Super Model,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,TP Main Chutes,Teepee Main Chutes,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Teepee Town Liftline,Teepee Town Liftline,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,The Big Woody,The Big Woody,black,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,The Dell Valley,The Dell Valley,green,Mount Standish,Strawberry,,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,The Shoulder,The Shoulder,black,Lookout Mountain,Teepee Town,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,The Waterfall,The Waterfall,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,The Yellowhead,(no line on the map),green,Lookout Mountain,,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Think Again,Think Again,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Tilton Trail,Tilton Trail,blue,Mount Standish,Gondola to base,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Tin Can Alley,Tin Can Alley,blue,Mount Standish,Wawa,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Tin Can Trees,Tin Can Trees,black,Mount Standish,Wawa,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Tiny Tigers Learning Area,(no line on the map),green,Mount Standish,,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Tower 30,Tower 30,black,Goat's Eye Mountain,Wolverine,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Trapper's Trail,Trappers,black,Goat's Eye Mountain,Wolverine,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Upper Canyon,Upper Canyon,blue,Goat's Eye Mountain,Jackrabbit,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Viking Ridge,Viking Ridge,black,Lookout Mountain,Angel,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Virgins,Virgins,black,Mount Standish,Standish,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Wawa Bowl,Wawa Bowl,blue,Mount Standish,Wawa,often,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Wild West,(no line on the map),double,Goat's Eye Mountain,,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Wildfire,Wildfire,blue,Goat's Eye Mountain,Goat's Eye,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Wildside,Wildslide,double,Goat's Eye Mountain,Goat's Eye,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Wolverine,Wolverine,blue,Goat's Eye Mountain,Wolverine,rotational,Y,Y,Y,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Wolverine Liftline,Wolverine Liftline,black,Goat's Eye Mountain,Wolverine,never,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,World Cup Downhill,World Cup Downhill,blue,Lookout Mountain,Great Divide,always,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
+2026-12-02,Wed,sunshine,Yellowhead North,(no line on the map),blue,Lookout Mountain,,,N,N,N,,1,2026-12-02T05:13:00-06:00,1.6,3.5,,,resort,21.0,19,,0.0,0
 2026-11-15,Sun,louise,2/3 Shoulder,Two Thirds Shoulder,black,Back Bowls,Paradise,never,N,N,NNNNNNNNN,,9,2026-11-15T17:04:05-06:00,0.0,0.0,0.0,,resort,9.0,36,,,
 2026-11-15,Sun,louise,30 Goats,30 Goats,blue,Larch,Larch,never,N,N,NNNNNNNNN,,9,2026-11-15T17:04:05-06:00,0.0,0.0,0.0,,resort,9.0,36,,,
 2026-11-15,Sun,louise,4/5 Shoulder,4/5 Shoulder,black,Back Bowls,Paradise,never,N,N,NNNNNNNNN,,9,2026-11-15T17:04:05-06:00,0.0,0.0,0.0,,resort,9.0,36,,,
@@ -2618,6 +2757,177 @@ date,weekday,resort,run,map_names,difficulty,area,pod,guessed,open,groomed,groom
 2026-11-30,Mon,louise,Wolverine,Wolverine,blue,Larch,Larch,never,N,N,N,,1,2026-11-30T11:03:49Z,0.0,0.0,0.0,,resort,11.0,19,,0.0,6
 2026-11-30,Mon,louise,Wounded Knee,Wounded Knee,double,Back Bowls,Paradise,never,N,N,N,,1,2026-11-30T11:03:49Z,0.0,0.0,0.0,,resort,11.0,19,,0.0,6
 2026-11-30,Mon,louise,Wrong Turn,Wrong Turn,blue,Front Side,Glacier,,N,N,N,,1,2026-11-30T11:03:49Z,0.0,0.0,0.0,,resort,11.0,19,,0.0,6
+2026-12-02,Wed,louise,2/3 Shoulder,Two Thirds Shoulder,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,30 Goats,30 Goats,blue,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,4/5 Shoulder,4/5 Shoulder,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,A Gully,A Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Alley,Alley,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,B Gully,B Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Bald Eagle,Bald Eagle,green,Front Side,Glacier,always,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Bearberry,Bearberry,blue,Front Side,Juniper,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Big 7,Big 7,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Blueberry,Blueberry,blue,Front Side,Juniper,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Bobcat,Bobcat,black,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Boomerang,Boomerang,blue,Back Bowls,Whitehorn,rarely,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Boundary Bowl,Boundary Bowl,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Brown Cow,Brown Cow,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Brown Cow 1st,Brown Cow 1st,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Brown Cow Main,Brown Cow Main,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Buffaloberry,Buffaloberry,blue,Front Side,Juniper,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Bunchberry,Bunchberry,blue,Front Side,Juniper,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,C Gully,C Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Cameron's Way,Cameron's Way,blue,Front Side,Glacier,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Charlie's Choice,Charlie's Choice,blue,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Corridor,Corridor,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Couloir,Couloir,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Cowboy,Cowboy,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Crow Bowl,Crow Bowl,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,D Gully,D Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Deer Run,Deer Run,green,Front Side,Grizzly Gondola,always,Y,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Doughnut Plains,166 Doughnut Plains,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Drop Out,Drop Out,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,E Gully,E Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,E.R. 3,E.R. 3,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,E.R. 6,E.R. 6,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Eagle Flight,Eagles Flight,black,Front Side,Grizzly Gondola,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Eagle Meadows,Eagle Meadows,green,Front Side,Grizzly Gondola,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Eagle Poma,Eagle Poma,black,Front Side,Grizzly Gondola,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Eagle Trees,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Eagle's Beak,Eagles Beak,black,Front Side,Grizzly Gondola,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,East Bowl,East Bowl,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,East Bowl Trees,(no line on the map),black,Back Bowls,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Easy Street,Easy Street,green,Front Side,Juniper,always,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Egress,Egress,black,West Bowl,West Bowl,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Enchanted Forest,Enchanted Forest,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Exhibition,Exhibition,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Exhibition Trees,Exhibition Trees,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,F Gully,F Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Fenceline Gully,Fenceline Gully,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Flight Chutes 1,Flight Chutes 1,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Flight Chutes 2,Flight Chutes 2,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Flight Chutes 3,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Flight Chutes 4,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Flight Chutes Cat Track,Flight Chutes Cat Track,black,Front Side,Top of the World,rarely,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Fossil,Fossil,blue,Richardson's Ridge,Richardson's Ridge,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Fourth Gate,Forth Gate,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Free Spirit,Free Spirit,black,West Bowl,Glacier,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,G Gully,G Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ghostly Gully,Ghostly Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Grizzly Bowl,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Grizzly Gully,(no line on the map),blue,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,H Gully,H Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Headwall,Headwall,black,Front Side,Summit front,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Headwall Bowl,Headwall Bowl,black,Front Side,Summit front,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Helen's,Helen's,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Hell's Kitchen,(no line on the map),black,Back Bowls,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Home Run,Home Run,blue,Front Side,Top of the World,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Home Run Chutes,Home Run Chutes,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Hour Glass,Hour Glass,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,I Gully,I Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Instructors Bowl,Instructor's Bowl,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Instructors Gully,Instructor's Gully,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Jackpot,Jackpot,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Jerry's Jungle,Jerry's Jungle,green,Front Side,Glacier,rarely,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Juniper,Juniper,blue,Front Side,Glacier,always,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Juniper Jungle,Juniper Jungle,blue,Front Side,Juniper,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Kernahan's,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Kiddie's Corner,Kiddies' Corner,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lake Lindsey Way,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lake Pitch,Lake Pitch,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Larch,Larch,blue,Larch,Larch,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Larch Poma,Larch Poma,blue,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lily Pads,(no line on the map),double,Back Bowls,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lipalian Chutes,Lipalian Chutes,black,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Little Pipestone,Little Pipestone,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lookout,Lookout,green,Larch,Larch,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lookout Chutes,Lookout Chutes,double,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lower 5,Lower 5,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lower Flight,Lower Flight,blue,Front Side,Glacier,,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lower Grouse,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lowest Meadowlark,Lower Meadowlark,black,Front Side,Juniper,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Lynx,Lynx,black,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Maintenance Gully,Maitenance Gully,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Marmot,Marmot,green,Larch,Larch,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Maverick,Maverick,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Meadowlark,Meadowlark,black,Front Side,Grizzly Gondola,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Men's Downhill,Men's Downhill,black,Front Side,Glacier,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Merlin,Merlin,blue,Richardson's Ridge,Richardson's Ridge,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Middle Limits,Middle Limits,black,Front Side,Summit front,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Mirkwood,(no line on the map),black,Front Side,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,North Cornice,North Cornice,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Old Ptarmigan,Old Ptarmigan,blue,Back Bowls,Ptarmigan,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Oly Slides East,Oly Slides East,black,West Bowl,Glacier,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Oly Slides West,Oly Slides West,black,West Bowl,Glacier,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Outback,Outback,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Outer Limits,Outer Limits,black,Front Side,Summit front,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Paradise Bowl,Paradise Bowl,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Paradise Cornice,Paradise Cornice,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Peyto's Pitch,Peyto's Pitch,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Pika,Pika,green,Front Side,Ptarmigan,often,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Pika Trees,Pika Trees,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Pikaboo,(no line on the map),blue,Back Bowls,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Pinecone Way,Pine Cone Way,green,Front Side,Glacier,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Pipestone Ridge,Pipestone Ridge,black,West Bowl,West Bowl,rarely,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Powder Pockets,Powder Pockets,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Prunepickers,(no line on the map),green,Larch,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ptarmigan,Ptarmigan,black,Back Bowls,Ptarmigan,rotational,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ptarmigan Cat Track,"""007"" Ptarmigan Cat Track",black,Back Bowls,Ptarmigan,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ptarmigan Chute 1,Ptarmigan Chute 1,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ptarmigan Chute 2,Ptarmigan Chute 2,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ptarmigan Chute 3,Ptarmigan Chute 3,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ptarmigan Glades,Ptarmigan Glades,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Race Pitch,Race Pitch,blue,Front Side,Grizzly Gondola,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Raven,Raven,black,Back Bowls,Ptarmigan,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Read's Way,Reads' Way,black,Back Bowls,Paradise,rarely,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Redoubt,Redoubt,blue,Richardson's Ridge,Richardson's Ridge,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ridge Run,Ridge Run,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Rock Garden,Rock Garden,blue,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Rodney's Ridge,Rodney's Ridge,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Saddleback,(no line on the map),green,Back Bowls,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Saddleback Bowl,(no line on the map),blue,Back Bowls,,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Second Gate,Second Gate,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Shoulder Roll,Shoulder Roll,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ski Out,Ski Out,green,Larch,Larch,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Skoki,Skoki,green,Richardson's Ridge,Richardson's Ridge,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Skyline,Skyline,blue,Front Side,Summit front,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Split Rock,Split Rock,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Steep & Flat,Steep & Flat,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Sunny Side,Sunny Side,green,Front Side,Juniper,always,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Sunset,Sunset,blue,Front Side,Summit front,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Sunset Gully,Sunset Gully,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Sunset Pocket,Sunset Pocket,black,Front Side,Summit front,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Sunset Terrace,Sunset Terrace,green,Front Side,Top of the World,always,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Swede's,Swede's,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Temple,Temple,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Ten Peaks,Ten Peaks,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,The Beast,The Beast,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,The Heart,The Heart,black,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Third Gate,Third Gate,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Tickety Chutes,Tickety Chute,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Tight Turn,Tight Turn,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Tower 12,Tower 12,double,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,UNC,UNC,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Upper Alley,Alley,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Upper Boomerang,Upper Boomerang,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Upper Grouse,Upper Grouse,black,Front Side,Grizzly Gondola,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Upper Juniper,Upper Juniper,blue,Front Side,Glacier,always,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Upper Meadowlark,Upper Meadowlark,black,Front Side,Grizzly Gondola,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Upper Wiwaxy,Upper Wiwaxy,green,Front Side,Glacier,always,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Upshoots,Upshoots,black,Front Side,Top of the World,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Vermillion,Vermillion,blue,Richardson's Ridge,Richardson's Ridge,often,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Vertical Cornice,Vertical Cornice,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Wapta,Wapta,black,Front Side,Grizzly Gondola,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Warden's Run,Warden's Run,green,Back Bowls,Paradise,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,West Bowl,West Bowl,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,West Bowl Gully,West Bowl Gully,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,White Rabbit,White Rabbit,black,West Bowl,West Bowl,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Whitehorn 1,Whitehorn 1,black,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Whitehorn Cat Track,Whitehorn Cat Track,green,Front Side,Glacier,often,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Wild Gully,Wild Gully,double,Back Bowls,Whitehorn,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Wiwaxy,Wiwaxy,green,Front Side,Glacier,always,Y,Y,Y,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Wolverine,Wolverine,blue,Larch,Larch,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Wounded Knee,Wounded Knee,double,Back Bowls,Paradise,never,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
+2026-12-02,Wed,louise,Wrong Turn,Wrong Turn,blue,Front Side,Glacier,,N,N,N,,1,2026-12-02T11:25:59Z,0.4,0.8,4.3,,resort,13.0,25,,0.0,8
 2026-11-22,Sun,crystal,A-Basin,(no line on the map),very difficult,South,,,N,N,NNN,N,3,2026-11-11T09:52:26-0800,0.0,0.0,0.0,0.0,resort,0.0,21,2,0.2,
 2026-11-22,Sun,crystal,After Burn,Afterburn,blue,Lower Mountain,Forest Queen,often,N,N,NNN,N,3,2026-11-11T09:52:26-0800,0.0,0.0,0.0,0.0,resort,0.0,21,2,0.2,
 2026-11-22,Sun,crystal,Bear Pits,Bear Pits,very difficult,High Campbell,High Campbell,never,N,N,NNN,N,3,2026-11-11T09:52:26-0800,0.0,0.0,0.0,0.0,resort,0.0,21,2,0.2,
@@ -4024,6 +4334,85 @@ date,weekday,resort,run,map_names,difficulty,area,pod,guessed,open,groomed,groom
 2026-11-30,Mon,norquay,Widowmaker,,black,North American Chair,,,N,N,N,,1,"Monday, November 30",0.0,1.2,,,resort,13.0,25,,0.0,
 2026-11-30,Mon,norquay,Wiegele's,,blue,Mystic Chair,,,N,N,N,,1,"Monday, November 30",0.0,1.2,,,resort,13.0,25,,0.0,
 2026-11-30,Mon,norquay,Zoomer,,green,Cascade Chair,,,Y,Y,Y,,1,"Monday, November 30",0.0,1.2,,,resort,13.0,25,,0.0,
+2026-12-02,Wed,norquay,40 Mile Gully,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Abracadabra lower,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Abracadabra pitch,,blue,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Artillery Chutes,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Asteroid's,,black,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Banshee Glades,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Big Line,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Black Magic,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Boundary Bowl,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Boundary Line,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Bruno's Gully,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Cascade,,green,Cascade Chair,,,Y,Y,Y,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Cascade Connector,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Constellation,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Corvids,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Crazy Canuck,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Crosby's Run,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Crossroads,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Deerfoot Trail,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Easy Out,,green,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Edge Hunter,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Elves' Alley,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Enchanted Forest,,green,Cascade Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Express Way,,green,Cascade Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,FM 2,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Giver Grandi,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Goat Chutes,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Gun Run,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Henderson's Turn,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Hideaway,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Horse Trail,,green,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Kapoof,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Knight Flight,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,LPE,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Last Chance,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Last Chance (Mystic Chair),,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Lower Robs Run,,blue,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Memorial Bowl,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Memorial Cliffs,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Milky Way,,green,Cascade Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Monod's Legacy,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Mystic Trail,,green,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Norquay 100 Glades,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Norquay 90 Glades,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Norquay Gully,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,North American,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Phantom,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Pristov's Tale,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Rays Run,,blue,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Red Line,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Robinson's Return,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Robs Run,,black,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Roger's Shot,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Rudy's Alley,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,S-Spine,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Scooter,,green,Cascade Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Sheep Chutes,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Shooting star,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Silver Legacy,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Slow Dance,,green,Rundle Carpet,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Spirit Sneak,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Spirit traverse,,green,Spirit Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Steel Pipes,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Stoney Trail,,green,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Sun Chutes,,black,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Sundance,,green,Sundance Carpet,,,Y,Y,Y,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Sunny Side,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,T10 Pitch,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,The Big Easy,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,The Chute,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,The Lone Pine,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Toni's Trees,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Tunnel Traverse,,blue,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Turbulence,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Valley of 10,,green,Cascade Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Waterfall,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Widowmaker,,black,North American Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Wiegele's,,blue,Mystic Chair,,,N,N,N,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
+2026-12-02,Wed,norquay,Zoomer,,green,Cascade Chair,,,Y,Y,Y,,1,"Wednesday, December 2",0.0,0.8,,,resort,13.0,24,,0.0,
 2026-11-22,Sun,copper,17 Glade,,black,Center,,,N,N,NN,N,2,2026-11-22 05:02:06,0.0,2.0,6.0,,resort,18.0,13,3,0.0,0
 2026-11-22,Sun,copper,Alicante,,black,Copper Bowl,,,N,N,NN,N,2,2026-11-22 05:02:06,0.0,2.0,6.0,,resort,18.0,13,3,0.0,0
 2026-11-22,Sun,copper,American Flyer,,blue,Center,,,N,N,NN,N,2,2026-11-22 05:02:06,0.0,2.0,6.0,,resort,18.0,13,3,0.0,0
