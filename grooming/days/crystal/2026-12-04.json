@@ -58,6 +58,67 @@
     "rain_24h_mm": 0.0
    },
    "snotel": null
+  },
+  {
+   "fetched_at": "2026-12-04T22:08:10Z",
+   "local_time": "2026-12-04T14:08:10-08:00",
+   "date": "2026-12-04",
+   "report_time": "2026-12-04T08:10:12-0800",
+   "ok": true,
+   "errors": [],
+   "sources": [
+    {
+     "source": "mtnfeed-config",
+     "url": "https://v4.mtnfeed.com/resorts/crystal-mountain.json",
+     "http_status": 200,
+     "bytes": 5078,
+     "sha256": "df8018f33ea3bc3388b489078ecfba78a3d43dc75f070b5eaa53345e3476ac4a",
+     "error": null
+    },
+    {
+     "source": "mtnpowder-feed",
+     "url": "https://mtnpowder.com/feed/v3.json?bearer_token=YUKps_bg1dtxd5ZM-ekRrkUD08tntV6XEJYssuGhWEQ&resortId%5B%5D=80",
+     "http_status": 200,
+     "bytes": 80762,
+     "sha256": "92fa6e9476e4a41f153fc991b5e8b653de68d6ac5543a6a26b2cb1d5bed1bba5",
+     "error": null
+    },
+    {
+     "source": "open-meteo",
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=46.9353&longitude=-121.4746&elevation=1676&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
+     "http_status": 200,
+     "bytes": 19276,
+     "sha256": "7b8fffff18518344ff1c893054a29eb4b5dbd8880811d2bad621e96dbf4fa482",
+     "error": null
+    }
+   ],
+   "snow": {
+    "overnight_cm": 0,
+    "new_24h_cm": 0,
+    "new_48h_cm": 0,
+    "new_72h_cm": 0,
+    "new_7d_cm": 0,
+    "base_cm": 58,
+    "temp_c": 1
+   },
+   "model": {
+    "temp_c": -1.9,
+    "tmin_24h_c": -3.9,
+    "tmax_24h_c": -1.1,
+    "snow_24h_cm": 0.3,
+    "snow_48h_cm": 4.4,
+    "snow_72h_cm": 4.4,
+    "snow_7d_cm": 26.7,
+    "hours_above_0_24h": 0,
+    "rain_24h_mm": 0.0
+   },
+   "snotel": {
+    "station": "642:WA:SNTL",
+    "date": "2026-12-03",
+    "depth_in": 33,
+    "swe_in": 9.0,
+    "depth_change_in": 5
+   }
   }
  ],
  "runs": {
@@ -65,12 +126,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:00Z",
     "2026-10-27T23:19:00Z"
    ]
   },
@@ -78,12 +142,15 @@
    "difficulty": "black",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:14Z",
     "2026-10-27T23:19:14Z"
    ]
   },
@@ -91,12 +158,15 @@
    "difficulty": "green",
    "area": "Lower Mountain",
    "status": [
-    "closed"
+    "closed",
+    "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-28T15:20:27Z",
     "2026-11-28T15:20:27Z"
    ]
   },
@@ -104,12 +174,15 @@
    "difficulty": "green",
    "area": "Lower Mountain",
    "status": [
-    "closed"
+    "closed",
+    "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-28T15:20:23Z",
     "2026-11-28T15:20:23Z"
    ]
   },
@@ -117,12 +190,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:27Z",
     "2026-10-27T23:19:27Z"
    ]
   },
@@ -130,12 +206,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:11Z",
     "2026-10-27T23:19:11Z"
    ]
   },
@@ -143,12 +222,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:30Z",
     "2026-10-27T23:19:30Z"
    ]
   },
@@ -156,12 +238,15 @@
    "difficulty": "green",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:07Z",
     "2026-10-27T23:19:07Z"
    ]
   },
@@ -169,12 +254,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:34Z",
     "2026-10-27T23:19:34Z"
    ]
   },
@@ -182,12 +270,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:37Z",
     "2026-10-27T23:19:37Z"
    ]
   },
@@ -195,12 +286,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:29Z",
     "2026-10-27T23:19:29Z"
    ]
   },
@@ -208,12 +302,15 @@
    "difficulty": "green",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:32Z",
     "2026-10-27T23:19:32Z"
    ]
   },
@@ -221,12 +318,15 @@
    "difficulty": "green",
    "area": "Lower Mountain",
    "status": [
-    "closed"
+    "closed",
+    "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-28T15:20:41Z",
     "2026-11-28T15:20:41Z"
    ]
   },
@@ -234,12 +334,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:18Z",
     "2026-10-27T23:19:18Z"
    ]
   },
@@ -247,12 +350,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:05Z",
     "2026-10-27T23:19:05Z"
    ]
   },
@@ -260,12 +366,15 @@
    "difficulty": "green",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:24Z",
     "2026-10-27T23:19:24Z"
    ]
   },
@@ -273,12 +382,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:19Z",
     "2026-10-27T23:19:19Z"
    ]
   },
@@ -286,12 +398,15 @@
    "difficulty": "green",
    "area": "Lower Mountain",
    "status": [
-    "closed"
+    "closed",
+    "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-28T15:20:46Z",
     "2026-11-28T15:20:46Z"
    ]
   },
@@ -299,12 +414,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:21Z",
     "2026-10-27T23:19:21Z"
    ]
   },
@@ -312,12 +430,15 @@
    "difficulty": "blue",
    "area": "Lower Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:19:16Z",
     "2026-10-27T23:19:16Z"
    ]
   },
@@ -325,12 +446,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:43Z",
     "2026-10-27T23:21:43Z"
    ]
   },
@@ -338,12 +462,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:46Z",
     "2026-10-27T23:21:46Z"
    ]
   },
@@ -351,12 +478,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:49Z",
     "2026-10-27T23:21:49Z"
    ]
   },
@@ -364,12 +494,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:51Z",
     "2026-10-27T23:21:51Z"
    ]
   },
@@ -377,12 +510,15 @@
    "difficulty": "very difficult",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:53Z",
     "2026-10-27T23:21:53Z"
    ]
   },
@@ -390,12 +526,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:54Z",
     "2026-10-27T23:21:54Z"
    ]
   },
@@ -403,12 +542,15 @@
    "difficulty": "very difficult",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:56Z",
     "2026-10-27T23:21:56Z"
    ]
   },
@@ -416,12 +558,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:21:58Z",
     "2026-10-27T23:21:58Z"
    ]
   },
@@ -429,12 +574,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:00Z",
     "2026-10-27T23:22:00Z"
    ]
   },
@@ -442,12 +590,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:02Z",
     "2026-10-27T23:22:02Z"
    ]
   },
@@ -455,12 +606,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:04Z",
     "2026-10-27T23:22:04Z"
    ]
   },
@@ -468,12 +622,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:05Z",
     "2026-10-27T23:22:05Z"
    ]
   },
@@ -481,12 +638,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:07Z",
     "2026-10-27T23:22:07Z"
    ]
   },
@@ -494,12 +654,15 @@
    "difficulty": "very difficult",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:09Z",
     "2026-10-27T23:22:09Z"
    ]
   },
@@ -507,12 +670,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:11Z",
     "2026-10-27T23:22:11Z"
    ]
   },
@@ -520,12 +686,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:13Z",
     "2026-10-27T23:22:13Z"
    ]
   },
@@ -533,12 +702,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:15Z",
     "2026-10-27T23:22:15Z"
    ]
   },
@@ -546,12 +718,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:17Z",
     "2026-10-27T23:22:17Z"
    ]
   },
@@ -559,12 +734,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:18Z",
     "2026-10-27T23:22:18Z"
    ]
   },
@@ -572,12 +750,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:20Z",
     "2026-10-27T23:22:20Z"
    ]
   },
@@ -585,12 +766,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:21Z",
     "2026-10-27T23:22:21Z"
    ]
   },
@@ -598,12 +782,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:26Z",
     "2026-10-27T23:22:26Z"
    ]
   },
@@ -611,12 +798,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:28Z",
     "2026-10-27T23:22:28Z"
    ]
   },
@@ -624,12 +814,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:30Z",
     "2026-10-27T23:22:30Z"
    ]
   },
@@ -637,12 +830,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:31Z",
     "2026-10-27T23:22:31Z"
    ]
   },
@@ -650,12 +846,15 @@
    "difficulty": "very difficult",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:33Z",
     "2026-10-27T23:22:33Z"
    ]
   },
@@ -663,12 +862,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:35Z",
     "2026-10-27T23:22:35Z"
    ]
   },
@@ -676,12 +878,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:36Z",
     "2026-10-27T23:22:36Z"
    ]
   },
@@ -689,12 +894,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:38Z",
     "2026-10-27T23:22:38Z"
    ]
   },
@@ -702,12 +910,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:40Z",
     "2026-10-27T23:22:40Z"
    ]
   },
@@ -715,12 +926,15 @@
    "difficulty": "very difficult",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:41Z",
     "2026-10-27T23:22:41Z"
    ]
   },
@@ -728,12 +942,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:43Z",
     "2026-10-27T23:22:43Z"
    ]
   },
@@ -741,12 +958,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:45Z",
     "2026-10-27T23:22:45Z"
    ]
   },
@@ -754,12 +974,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:47Z",
     "2026-10-27T23:22:47Z"
    ]
   },
@@ -767,12 +990,15 @@
    "difficulty": "blue",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:48Z",
     "2026-10-27T23:22:48Z"
    ]
   },
@@ -780,12 +1006,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:50Z",
     "2026-10-27T23:22:50Z"
    ]
   },
@@ -793,12 +1022,15 @@
    "difficulty": "black",
    "area": "Frontside",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:52Z",
     "2026-10-27T23:22:52Z"
    ]
   },
@@ -806,12 +1038,15 @@
    "difficulty": "very difficult",
    "area": "High Campbell",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:54Z",
     "2026-10-27T23:22:54Z"
    ]
   },
@@ -819,12 +1054,15 @@
    "difficulty": "very difficult",
    "area": "High Campbell",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:56Z",
     "2026-10-27T23:22:56Z"
    ]
   },
@@ -832,12 +1070,15 @@
    "difficulty": "very difficult",
    "area": "High Campbell",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:57Z",
     "2026-10-27T23:22:57Z"
    ]
   },
@@ -845,12 +1086,15 @@
    "difficulty": "very difficult",
    "area": "High Campbell",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:22:58Z",
     "2026-10-27T23:22:58Z"
    ]
   },
@@ -858,12 +1102,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:03Z",
     "2026-10-27T23:23:03Z"
    ]
   },
@@ -871,12 +1118,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:04Z",
     "2026-10-27T23:23:04Z"
    ]
   },
@@ -884,12 +1134,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:06Z",
     "2026-10-27T23:23:06Z"
    ]
   },
@@ -897,12 +1150,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:08Z",
     "2026-10-27T23:23:08Z"
    ]
   },
@@ -910,12 +1166,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:10Z",
     "2026-10-27T23:23:10Z"
    ]
   },
@@ -923,12 +1182,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:11Z",
     "2026-10-27T23:23:11Z"
    ]
   },
@@ -936,12 +1198,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:13Z",
     "2026-10-27T23:23:13Z"
    ]
   },
@@ -949,12 +1214,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:15Z",
     "2026-10-27T23:23:15Z"
    ]
   },
@@ -962,12 +1230,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:16Z",
     "2026-10-27T23:23:16Z"
    ]
   },
@@ -975,12 +1246,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:19Z",
     "2026-10-27T23:23:19Z"
    ]
   },
@@ -988,12 +1262,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:21Z",
     "2026-10-27T23:23:21Z"
    ]
   },
@@ -1001,12 +1278,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:23Z",
     "2026-10-27T23:23:23Z"
    ]
   },
@@ -1014,12 +1294,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:24Z",
     "2026-10-27T23:23:24Z"
    ]
   },
@@ -1027,12 +1310,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:27Z",
     "2026-10-27T23:23:27Z"
    ]
   },
@@ -1040,12 +1326,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:28Z",
     "2026-10-27T23:23:28Z"
    ]
   },
@@ -1053,12 +1342,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:30Z",
     "2026-10-27T23:23:30Z"
    ]
   },
@@ -1066,12 +1358,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:32Z",
     "2026-10-27T23:23:32Z"
    ]
   },
@@ -1079,12 +1374,15 @@
    "difficulty": "very difficult",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:34Z",
     "2026-10-27T23:23:34Z"
    ]
   },
@@ -1092,12 +1390,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:35Z",
     "2026-10-27T23:23:35Z"
    ]
   },
@@ -1105,12 +1406,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:37Z",
     "2026-10-27T23:23:37Z"
    ]
   },
@@ -1118,12 +1422,15 @@
    "difficulty": "black",
    "area": "North",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:39Z",
     "2026-10-27T23:23:39Z"
    ]
   },
@@ -1131,12 +1438,15 @@
    "difficulty": "very difficult",
    "area": "South",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:41Z",
     "2026-10-27T23:23:41Z"
    ]
   },
@@ -1144,12 +1454,15 @@
    "difficulty": "very difficult",
    "area": "South",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:43Z",
     "2026-10-27T23:23:43Z"
    ]
   },
@@ -1157,12 +1470,15 @@
    "difficulty": "very difficult",
    "area": "South",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:45Z",
     "2026-10-27T23:23:45Z"
    ]
   },
@@ -1170,18 +1486,21 @@
    "difficulty": "very difficult",
    "area": "South",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-10-27T23:23:46Z",
     "2026-10-27T23:23:46Z"
    ]
   }
  },
  "model_days": {
-  "2026-12-04": 1.7,
+  "2026-12-04": 1.4,
   "2026-12-03": 3.0,
   "2026-12-02": 0.0,
   "2026-12-01": 14.9,

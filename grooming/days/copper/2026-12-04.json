@@ -66,6 +66,75 @@
     "rain_24h_mm": 0.0
    },
    "snotel": null
+  },
+  {
+   "fetched_at": "2026-12-04T22:08:10Z",
+   "local_time": "2026-12-04T15:08:10-07:00",
+   "date": "2026-12-04",
+   "report_time": "2026-12-04 05:00:00",
+   "ok": true,
+   "errors": [],
+   "sources": [
+    {
+     "source": "copper-trails",
+     "url": "https://api.coppercolorado.com/api/v1/dor/drupal/trails",
+     "http_status": 200,
+     "bytes": 149017,
+     "sha256": "aaf23251e4131c12e6236a549055aa62dd02df368823b96e521ef780a86c837e",
+     "error": null
+    },
+    {
+     "source": "copper-snow-report",
+     "url": "https://api.coppercolorado.com/api/v1/dor/drupal/snow-reports?sort=date&direction=desc",
+     "http_status": 200,
+     "bytes": 13266,
+     "sha256": "0ee525a9a12cf82a1443abba8143d62888e4eb9615889dee49246b594d970503",
+     "error": null
+    },
+    {
+     "source": "copper-weather",
+     "url": "https://api.coppercolorado.com/api/v1/dor/weather-forecast",
+     "http_status": 200,
+     "bytes": 2045,
+     "sha256": "b4b6ad515574ebf19b92afb0944fc9c05d72dbc11168e60debcbadbdcae027b4",
+     "error": null
+    },
+    {
+     "source": "open-meteo",
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=39.49&longitude=-106.16&elevation=3300&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
+     "http_status": 200,
+     "bytes": 19303,
+     "sha256": "fa0fb6de7523eee84ab97d74a999de8cbc22e7f3710b925a27b515a913112260",
+     "error": null
+    }
+   ],
+   "snow": {
+    "overnight_cm": 0.0,
+    "new_24h_cm": 2.5,
+    "new_48h_cm": 12.7,
+    "new_72h_cm": null,
+    "new_7d_cm": 35.6,
+    "base_cm": 45.7,
+    "temp_c": -2.8
+   },
+   "model": {
+    "temp_c": -0.9,
+    "tmin_24h_c": -6.6,
+    "tmax_24h_c": -0.7,
+    "snow_24h_cm": 0.0,
+    "snow_48h_cm": 7.3,
+    "snow_72h_cm": 7.3,
+    "snow_7d_cm": 20.8,
+    "hours_above_0_24h": 0,
+    "rain_24h_mm": 0.0
+   },
+   "snotel": {
+    "station": "415:CO:SNTL",
+    "date": "2026-12-03",
+    "depth_in": 10,
+    "swe_in": 1.7,
+    "depth_change_in": 2
+   }
   }
  ],
  "runs": {
@@ -73,12 +142,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -86,12 +158,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -99,12 +174,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -112,12 +190,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -125,12 +206,15 @@
    "difficulty": "double",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -138,12 +222,15 @@
    "difficulty": "double",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -151,12 +238,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -164,12 +254,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -177,12 +270,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-11-27T16:29:34Z",
     "2026-11-27T16:29:34Z"
    ]
   },
@@ -190,12 +286,15 @@
    "difficulty": "blue",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -203,12 +302,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -216,12 +318,15 @@
    "difficulty": "black",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -229,12 +334,15 @@
    "difficulty": "green",
    "area": "Beginner Learning",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-25T18:01:07Z",
     "2026-11-25T18:01:07Z"
    ]
   },
@@ -242,12 +350,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -255,12 +366,15 @@
    "difficulty": "blue",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -268,12 +382,15 @@
    "difficulty": "blue",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -281,12 +398,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -294,12 +414,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -307,12 +430,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -320,12 +446,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -333,12 +462,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -346,12 +478,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -359,12 +494,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -372,12 +510,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -385,12 +526,15 @@
    "difficulty": "blue",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-11-27T16:29:34Z",
     "2026-11-27T16:29:34Z"
    ]
   },
@@ -398,12 +542,15 @@
    "difficulty": "blue",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -411,12 +558,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-12-02T11:45:14Z",
     "2026-12-02T11:45:14Z"
    ]
   },
@@ -424,12 +574,15 @@
    "difficulty": "blue",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -437,12 +590,15 @@
    "difficulty": "blue",
    "area": "East",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -450,12 +606,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -463,12 +622,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -476,12 +638,15 @@
    "difficulty": "green",
    "area": "Beginner Learning",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-21T12:22:46Z",
     "2026-11-21T12:22:46Z"
    ]
   },
@@ -489,12 +654,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -502,12 +670,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -515,12 +686,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-12-02T11:55:52Z",
     "2026-12-02T11:55:52Z"
    ]
   },
@@ -528,12 +702,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -541,12 +718,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-12-02T11:42:28Z",
     "2026-12-02T11:42:28Z"
    ]
   },
@@ -554,12 +734,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -567,12 +750,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -580,12 +766,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -593,12 +782,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-27T16:05:33Z",
     "2026-11-27T16:05:33Z"
    ]
   },
@@ -606,12 +798,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -619,12 +814,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -632,12 +830,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -645,12 +846,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -658,12 +862,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -671,12 +878,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -684,12 +894,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -697,12 +910,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -710,12 +926,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -723,12 +942,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -736,12 +958,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -749,12 +974,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -762,12 +990,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -775,12 +1006,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-08T12:00:26Z",
     "2026-11-08T12:00:26Z"
    ]
   },
@@ -788,12 +1022,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-08T12:00:26Z",
     "2026-11-08T12:00:26Z"
    ]
   },
@@ -801,12 +1038,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:38Z",
     "2026-05-03T22:20:38Z"
    ]
   },
@@ -814,12 +1054,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-08T12:00:26Z",
     "2026-11-08T12:00:26Z"
    ]
   },
@@ -827,12 +1070,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -840,12 +1086,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -853,12 +1102,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -866,12 +1118,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -879,12 +1134,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -892,12 +1150,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-12-03T12:09:04Z",
     "2026-12-03T12:09:04Z"
    ]
   },
@@ -905,12 +1166,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -918,12 +1182,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -931,12 +1198,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-23T16:07:09Z",
     "2026-11-23T16:07:09Z"
    ]
   },
@@ -944,12 +1214,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -957,12 +1230,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -970,12 +1246,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -983,12 +1262,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -996,12 +1278,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1009,12 +1294,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1022,12 +1310,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1035,12 +1326,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1048,12 +1342,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1061,12 +1358,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1074,12 +1374,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1087,12 +1390,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1100,12 +1406,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1113,12 +1422,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1126,12 +1438,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1139,12 +1454,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1152,12 +1470,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1165,12 +1486,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1178,12 +1502,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1191,12 +1518,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1204,12 +1534,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    "2026-11-23T16:07:09Z",
     "2026-11-23T16:07:09Z"
    ]
   },
@@ -1217,12 +1550,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1230,12 +1566,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1243,12 +1582,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1256,12 +1598,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1269,12 +1614,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1282,12 +1630,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1295,12 +1646,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1308,12 +1662,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1321,12 +1678,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1334,12 +1694,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1347,12 +1710,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1360,12 +1726,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1373,12 +1742,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1386,12 +1758,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1399,12 +1774,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1412,12 +1790,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1425,12 +1806,15 @@
    "difficulty": "green",
    "area": "Woodward Mountain Park",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1438,12 +1822,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1451,12 +1838,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1464,12 +1854,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1477,12 +1870,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1490,12 +1886,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1503,12 +1902,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1516,12 +1918,15 @@
    "difficulty": "green",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1529,12 +1934,15 @@
    "difficulty": "blue",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1542,12 +1950,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1555,12 +1966,15 @@
    "difficulty": "blue",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1568,12 +1982,15 @@
    "difficulty": "green",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1581,12 +1998,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1594,12 +2014,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1607,12 +2030,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1620,12 +2046,15 @@
    "difficulty": "blue",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1633,12 +2062,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1646,12 +2078,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1659,12 +2094,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:39Z",
     "2026-05-03T22:20:39Z"
    ]
   },
@@ -1672,12 +2110,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1685,12 +2126,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1698,12 +2142,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1711,12 +2158,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1724,12 +2174,15 @@
    "difficulty": "green",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1737,12 +2190,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1750,12 +2206,15 @@
    "difficulty": "green",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1763,12 +2222,15 @@
    "difficulty": "blue",
    "area": "West",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1776,12 +2238,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1789,12 +2254,15 @@
    "difficulty": "black",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1802,12 +2270,15 @@
    "difficulty": "double",
    "area": "Spaulding & Resolution",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1815,12 +2286,15 @@
    "difficulty": "black",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1828,12 +2302,15 @@
    "difficulty": "black",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1841,12 +2318,15 @@
    "difficulty": "black",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1854,12 +2334,15 @@
    "difficulty": "blue",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1867,12 +2350,15 @@
    "difficulty": "black",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1880,12 +2366,15 @@
    "difficulty": "black",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1893,12 +2382,15 @@
    "difficulty": "black",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1906,12 +2398,15 @@
    "difficulty": "black",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1919,12 +2414,15 @@
    "difficulty": "extreme terrain",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1932,12 +2430,15 @@
    "difficulty": "extreme terrain",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1945,12 +2446,15 @@
    "difficulty": "extreme terrain",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1958,12 +2462,15 @@
    "difficulty": "double",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1971,12 +2478,15 @@
    "difficulty": "blue",
    "area": "Copper Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1984,12 +2494,15 @@
    "difficulty": "double",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -1997,12 +2510,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2010,12 +2526,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2023,12 +2542,15 @@
    "difficulty": "black",
    "area": "Union Peak",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2036,12 +2558,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2049,12 +2574,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2062,12 +2590,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2075,12 +2606,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2088,12 +2622,15 @@
    "difficulty": "black",
    "area": "Center",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2101,12 +2638,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2114,12 +2654,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2127,12 +2670,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2140,12 +2686,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2153,12 +2702,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2166,12 +2718,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2179,12 +2734,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2192,12 +2750,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2205,12 +2766,15 @@
    "difficulty": "extreme terrain",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   },
@@ -2218,12 +2782,15 @@
    "difficulty": "black",
    "area": "Tucker Mountain",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    "2026-05-03T22:20:40Z",
     "2026-05-03T22:20:40Z"
    ]
   }

@@ -48,6 +48,53 @@
     "rain_24h_mm": 0.0
    },
    "snotel": null
+  },
+  {
+   "fetched_at": "2026-12-04T22:08:10Z",
+   "local_time": "2026-12-04T16:08:10-06:00",
+   "date": "2026-12-04",
+   "report_time": "2026-12-04T11:29:31Z",
+   "ok": true,
+   "errors": [],
+   "sources": [
+    {
+     "source": "louise-feed",
+     "url": "https://ski-louise-status-page.vercel.app/api/ski-data",
+     "http_status": 200,
+     "bytes": 31485,
+     "sha256": "abe2c1c21396df46dc6277cd5d909ff9ff7c557b76942d142cb9c8e2a0f199e2",
+     "error": null
+    },
+    {
+     "source": "open-meteo",
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=51.453&longitude=-116.149&elevation=2042&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
+     "http_status": 200,
+     "bytes": 19003,
+     "sha256": "c70410cba4df74c2ad75656896b4e6f2481d5b83663d0c3850bd180836bbdd2c",
+     "error": null
+    }
+   ],
+   "snow": {
+    "overnight_cm": 0,
+    "new_24h_cm": 0,
+    "new_48h_cm": 0,
+    "new_72h_cm": null,
+    "new_7d_cm": 14,
+    "base_cm": 33,
+    "temp_c": -3
+   },
+   "model": {
+    "temp_c": -5.4,
+    "tmin_24h_c": -11.7,
+    "tmax_24h_c": -3.9,
+    "snow_24h_cm": 0.0,
+    "snow_48h_cm": 0.0,
+    "snow_72h_cm": 0.0,
+    "snow_7d_cm": 0.0,
+    "hours_above_0_24h": 0,
+    "rain_24h_mm": 0.0
+   },
+   "snotel": null
   }
  ],
  "runs": {
@@ -55,12 +102,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -68,12 +118,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -81,12 +134,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -94,12 +150,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -107,12 +166,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -120,12 +182,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -133,12 +198,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -146,12 +214,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -159,12 +230,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -172,12 +246,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -185,12 +262,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -198,12 +278,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -211,12 +294,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -224,12 +310,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -237,12 +326,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -250,12 +342,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -263,12 +358,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -276,12 +374,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -289,12 +390,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -302,12 +406,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -315,12 +422,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -328,12 +438,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -341,12 +454,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -354,12 +470,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
-    false
+    false,
+    true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -367,12 +486,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -380,12 +502,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -393,12 +518,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -406,12 +534,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -419,12 +550,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -432,12 +566,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -445,12 +582,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -458,12 +598,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -471,12 +614,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -484,12 +630,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -497,12 +646,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -510,12 +662,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -523,12 +678,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -536,12 +694,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -549,12 +710,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -562,12 +726,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -575,12 +742,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -588,12 +758,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -601,12 +774,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -614,12 +790,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -627,12 +806,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -640,12 +822,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -653,12 +838,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -666,12 +854,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -679,12 +870,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -692,12 +886,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -705,12 +902,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -718,12 +918,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -731,12 +934,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -744,12 +950,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -757,12 +966,15 @@
    "difficulty": "green",
    "area": "Front Side",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -770,12 +982,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -783,12 +998,15 @@
    "difficulty": "blue",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -796,12 +1014,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -809,12 +1030,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -822,12 +1046,15 @@
    "difficulty": "black",
    "area": "Front Side",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -835,12 +1062,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -848,12 +1078,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -861,12 +1094,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -874,12 +1110,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -887,12 +1126,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -900,12 +1142,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -913,12 +1158,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -926,12 +1174,15 @@
    "difficulty": "blue",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -939,12 +1190,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -952,12 +1206,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -965,12 +1222,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -978,12 +1238,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -991,12 +1254,15 @@
    "difficulty": "blue",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1004,12 +1270,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1017,12 +1286,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1030,12 +1302,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1043,12 +1318,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1056,12 +1334,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1069,12 +1350,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1082,12 +1366,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1095,12 +1382,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1108,12 +1398,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1121,12 +1414,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1134,12 +1430,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1147,12 +1446,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1160,12 +1462,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1173,12 +1478,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1186,12 +1494,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1199,12 +1510,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1212,12 +1526,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1225,12 +1542,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1238,12 +1558,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1251,12 +1574,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1264,12 +1590,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1277,12 +1606,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1290,12 +1622,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1303,12 +1638,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1316,12 +1654,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1329,12 +1670,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1342,12 +1686,15 @@
    "difficulty": "green",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1355,12 +1702,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1368,12 +1718,15 @@
    "difficulty": "blue",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1381,12 +1734,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1394,12 +1750,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1407,12 +1766,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1420,12 +1782,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1433,12 +1798,15 @@
    "difficulty": "green",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1446,12 +1814,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1459,12 +1830,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1472,12 +1846,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1485,12 +1862,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1498,12 +1878,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1511,12 +1894,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1524,12 +1910,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1537,12 +1926,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1550,12 +1942,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1563,12 +1958,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1576,12 +1974,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1589,12 +1990,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1602,12 +2006,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1615,12 +2022,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1628,12 +2038,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1641,12 +2054,15 @@
    "difficulty": "blue",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1654,12 +2070,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1667,12 +2086,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1680,12 +2102,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1693,12 +2118,15 @@
    "difficulty": "black",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1706,12 +2134,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1719,12 +2150,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1732,12 +2166,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1745,12 +2182,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1758,12 +2198,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1771,12 +2214,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1784,12 +2230,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1797,12 +2246,15 @@
    "difficulty": "double",
    "area": "Back Bowls",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1810,12 +2262,15 @@
    "difficulty": "blue",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1823,12 +2278,15 @@
    "difficulty": "green",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1836,12 +2294,15 @@
    "difficulty": "blue",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1849,12 +2310,15 @@
    "difficulty": "blue",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1862,12 +2326,15 @@
    "difficulty": "blue",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1875,12 +2342,15 @@
    "difficulty": "black",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1888,12 +2358,15 @@
    "difficulty": "blue",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1901,12 +2374,15 @@
    "difficulty": "black",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1914,12 +2390,15 @@
    "difficulty": "green",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1927,12 +2406,15 @@
    "difficulty": "double",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1940,12 +2422,15 @@
    "difficulty": "double",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1953,12 +2438,15 @@
    "difficulty": "black",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1966,12 +2454,15 @@
    "difficulty": "green",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1979,12 +2470,15 @@
    "difficulty": "green",
    "area": "Larch",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -1992,12 +2486,15 @@
    "difficulty": "blue",
    "area": "Richardson's Ridge",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2005,12 +2502,15 @@
    "difficulty": "green",
    "area": "Richardson's Ridge",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2018,12 +2518,15 @@
    "difficulty": "blue",
    "area": "Richardson's Ridge",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2031,12 +2534,15 @@
    "difficulty": "blue",
    "area": "Richardson's Ridge",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2044,12 +2550,15 @@
    "difficulty": "blue",
    "area": "Richardson's Ridge",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2057,12 +2566,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2070,12 +2582,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2083,12 +2598,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2096,12 +2614,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2109,12 +2630,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2122,12 +2646,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2135,12 +2662,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2148,12 +2678,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2161,12 +2694,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2174,12 +2710,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2187,12 +2726,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2200,12 +2742,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2213,12 +2758,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2226,12 +2774,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2239,12 +2790,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2252,12 +2806,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   },
@@ -2265,12 +2822,15 @@
    "difficulty": "black",
    "area": "West Bowl",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "updated": [
+    null,
     null
    ]
   }
