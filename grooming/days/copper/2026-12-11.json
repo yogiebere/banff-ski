@@ -1,0 +1,2240 @@
+{
+ "resort": "copper",
+ "date": "2026-12-11",
+ "checks": [
+  {
+   "fetched_at": "2026-12-11T07:15:40Z",
+   "local_time": "2026-12-11T00:15:40-07:00",
+   "date": "2026-12-11",
+   "report_time": "2026-12-10 04:57:26",
+   "ok": false,
+   "errors": [
+    "snotel RuntimeError: HTTP 503"
+   ],
+   "sources": [
+    {
+     "source": "copper-trails",
+     "url": "https://api.coppercolorado.com/api/v1/dor/drupal/trails",
+     "http_status": 200,
+     "bytes": 149196,
+     "sha256": "20055fe6fb6f1e529b641fc63a8dc7ad5271d43d9984fb62ec676891cba854df",
+     "error": null
+    },
+    {
+     "source": "copper-snow-report",
+     "url": "https://api.coppercolorado.com/api/v1/dor/drupal/snow-reports?sort=date&direction=desc",
+     "http_status": 200,
+     "bytes": 13712,
+     "sha256": "710312d476708548450f6bf4ebf33dc4692397267e8b559734a022a57f987a90",
+     "error": null
+    },
+    {
+     "source": "copper-weather",
+     "url": "https://api.coppercolorado.com/api/v1/dor/weather-forecast",
+     "http_status": 200,
+     "bytes": 1949,
+     "sha256": "3ad4c01e59a40068d330665828d2b9633d3198f0779d0770222232f3e2aa5eb5",
+     "error": null
+    },
+    {
+     "source": "open-meteo",
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=39.49&longitude=-106.16&elevation=3300&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
+     "http_status": 200,
+     "bytes": 19283,
+     "sha256": "77e39777f3f30480a138f32cc631765568749da0bc22836a0b7c498d1f4e0dad",
+     "error": null
+    }
+   ],
+   "snow": {
+    "overnight_cm": 0.0,
+    "new_24h_cm": 7.6,
+    "new_48h_cm": 7.6,
+    "new_72h_cm": null,
+    "new_7d_cm": 22.9,
+    "base_cm": 53.3,
+    "temp_c": -9.4
+   },
+   "model": {
+    "temp_c": -8.2,
+    "tmin_24h_c": -13.2,
+    "tmax_24h_c": -2.3,
+    "snow_24h_cm": 0.0,
+    "snow_48h_cm": 3.4,
+    "snow_72h_cm": 3.4,
+    "snow_7d_cm": 3.9,
+    "hours_above_0_24h": 0,
+    "rain_24h_mm": 0.0
+   },
+   "snotel": null
+  }
+ ],
+ "runs": {
+  "Far East": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Too Much": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Triple Treat": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Formidable": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Black Bear Glade": {
+   "difficulty": "double",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Free Fall Glade": {
+   "difficulty": "double",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-09T21:39:43Z"
+   ]
+  },
+  "Treble Cliff": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Bee Traverse": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Rosi's Run": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-11-27T16:29:34Z"
+   ]
+  },
+  "Home Run": {
+   "difficulty": "blue",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Overlode": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Ore Deal": {
+   "difficulty": "black",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Green Acres": {
+   "difficulty": "green",
+   "area": "Beginner Learning",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-11-25T18:01:07Z"
+   ]
+  },
+  "Green Acres Progression Park": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Oh No (U)": {
+   "difficulty": "blue",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Oh No (L)": {
+   "difficulty": "blue",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Drain Pipe": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Triple Zero": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Double Zero": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Cabin Chute": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Sawtooth": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Highline": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Hodson's Cut": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Spaulding Glades": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Andy's Encore (U)": {
+   "difficulty": "blue",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-11-27T16:29:34Z"
+   ]
+  },
+  "Andy's Encore (L)": {
+   "difficulty": "blue",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Skid Road": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-02T11:45:14Z"
+   ]
+  },
+  "West Encore": {
+   "difficulty": "blue",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Slot Car Track": {
+   "difficulty": "blue",
+   "area": "East",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Collage (U)": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Collage (L)": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "EZ Rider/Learning Area": {
+   "difficulty": "green",
+   "area": "Beginner Learning",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-11-21T12:22:46Z"
+   ]
+  },
+  "Frank's Fave": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Bouncer (U)": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Bouncer (L)": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-02T11:55:52Z"
+   ]
+  },
+  "17 Glade": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Copperopolis": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-02T11:42:28Z"
+   ]
+  },
+  "Brennan's Grin": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-08T20:17:39Z"
+   ]
+  },
+  "CDL's Trail #20": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-08T20:17:39Z"
+   ]
+  },
+  "Mine Dump": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-08T20:17:39Z"
+   ]
+  },
+  "Ptarmigan": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-11-27T16:05:33Z"
+   ]
+  },
+  "Hallelujah": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Hallelujah Ridge": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Bariloche": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-08T20:17:39Z"
+   ]
+  },
+  "Spaulding Ridge": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Boardwalk": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Park Place": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Marvin Garden": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Calendar Chute": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Patrol Chute": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Cornice Chute": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "So Fine": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Atlantic Cornice": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Pacific Cornice": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Rhapsody": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-11-08T12:00:26Z"
+   ]
+  },
+  "Main Vein": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-11-08T12:00:26Z"
+   ]
+  },
+  "Superpipe on Main Vein": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:38Z"
+   ]
+  },
+  "Fair Play": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-11-08T12:00:26Z"
+   ]
+  },
+  "Foul Play": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-08T20:30:21Z"
+   ]
+  },
+  "Bittersweet (U)": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Bittersweet (L)": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Leap Frog (U)": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Leap Frog (L)": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-07T13:32:27Z"
+   ]
+  },
+  "Carefree (U)": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-03T12:09:04Z"
+   ]
+  },
+  "Carefree (L)": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Liberty": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Loverly": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-06T12:16:14Z"
+   ]
+  },
+  "Central Park on Loverly": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Loverly Lane": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Red's Backyard on Loverly Lane": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Bridgeway": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Kid’s Arena": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-11T02:53:21Z"
+   ]
+  },
+  "Scooter": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Vein Glory (U)": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-05T12:26:08Z"
+   ]
+  },
+  "Pipe Dream on Vein Glory": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Vein Glory (L)": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-05T12:26:08Z"
+   ]
+  },
+  "Hidden Vein": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Snodeal": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Easy Feelin'": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Coppertone": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Sail Away Glades": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "See and Ski": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "I-Dropper": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Minor Matter": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Woodwinds": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Woodwinds Traverse": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-09T13:16:46Z"
+   ]
+  },
+  "Timber Road": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "High Point": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-11-23T16:07:09Z"
+   ]
+  },
+  "Family Cross on High Point": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Family Cross": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "American Flyer": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Peace Park on American Flyer Trail ": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "The Moz": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Little Burn": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Copperfield": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Windsong": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Bucksaw": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Jacque's Pique": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Tempo": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Soliloquy": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Log Chute": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Roundabout (U)": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Roundabout (L)": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-09T11:47:23Z"
+   ]
+  },
+  "Koko's Progression Park on Roundabout": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Miner’s Progression Park on Roundabout": {
+   "difficulty": "green",
+   "area": "Woodward Mountain Park",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-09T21:37:12Z"
+   ]
+  },
+  "Kokomo Glade": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Fairway": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Prospector": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "West Ten Mile": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Clear Cut": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "I-Way": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Wheeler Creek": {
+   "difficulty": "green",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Union Gap": {
+   "difficulty": "blue",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Sluice": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Upper Sluice": {
+   "difficulty": "blue",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Union Park": {
+   "difficulty": "green",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Endeavor": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Revenge (L)": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Revenge (U)": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Timber Ridge": {
+   "difficulty": "blue",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Guthrie’s Chute": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Gold Digger": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Colman's Retreat": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:39Z"
+   ]
+  },
+  "Far West": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Union Meadows": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Easy Road": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Easy Road Traverse": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "High Point Bypass": {
+   "difficulty": "green",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Jackstraw Trees": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Lyman Lane": {
+   "difficulty": "green",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Pinecone Alley": {
+   "difficulty": "blue",
+   "area": "West",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Upper Enchanted Forest": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Lillie G Traverse": {
+   "difficulty": "black",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Lillie G (U)": {
+   "difficulty": "double",
+   "area": "Spaulding & Resolution",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Lillie G (L)": {
+   "difficulty": "black",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Rattler": {
+   "difficulty": "black",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Alicante": {
+   "difficulty": "black",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Colorado Boulevard": {
+   "difficulty": "blue",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Golden Crest": {
+   "difficulty": "black",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Julie's Vision": {
+   "difficulty": "black",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Six Shooter": {
+   "difficulty": "black",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Matchless": {
+   "difficulty": "black",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Bradley's Plunge": {
+   "difficulty": "extreme terrain",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Schaefer's": {
+   "difficulty": "extreme terrain",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Iron Mask": {
+   "difficulty": "extreme terrain",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Lallarookn": {
+   "difficulty": "double",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Otto Bahn": {
+   "difficulty": "blue",
+   "area": "Copper Bowl",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Buzzard's Alley": {
+   "difficulty": "double",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Union Peak": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Kaboom": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Little Trees": {
+   "difficulty": "black",
+   "area": "Union Peak",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Spillway": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Ute Overlook": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Slip Not": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Looking Glass": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Cache Glades": {
+   "difficulty": "black",
+   "area": "Center",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Boulderado": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Valentine's": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Denverite": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "The Springs": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Ram's Run": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Buffalo Stampede": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "The Taco": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Western Slope": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Falcon Alley": {
+   "difficulty": "extreme terrain",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  },
+  "Summit Stash": {
+   "difficulty": "black",
+   "area": "Tucker Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-05-03T22:20:40Z"
+   ]
+  }
+ },
+ "model_days": {
+  "2026-12-11": 0.0,
+  "2026-12-10": 2.5,
+  "2026-12-09": 0.8,
+  "2026-12-08": 0.0,
+  "2026-12-07": 0.3,
+  "2026-12-06": 0.0,
+  "2026-12-05": 0.3
+ }
+}

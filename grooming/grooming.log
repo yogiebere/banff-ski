@@ -124,3 +124,11 @@
 2026-12-10 05:12:39Z collect 2026-12-10T05:12:36Z norquay (2026-12-09T23:12 local): 79 runs, 10 open, 8 groomed, report Thursday, December 10
 2026-12-10 05:12:39Z collect 2026-12-10T05:12:36Z copper (2026-12-09T22:12 local): 166 runs, 17 open, 18 groomed, report 2026-12-09 05:00:00
 2026-12-10 05:12:39Z log.csv: 10395 rows
+2026-12-11 07:15:40Z collect 2026-12-11T07:15:40Z sunshine (2026-12-11T01:15 local): 139 runs, 47 open, 15 groomed, report 2026-12-10T14:48:00-06:00
+2026-12-11 07:15:41Z collect 2026-12-11T07:15:40Z louise (2026-12-11T01:15 local): 171 runs, 13 open, 12 groomed, report 2026-12-10T10:55:14Z
+2026-12-11 07:17:04Z collect 2026-12-11T07:15:40Z crystal (2026-12-10T23:15 local): 86 runs, 12 open, 4 groomed, report 2026-12-10T15:44:18-0800
+  ERROR snotel RuntimeError: HTTP 504
+2026-12-11 07:17:04Z collect 2026-12-11T07:15:40Z norquay (2026-12-11T01:15 local): 79 runs, 10 open, 8 groomed, report Friday, December 11
+2026-12-11 07:18:08Z collect 2026-12-11T07:15:40Z copper (2026-12-11T00:15 local): 166 runs, 18 open, 19 groomed, report 2026-12-10 04:57:26
+  ERROR snotel RuntimeError: HTTP 503
+2026-12-11 07:18:08Z log.csv: 10481 rows
