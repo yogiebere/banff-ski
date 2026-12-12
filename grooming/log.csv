@@ -6560,6 +6560,92 @@ date,weekday,resort,run,map_names,difficulty,area,pod,guessed,open,groomed,groom
 2026-12-10,Thu,crystal,West Face,West Face,black,Frontside,Green Valley,rarely,Y,N,N,Y,1,2026-12-10T15:44:18-0800,0.0,1.2,2.0,3.1,resort,23.0,34,,0.0,6
 2026-12-10,Thu,crystal,Whit's End,Whit's End,black,North,Northway,never,N,N,N,N,1,2026-12-10T15:44:18-0800,0.0,1.2,2.0,3.1,resort,23.0,34,,0.0,6
 2026-12-10,Thu,crystal,Willie's Run,Willie's Run,black,Frontside,Green Valley,never,N,N,N,N,1,2026-12-10T15:44:18-0800,0.0,1.2,2.0,3.1,resort,23.0,34,,0.0,6
+2026-12-11,Fri,crystal,A-Basin,(no line on the map),very difficult,South,,,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,After Burn,Afterburn,blue,Lower Mountain,Forest Queen,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Bear Pits,Bear Pits,very difficult,High Campbell,High Campbell,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Berry Patch,Berry Patch; Berry Patch Right,black,Frontside,Gondola,rarely,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Bill's Face,Bill's face,blue,Frontside,Green Valley,rotational,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Blazing Elk,Blazing Elk,black,Frontside,Green Valley,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Boondoggle,Boondoggle; Upper Boondoggle.,black,Lower Mountain,Forest Queen; Quicksilver,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Brand X,Brand X,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Broadway,Broadway,green,Lower Mountain,Chinook,always,Y,Y,Y,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Bruce's Bowl,Bruce's Bowl,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Buck,Buck,blue,Frontside,Green Valley,rarely,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Bull Run,Bull Run,very difficult,Frontside,Chinook,rarely,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Campbell Basin,Chairline Left; Chairline Right; Rabbit Ears; Screaming Babies; Silver Ridge; T-Slot; Faith's Slide,very difficult,High Campbell,High Campbell,never,N,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Deer Fly,Deer Fly,black,Frontside,Chinook,rarely,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Discover Meadow,Discovery Meadow,green,Lower Mountain,Discovery,always,Y,Y,Y,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Downhill,Downhill,blue,Lower Mountain,Forest Queen,always,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Employee Housing,Employee Housing,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Exterminator,Exterminator,very difficult,Frontside,Chinook,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Gandy's Run,Gandy's Run,blue,Frontside,Rainier Express,often,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Glory Days,Glory Days,black,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Gold Hills,Gold Hills,blue,Lower Mountain,Gold Hills,often,N,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Green Valley,Green Valley,blue,Frontside,Green Valley,always,Y,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Grubstake,Grubstake,black,Frontside,Green Valley,never,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Howeirds,Howeird's,blue,Frontside,Rainier Express,often,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Huckleberry,Huckleberry,blue,Frontside,Green Valley,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,I-5,I-5,black,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Kelly's Gap Road,Kelley's Gap Road,blue,Frontside,Gondola,rotational,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Left Angle Trees,Left Angle; Lower Left Angle,very difficult,Frontside,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Little Magoo,Little Magoo,blue,Lower Mountain,Forest Queen,never,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Little Portillo,Little Portillo,black,Frontside,Rainier Express,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Little Shot,Little Shot,blue,Frontside,Rainier Express,always,Y,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Lower Arwine's,Lower Arwine's,green,Lower Mountain,Chinook,always,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Lower Brand-X Cliff,Lower Brand X Cliffs,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Lower Chappelle's,Chappelle's,blue,Lower Mountain,Forest Queen,rotational,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Lower Ferk's,Lower Ferk's Run,black,Frontside,Chinook,often,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Lower Magoo,Lower Magoo,blue,Lower Mountain,Forest Queen,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Lower Otto Bahn,Lower Otto Bahn,black,North,Northway,rarely,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Lucky Shot,Lucky Shot,blue,Frontside,Rainier Express,always,Y,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Mel's Left,Mel's Left,blue,Frontside,Rainier Express,often,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Mel's Right,Mel's Right,blue,Frontside,Rainier Express,rarely,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Melby's,Melby's,black,Frontside,Chinook,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Memorial Forest,Memorial Forest,black,Frontside,Rainier Express,never,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Middle Ferk's,Middle Ferk's Run,black,Frontside,Rainier Express,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Morning Glory Bowl,Morning Glory Bowl,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Mr. Magoo,Mr Magoo,blue,Lower Mountain,Forest Queen,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Niagaras,Niagaras,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Northway,Northway Drainage,black,North,Northway,rarely,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,O-Meadows,O-Meadows,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Paradise,Paradise,black,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Paradise Bowl,Paradise Bowl,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Paradise Trees,Paradise Trees,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Penny Dawg's,Penny Dawgs,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Powder Bowl,Upper Field; Lower Field; Divider Chute; Summit Chute,very difficult,High Campbell,High Campbell,never,N,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Pro Course,Pro Course,blue,Frontside,Green Valley,often,Y,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Pucker's Gulch,Pucker's Gulch,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Queens,Queens,green,Lower Mountain,Forest Queen,always,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Quicksilver,Quicksilver,green,Lower Mountain,Quicksilver,often,Y,Y,Y,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Right Angle,Right Angle,black,Frontside,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Right Angle Trees,Lower Right Angle,very difficult,Frontside,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Rolling Knolls,Rolling Knolls,blue,Lower Mountain,Forest Queen,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Sheppard,Sheooard,blue,Frontside,Green Valley,never,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Sideburn,Side Burn,blue,Lower Mountain,Forest Queen,often,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Silver Basin,Silver Basin,very difficult,South,Southback (hike-to),never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Silver King,Appliance Store; Brain Damage; Damn Fine Forest; Hourglass; L-Tree Chute; Light Brown; Lobotomy; Pinball; Powder 8s; Receiver Chute; Sasquatch Chute; Skank Chutes Left; Skank Chutes Middle; Skank Chutes Right; The Cliff; Toasters; Watch Out for Livestock,very difficult,South,High Campbell; Southback (hike-to),never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Sled Face,Sled Face,black,Frontside,Gondola,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Sluiceway,Middle Sluiceway; Upper Sluiceway,black,Frontside,Gondola,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Snorting Elk,Snorting Elk,black,Frontside,Green Valley,often,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Snorting Elk Bowl,Snorting Elk Bowl,very difficult,Frontside,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Snow Garden,Snow Garden,green,Lower Mountain,Forest Queen,always,N,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Spook Hill,Spook Hill,black,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Stump Farm,Stump Farm,blue,Lower Mountain,Chinook,often,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Sunnyside,Sunnyside,black,Frontside,Rainier Express,never,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,The Doors,The Doors,black,Frontside,Rainier Express,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,The Nose,The Nose,very difficult,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,The Throne,Narnia,very difficult,High Campbell,High Campbell,never,N,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Three Way Peak,Three Way Exit Chute,very difficult,South,Southback (hike-to),never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Tinkerbell,Tinkerbell,green,Lower Mountain,Quicksilver,always,Y,Y,Y,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Upper Arwine's,Upper Arwine's,blue,Frontside,Rainier Express,always,N,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Upper Chappelle's,Chappelle's,blue,Lower Mountain,Forest Queen,rotational,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Upper Ferk's,Upper Ferk's Run,blue,Frontside,Rainier Express,often,Y,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Upper Northway,Upper Northway,black,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Upper Otto Bahn,Upper Otto Bahn,black,North,Northway,rarely,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Wally's Way,Wally's Way,blue,Lower Mountain,Forest Queen,rarely,Y,N,N,Y,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,West Face,West Face,black,Frontside,Green Valley,rarely,Y,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Whit's End,Whit's End,black,North,Northway,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
+2026-12-11,Fri,crystal,Willie's Run,Willie's Run,black,Frontside,Green Valley,never,N,N,N,N,1,2026-12-11T18:00:09-0800,11.8,13.0,15.0,15.0,resort,36.0,34,9,4.7,0
 2026-11-23,Mon,norquay,40 Mile Gully,,black,Mystic Chair,,,N,N,N,,1,"Monday, November 23",0.0,0.0,,,resort,13.0,25,,0.0,
 2026-11-23,Mon,norquay,Abracadabra lower,,green,Spirit Chair,,,N,N,N,,1,"Monday, November 23",0.0,0.0,,,resort,13.0,25,,0.0,
 2026-11-23,Mon,norquay,Abracadabra pitch,,blue,Spirit Chair,,,N,N,N,,1,"Monday, November 23",0.0,0.0,,,resort,13.0,25,,0.0,
