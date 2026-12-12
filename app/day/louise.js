@@ -2,22 +2,31 @@ window.RUNFINDER_DAY = window.RUNFINDER_DAY || {};
 window.RUNFINDER_DAY["louise"] = {
  "schema": 1,
  "resort": "louise",
- "date": "2026-11-15",
- "prepared_at": "2026-11-15T16:50:36-06:00",
+ "date": "2026-12-11",
+ "prepared_at": "2026-12-11T23:11:42-06:00",
  "prepared_by": "Claude, morning prep",
  "sample": false,
- "snapshot_at": "2026-11-15T16:10:26-06:00",
+ "snapshot_at": "2026-12-11T23:11:40-06:00",
  "runs": {
   "source": {
    "name": "Lake Louise lift and run status",
    "url": "https://ski-louise-status-page.vercel.app/status",
-   "as_of": "2026-11-15T16:07:15-06:00"
+   "as_of": "2026-12-11T23:10:14-06:00"
   },
   "open": [
    "Bald Eagle",
+   "Deer Run",
+   "Eagle Meadows",
    "Easy Street",
+   "Jerry's Jungle",
    "Juniper",
-   "Sunny Side"
+   "Lower Flight",
+   "Pika",
+   "Sunny Side",
+   "Sunset Terrace",
+   "Upper Wiwaxy",
+   "Whitehorn Cat Track",
+   "Wiwaxy"
   ],
   "expected": [],
   "closed": [
@@ -47,12 +56,10 @@ window.RUNFINDER_DAY["louise"] = {
    "Cowboy",
    "Crow Bowl",
    "D Gully",
-   "Deer Run",
    "Drop Out",
    "E Gully",
    "E.R. 3",
    "E.R. 6",
-   "Eagle Meadows",
    "Eagle Poma",
    "Eagles Beak",
    "Eagles Flight",
@@ -82,7 +89,6 @@ window.RUNFINDER_DAY["louise"] = {
    "Instructor's Bowl",
    "Instructor's Gully",
    "Jackpot",
-   "Jerry's Jungle",
    "Juniper Jungle",
    "Kiddies' Corner",
    "Lake Pitch",
@@ -93,7 +99,7 @@ window.RUNFINDER_DAY["louise"] = {
    "Lookout",
    "Lookout Chutes",
    "Lower 5",
-   "Lower Flight",
+   "Lower Meadowlark",
    "Lynx",
    "Maitenance Gully",
    "Marmot",
@@ -111,7 +117,6 @@ window.RUNFINDER_DAY["louise"] = {
    "Paradise Bowl",
    "Paradise Cornice",
    "Peyto's Pitch",
-   "Pika",
    "Pika Trees",
    "Pine Cone Way",
    "Pipestone Ridge",
@@ -138,7 +143,6 @@ window.RUNFINDER_DAY["louise"] = {
    "Sunset",
    "Sunset Gully",
    "Sunset Pocket",
-   "Sunset Terrace",
    "Swede's",
    "Temple",
    "Ten Peaks",
@@ -154,7 +158,6 @@ window.RUNFINDER_DAY["louise"] = {
    "Upper Grouse",
    "Upper Juniper",
    "Upper Meadowlark",
-   "Upper Wiwaxy",
    "Upshoots",
    "Vermillion",
    "Vertical Cornice",
@@ -164,9 +167,7 @@ window.RUNFINDER_DAY["louise"] = {
    "West Bowl Gully",
    "White Rabbit",
    "Whitehorn 1",
-   "Whitehorn Cat Track",
    "Wild Gully",
-   "Wiwaxy",
    "Wolverine",
    "Wounded Knee",
    "Wrong Turn"
@@ -174,10 +175,19 @@ window.RUNFINDER_DAY["louise"] = {
   "open_yesterday": null,
   "yesterday_as_of": null,
   "first_open": {
-   "Juniper": "13:00",
-   "Bald Eagle": "13:00",
-   "Easy Street": "13:00",
-   "Sunny Side": "13:00"
+   "Lower Flight": "23:00",
+   "Eagle Meadows": "23:00",
+   "Deer Run": "23:00",
+   "Pika": "23:00",
+   "Whitehorn Cat Track": "23:00",
+   "Juniper": "23:00",
+   "Jerry's Jungle": "23:00",
+   "Bald Eagle": "23:00",
+   "Wiwaxy": "23:00",
+   "Easy Street": "23:00",
+   "Sunny Side": "23:00",
+   "Upper Wiwaxy": "23:00",
+   "Sunset Terrace": "23:00"
   },
   "unmatched": []
  },
@@ -189,12 +199,12 @@ window.RUNFINDER_DAY["louise"] = {
   },
   {
    "name": "Lower Sunny Carpet",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
    "name": "Upper Sunny Carpet",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
@@ -204,12 +214,12 @@ window.RUNFINDER_DAY["louise"] = {
   },
   {
    "name": "Grizzly Gondola",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
    "name": "Top of the World",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
@@ -229,12 +239,12 @@ window.RUNFINDER_DAY["louise"] = {
   },
   {
    "name": "Paradise",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
    "name": "Ptarmigan",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
@@ -252,13 +262,21 @@ window.RUNFINDER_DAY["louise"] = {
   "source": {
    "name": "Lake Louise grooming report",
    "url": "https://lamp10.skilouise.com/conditions/grooming_report.pdf",
-   "as_of": "2026-11-15T16:07:15-06:00"
+   "as_of": "2026-12-11T23:10:14-06:00"
   },
   "names": [
    "Bald Eagle",
+   "Deer Run",
+   "Eagle Meadows",
    "Easy Street",
    "Juniper",
-   "Sunny Side"
+   "Lower Flight",
+   "Pika",
+   "Sunny Side",
+   "Sunset Terrace",
+   "Upper Wiwaxy",
+   "Whitehorn Cat Track",
+   "Wiwaxy"
   ],
   "unmatched": []
  },
@@ -267,21 +285,21 @@ window.RUNFINDER_DAY["louise"] = {
    "source": {
     "name": "Lake Louise snow report",
     "url": "https://ski-louise-status-page.vercel.app/status",
-    "as_of": "2026-11-15T16:07:15-06:00"
+    "as_of": "2026-12-11T23:10:14-06:00"
    },
    "surface": null,
    "new_cm": {
-    "overnight": 0,
-    "24h": 0,
-    "48h": 0,
-    "7d": 12
+    "overnight": 24,
+    "24h": 28,
+    "48h": 30,
+    "7d": 49
    }
   },
   "measured": {
    "source": {
-    "name": "Open-Meteo model at 2042 m, via the conditions tracker (an estimate, not a measurement)",
+    "name": "Open-Meteo model at 6,699 ft, via the conditions tracker (an estimate, not a measurement)",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=51.442%2C51.453%2C51.466&longitude=-116.162%2C-116.149%2C-116.1384&elevation=1645%2C2042%2C2637&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
-    "as_of": "2026-11-15T16:10:26-06:00"
+    "as_of": "2026-12-11T23:11:40-06:00"
    },
    "new_cm": {
     "24h": 0.0,
@@ -289,33 +307,33 @@ window.RUNFINDER_DAY["louise"] = {
     "7d": 0.0
    },
    "temp_c": {
-    "min": -5.4,
-    "max": 0.3
+    "min": -15.9,
+    "max": -5.4
    },
-   "thaw_since_snow": true,
+   "thaw_since_snow": false,
    "days_since_snow": null,
    "how": "model snowfall",
    "quality": {
-    "code": "wet",
-    "label": "Warm, wet or soft snow",
-    "why": "1 °C now (station SM-Control); 19 h above 0 °C in 72 h"
+    "code": "packed_firm",
+    "label": "Packed and firm",
+    "why": "-11 °C now (station SM-Control)"
    }
   },
-  "verdict": "agrees",
-  "verdict_text": "Over 7 days the resort says 12 cm, the data 0 cm. It went above freezing since the last snow, so expect crust off the groomers.",
-  "condition": "packed_powder",
-  "condition_why": "The tracker reads it as warm, wet or soft snow: 1 °C now (station SM-Control); 19 h above 0 °C in 72 h. No button fits warm snow, so packed powder, the neutral setting. Forecast for lift hours: clear, gusts to 49 km/h.",
+  "verdict": "overstated",
+  "verdict_text": "Over 7 days the resort says 49 cm, the data 0 cm.",
+  "condition": "bluebird_firm",
+  "condition_why": "The tracker reads it as packed and firm: -11 °C now (station SM-Control). Forecast for lift hours: partly cloudy, gusts to 28 km/h.",
   "new_snow": false,
   "forecast": {
    "snow_cm": 0,
-   "gust_max": 49.0,
-   "cloud_mean": 25,
-   "vis_min": 13500.0,
-   "temp_max": 0.3,
-   "gust_top": 52.6,
-   "wind_max": 20.3,
+   "gust_max": 28.4,
+   "cloud_mean": 64,
+   "vis_min": 13600.0,
+   "temp_max": -10.0,
+   "gust_top": 30.6,
+   "wind_max": 19.9,
    "resort_wind": {
-    "kmh": 13,
+    "kmh": 8,
     "threshold": 30,
     "what": "Lake Louise's mid and summit stations"
    },
@@ -326,10 +344,10 @@ window.RUNFINDER_DAY["louise"] = {
   "source": {
    "name": "Lake Louise snow report",
    "url": "https://ski-louise-status-page.vercel.app/status",
-   "as_of": "2026-11-15T16:07:15-06:00"
+   "as_of": "2026-12-11T23:10:14-06:00"
   },
-  "cm": 24,
-  "upper_cm": 26,
+  "cm": 66,
+  "upper_cm": 72,
   "season": "early",
   "check": "Base is the average of base and summit reports."
  },

@@ -2,79 +2,91 @@ window.RUNFINDER_DAY = window.RUNFINDER_DAY || {};
 window.RUNFINDER_DAY["crystal"] = {
  "schema": 1,
  "resort": "crystal",
- "date": "2026-11-20",
- "prepared_at": "2026-11-20T14:20:17-08:00",
+ "date": "2026-12-11",
+ "prepared_at": "2026-12-11T21:12:30-08:00",
  "prepared_by": "Claude, morning prep",
  "sample": false,
- "snapshot_at": "2026-11-20T14:20:16-08:00",
+ "snapshot_at": "2026-12-11T21:11:42-08:00",
  "runs": {
   "source": {
    "name": "Crystal mountain report",
    "url": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
-   "as_of": "2026-11-20T14:16:30-08:00"
+   "as_of": "2026-12-11T21:08:01-08:00"
   },
-  "open": [],
+  "open": [
+   "Afterburn",
+   "Bill's face",
+   "Blazing Elk",
+   "Broadway",
+   "Buck",
+   "Chappelle's",
+   "Discovery Meadow",
+   "Downhill",
+   "Green Valley",
+   "Grubstake",
+   "Huckleberry",
+   "Little Magoo",
+   "Little Shot",
+   "Lower Magoo",
+   "Lucky Shot",
+   "Memorial Forest",
+   "Middle Ferk's Run",
+   "Mr Magoo",
+   "Pro Course",
+   "Queens",
+   "Quicksilver",
+   "Rolling Knolls",
+   "Sheooard",
+   "Side Burn",
+   "Sunnyside",
+   "Tinkerbell",
+   "Upper Ferk's Run",
+   "Wally's Way",
+   "West Face"
+  ],
   "expected": [],
   "closed": [
-   "Afterburn",
    "Appliance Store",
    "Bear Pits",
    "Berry Patch",
    "Berry Patch Right",
-   "Bill's face",
-   "Blazing Elk",
    "Boondoggle",
    "Brain Damage",
    "Brand X",
-   "Broadway",
    "Bruce's Bowl",
-   "Buck",
    "Bull Run",
    "Chairline Left",
    "Chairline Right",
-   "Chappelle's",
    "Damn Fine Forest",
    "Deer Fly",
-   "Discovery Meadow",
    "Divider Chute",
-   "Downhill",
    "Employee Housing",
    "Exterminator",
    "Faith's Slide",
    "Gandy's Run",
    "Glory Days",
    "Gold Hills",
-   "Green Valley",
-   "Grubstake",
    "Hourglass",
    "Howeird's",
-   "Huckleberry",
    "I-5",
    "Kelley's Gap Road",
    "L-Tree Chute",
    "Left Angle",
    "Light Brown",
-   "Little Magoo",
    "Little Portillo",
-   "Little Shot",
    "Lobotomy",
    "Lower Arwine's",
    "Lower Brand X Cliffs",
    "Lower Ferk's Run",
    "Lower Field",
    "Lower Left Angle",
-   "Lower Magoo",
    "Lower Otto Bahn",
    "Lower Right Angle",
-   "Lucky Shot",
    "Mel's Left",
    "Mel's Right",
    "Melby's",
-   "Memorial Forest",
-   "Middle Ferk's Run",
    "Middle Sluiceway",
    "Morning Glory Bowl",
-   "Mr Magoo",
    "Narnia",
    "Niagaras",
    "Northway Drainage",
@@ -85,18 +97,12 @@ window.RUNFINDER_DAY["crystal"] = {
    "Penny Dawgs",
    "Pinball",
    "Powder 8s",
-   "Pro Course",
    "Pucker's Gulch",
-   "Queens",
-   "Quicksilver",
    "Rabbit Ears",
    "Receiver Chute",
    "Right Angle",
-   "Rolling Knolls",
    "Sasquatch Chute",
    "Screaming Babies",
-   "Sheooard",
-   "Side Burn",
    "Silver Basin",
    "Silver Ridge",
    "Skank Chutes Left",
@@ -109,41 +115,35 @@ window.RUNFINDER_DAY["crystal"] = {
    "Spook Hill",
    "Stump Farm",
    "Summit Chute",
-   "Sunnyside",
    "T-Slot",
    "The Cliff",
    "The Doors",
    "The Nose",
    "Three Way Exit Chute",
-   "Tinkerbell",
    "Toasters",
    "Upper Arwine's",
-   "Upper Boondoggle.",
-   "Upper Ferk's Run",
    "Upper Field",
    "Upper Northway",
    "Upper Otto Bahn",
    "Upper Sluiceway",
-   "Wally's Way",
    "Watch Out for Livestock",
-   "West Face",
    "Whit's End",
    "Willie's Run"
   ],
-  "open_yesterday": [],
-  "yesterday_as_of": "2026-11-19T17:49:05-08:00",
+  "open_yesterday": null,
+  "yesterday_as_of": null,
   "first_open": {},
   "unmatched": []
  },
  "lifts": [
   {
    "name": "Discovery",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
    "name": "Forest Queen Express",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
@@ -163,22 +163,22 @@ window.RUNFINDER_DAY["crystal"] = {
   },
   {
    "name": "Mt. Rainier Gondola",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
    "name": "Chinook Express",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
    "name": "Rainier Express",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
    "name": "Green Valley",
-   "status": "closed",
+   "status": "open",
    "time": null
   },
   {
@@ -192,70 +192,83 @@ window.RUNFINDER_DAY["crystal"] = {
    "time": null
   }
  ],
- "groomed": null,
+ "groomed": {
+  "source": {
+   "name": "Crystal mountain report",
+   "url": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
+   "as_of": "2026-12-11T21:08:01-08:00"
+  },
+  "names": [
+   "Broadway",
+   "Discovery Meadow",
+   "Quicksilver",
+   "Tinkerbell"
+  ],
+  "unmatched": []
+ },
  "snow": {
   "claim": {
    "source": {
     "name": "Crystal snow report",
     "url": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
-    "as_of": "2026-11-11T09:52:26-08:00"
+    "as_of": "2026-12-11T18:00:09-08:00"
    },
-   "surface": "Variable Conditions",
+   "surface": "Obstacles Exist",
    "new_cm": {
-    "overnight": 0.0,
-    "24h": 0.0,
-    "48h": 0.0,
+    "overnight": 30.0,
+    "24h": 33.0,
+    "48h": 38.0,
     "7d": 0.0
    }
   },
   "measured": {
    "source": {
-    "name": "Morse Lake SNOTEL, 5,400 ft",
-    "url": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=642",
-    "as_of": "2026-11-20T14:00:00-08:00"
+    "name": "Open-Meteo model at 5,499 ft (an estimate, not a measurement)",
+    "url": "https://open-meteo.com/en/docs#latitude=46.9353&longitude=-121.4746",
+    "as_of": "2026-12-11T21:00:00-08:00"
    },
    "new_cm": {
-    "24h": 0.0,
-    "72h": 5.6,
-    "7d": null
+    "24h": 2.8,
+    "72h": 12.5,
+    "7d": 14.6
    },
    "temp_c": {
-    "min": -4.8,
-    "max": -0.1
+    "min": -8.3,
+    "max": -4.6
    },
    "thaw_since_snow": false,
-   "days_since_snow": 6,
-   "how": "snow pillow water gain, at the temperature's snow-to-water ratio",
+   "days_since_snow": 1,
+   "how": "model snowfall",
    "quality": null
   },
-  "verdict": "agrees",
-  "verdict_text": null,
-  "condition": "bluebird_firm",
-  "condition_why": "6 days since 5 cm fell. Forecast for lift hours: cloudy, gusts to 27 km/h.",
+  "verdict": "overstated",
+  "verdict_text": "Over 7 days the resort says 0 cm, the data 14.6 cm.",
+  "condition": "wind_lowvis",
+  "condition_why": "Cloud all day and visibility under 1 km forecast.",
   "new_snow": false,
   "forecast": {
    "snow_cm": 0.0,
-   "gust_max": 27.4,
-   "wind_max": 15.8,
-   "cloud_mean": 86.625,
-   "vis_min": 900.0,
-   "temp_max": -2.6
+   "gust_max": 42.8,
+   "wind_max": 20.8,
+   "cloud_mean": 99.5,
+   "vis_min": 300.0,
+   "temp_max": -4.6
   }
  },
  "base": {
   "source": {
    "name": "Crystal snow report",
    "url": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
-   "as_of": "2026-11-11T09:52:26-08:00"
+   "as_of": "2026-12-11T18:00:09-08:00"
   },
-  "cm": 0,
-  "upper_cm": 0,
+  "cm": 91,
+  "upper_cm": 91,
   "season": "early",
-  "check": "Morse Lake SNOTEL (5,400 ft) measures 22.9 cm on the ground."
+  "check": null
  },
  "notes": [
   "Resort status: Closed.",
-  "Crystal Mountain is not yet open for winter operations. Ski Patrol is not currently on duty, and avalanche mitigation is not taking place."
+  "UPHILL TRAVEL STATUS: Not Permitted *Southback is now closed for the season for uphill travel*"
  ],
  "take": null,
  "override": null
