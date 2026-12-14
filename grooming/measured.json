@@ -1,105 +1,203 @@
 {
  "_note": "Measured grooming per map run (analyze.py): the groomed share of open days, for runs with at least 10 open days. Thresholds in analysis.json.",
- "generated": "2026-12-07T02:10:22Z",
+ "generated": "2026-12-14T09:15:45Z",
  "resorts": {
   "sunshine": {
+   "Banff Avenue": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 13,
+    "report_name": "Banff Ave"
+   },
    "Bounty's Bowl": {
     "category": "rarely",
-    "share": 0.167,
-    "open_days": 12,
+    "share": 0.118,
+    "open_days": 17,
     "report_name": "Boutry's Bowl"
    },
-   "Slush Cup": {
-    "category": "never",
-    "share": 0.0,
+   "Cottontail": {
+    "category": "always",
+    "share": 1.0,
     "open_days": 13,
+    "report_name": "Cottontail"
+   },
+   "Fireweed": {
+    "category": "often",
+    "share": 0.846,
+    "open_days": 13,
+    "report_name": "Fire Weed"
+   },
+   "Goat Chicken Gully": {
+    "category": "rarely",
+    "share": 0.154,
+    "open_days": 13,
+    "report_name": "Goat Chicken Gully"
+   },
+   "Jackrabbit": {
+    "category": "rotational",
+    "share": 0.4,
+    "open_days": 10,
+    "report_name": "Jackrabbit"
+   },
+   "Juniper": {
+    "category": "often",
+    "share": 0.692,
+    "open_days": 13,
+    "report_name": "Juniper"
+   },
+   "Kid's Play": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 13,
+    "report_name": "Kid's Play"
+   },
+   "Larch Glade": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 13,
+    "report_name": "Larch Glade"
+   },
+   "Miss Gratz": {
+    "category": "always",
+    "share": 0.909,
+    "open_days": 11,
+    "report_name": "Miss Gratz"
+   },
+   "Short & Sweet": {
+    "category": "always",
+    "share": 0.923,
+    "open_days": 13,
+    "report_name": "Short and Sweet"
+   },
+   "Slush Cup": {
+    "category": "rarely",
+    "share": 0.111,
+    "open_days": 18,
     "report_name": "Slush Cup"
    },
    "Snowsnake": {
     "category": "always",
-    "share": 0.929,
-    "open_days": 14,
+    "share": 0.947,
+    "open_days": 19,
     "report_name": "Snowsnake"
    },
    "Strawberry Face": {
-    "category": "rarely",
-    "share": 0.231,
-    "open_days": 13,
+    "category": "rotational",
+    "share": 0.444,
+    "open_days": 18,
     "report_name": "Strawberry Face"
    },
    "Strawberry Surprise": {
     "category": "never",
     "share": 0.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Strawberry Surprise"
    },
    "The Dell Valley": {
     "category": "always",
     "share": 1.0,
-    "open_days": 14,
+    "open_days": 19,
     "report_name": "The Dell Valley"
+   },
+   "Wolverine": {
+    "category": "often",
+    "share": 0.846,
+    "open_days": 13,
+    "report_name": "Wolverine"
    }
   },
   "louise": {
    "Bald Eagle": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Bald Eagle"
    },
    "Deer Run": {
     "category": "rotational",
-    "share": 0.25,
-    "open_days": 12,
+    "share": 0.471,
+    "open_days": 17,
     "report_name": "Deer Run"
    },
    "Easy Street": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Easy Street"
    },
    "Juniper": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Juniper"
    },
    "Lower Flight": {
     "category": "always",
     "share": 1.0,
-    "open_days": 12,
+    "open_days": 17,
     "report_name": "Lower Flight"
+   },
+   "Pika": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 12,
+    "report_name": "Pika"
    },
    "Sunny Side": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Sunny Side"
    },
    "Sunset Terrace": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 16,
     "report_name": "Sunset Terrace"
    },
    "Upper Wiwaxy": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 16,
     "report_name": "Upper Wiwaxy"
    },
    "Whitehorn Cat Track": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 16,
     "report_name": "Whitehorn Cat Track"
    },
    "Wiwaxy": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 16,
     "report_name": "Wiwaxy"
+   }
+  },
+  "crystal": {
+   "Broadway": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 11,
+    "report_name": "Broadway"
+   },
+   "Discovery Meadow": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 11,
+    "report_name": "Discover Meadow"
+   },
+   "Quicksilver": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 11,
+    "report_name": "Quicksilver"
+   },
+   "Tinkerbell": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 11,
+    "report_name": "Tinkerbell"
    }
   }
  }

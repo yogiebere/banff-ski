@@ -1,111 +1,141 @@
 dimension,value,resort,open_run_days,groomed_run_days,groomed_share
-Days since 2+ in of snow,0 days,all,114,99,0.868
+Days since 2+ in of snow,0 days,all,294,183,0.622
 Days since 2+ in of snow,0 days,copper,72,71,0.986
-Days since 2+ in of snow,0 days,crystal,8,8,1.0
-Days since 2+ in of snow,0 days,louise,6,5,0.833
-Days since 2+ in of snow,0 days,sunshine,28,15,0.536
-Days since 2+ in of snow,1 day,all,81,56,0.691
-Days since 2+ in of snow,1 day,copper,14,14,1.0
-Days since 2+ in of snow,1 day,crystal,14,8,0.571
-Days since 2+ in of snow,1 day,louise,10,9,0.9
-Days since 2+ in of snow,1 day,sunshine,43,25,0.581
-Days since 2+ in of snow,2 days,all,70,47,0.671
-Days since 2+ in of snow,2 days,copper,6,6,1.0
-Days since 2+ in of snow,2 days,crystal,10,4,0.4
+Days since 2+ in of snow,0 days,crystal,38,12,0.316
+Days since 2+ in of snow,0 days,louise,46,30,0.652
+Days since 2+ in of snow,0 days,norquay,10,8,0.8
+Days since 2+ in of snow,0 days,sunshine,128,62,0.484
+Days since 2+ in of snow,1 day,all,261,150,0.575
+Days since 2+ in of snow,1 day,copper,52,52,1.0
+Days since 2+ in of snow,1 day,crystal,50,12,0.24
+Days since 2+ in of snow,1 day,louise,38,22,0.579
+Days since 2+ in of snow,1 day,norquay,10,8,0.8
+Days since 2+ in of snow,1 day,sunshine,111,56,0.505
+Days since 2+ in of snow,2 days,all,151,102,0.675
+Days since 2+ in of snow,2 days,copper,50,47,0.94
+Days since 2+ in of snow,2 days,crystal,47,18,0.383
 Days since 2+ in of snow,2 days,louise,10,9,0.9
 Days since 2+ in of snow,2 days,sunshine,44,28,0.636
-Days since 2+ in of snow,3+ days,all,205,167,0.815
-Days since 2+ in of snow,3+ days,copper,22,22,1.0
-Days since 2+ in of snow,3+ days,louise,97,91,0.938
-Days since 2+ in of snow,3+ days,sunshine,86,54,0.628
-Days since 2+ in of snow,unknown,all,82,67,0.817
+Days since 2+ in of snow,3+ days,all,347,258,0.744
+Days since 2+ in of snow,3+ days,copper,39,39,1.0
+Days since 2+ in of snow,3+ days,crystal,34,12,0.353
+Days since 2+ in of snow,3+ days,louise,120,114,0.95
+Days since 2+ in of snow,3+ days,sunshine,154,93,0.604
+Days since 2+ in of snow,unknown,all,106,87,0.821
 Days since 2+ in of snow,unknown,louise,4,4,1.0
-Days since 2+ in of snow,unknown,norquay,43,43,1.0
+Days since 2+ in of snow,unknown,norquay,67,63,0.94
 Days since 2+ in of snow,unknown,sunshine,35,20,0.571
-New snow (24 h to the morning report),0 in,all,290,230,0.793
-New snow (24 h to the morning report),0 in,copper,36,36,1.0
-New snow (24 h to the morning report),0 in,crystal,24,12,0.5
-New snow (24 h to the morning report),0 in,louise,90,85,0.944
-New snow (24 h to the morning report),0 in,norquay,30,30,1.0
-New snow (24 h to the morning report),0 in,sunshine,110,67,0.609
-New snow (24 h to the morning report),2-6 in,all,110,94,0.855
+New snow (24 h to the morning report),0 in,all,421,332,0.789
+New snow (24 h to the morning report),0 in,copper,92,91,0.989
+New snow (24 h to the morning report),0 in,crystal,40,16,0.4
+New snow (24 h to the morning report),0 in,louise,101,96,0.95
+New snow (24 h to the morning report),0 in,norquay,44,42,0.955
+New snow (24 h to the morning report),0 in,sunshine,144,87,0.604
+New snow (24 h to the morning report),2-6 in,all,163,120,0.736
 New snow (24 h to the morning report),2-6 in,copper,62,61,0.984
-New snow (24 h to the morning report),2-6 in,crystal,4,4,1.0
+New snow (24 h to the morning report),2-6 in,crystal,47,22,0.468
 New snow (24 h to the morning report),2-6 in,louise,16,14,0.875
+New snow (24 h to the morning report),2-6 in,norquay,10,8,0.8
 New snow (24 h to the morning report),2-6 in,sunshine,28,15,0.536
-New snow (24 h to the morning report),6+ in,all,14,14,1.0
+New snow (24 h to the morning report),6+ in,all,184,90,0.489
 New snow (24 h to the morning report),6+ in,copper,10,10,1.0
-New snow (24 h to the morning report),6+ in,crystal,4,4,1.0
-New snow (24 h to the morning report),under 2 in,all,134,95,0.709
-New snow (24 h to the morning report),under 2 in,copper,6,6,1.0
-New snow (24 h to the morning report),under 2 in,louise,21,19,0.905
-New snow (24 h to the morning report),under 2 in,norquay,13,13,1.0
-New snow (24 h to the morning report),under 2 in,sunshine,94,57,0.606
+New snow (24 h to the morning report),6+ in,crystal,34,8,0.235
+New snow (24 h to the morning report),6+ in,louise,40,25,0.625
+New snow (24 h to the morning report),6+ in,sunshine,100,47,0.47
+New snow (24 h to the morning report),under 2 in,all,387,235,0.607
+New snow (24 h to the morning report),under 2 in,copper,49,47,0.959
+New snow (24 h to the morning report),under 2 in,crystal,48,8,0.167
+New snow (24 h to the morning report),under 2 in,louise,61,44,0.721
+New snow (24 h to the morning report),under 2 in,norquay,33,29,0.879
+New snow (24 h to the morning report),under 2 in,sunshine,196,107,0.546
 New snow (24 h to the morning report),unknown,all,4,3,0.75
 New snow (24 h to the morning report),unknown,sunshine,4,3,0.75
-Weekday or weekend,weekday,all,307,246,0.801
-Weekday or weekend,weekday,copper,64,64,1.0
-Weekday or weekend,weekday,crystal,4,4,1.0
-Weekday or weekend,weekday,louise,80,73,0.912
-Weekday or weekend,weekday,norquay,29,29,1.0
-Weekday or weekend,weekday,sunshine,130,76,0.585
-Weekday or weekend,weekend,all,245,190,0.776
-Weekday or weekend,weekend,copper,50,49,0.98
-Weekday or weekend,weekend,crystal,28,16,0.571
-Weekday or weekend,weekend,louise,47,45,0.957
-Weekday or weekend,weekend,norquay,14,14,1.0
-Weekday or weekend,weekend,sunshine,106,66,0.623
-Season stage (base depth),early (under 39 in base),all,552,436,0.79
-Season stage (base depth),early (under 39 in base),copper,114,113,0.991
-Season stage (base depth),early (under 39 in base),crystal,32,20,0.625
-Season stage (base depth),early (under 39 in base),louise,127,118,0.929
-Season stage (base depth),early (under 39 in base),norquay,43,43,1.0
-Season stage (base depth),early (under 39 in base),sunshine,236,142,0.602
-Difficulty,black,all,43,11,0.256
-Difficulty,black,crystal,4,0,0.0
-Difficulty,black,sunshine,39,11,0.282
-Difficulty,blue,all,191,136,0.712
-Difficulty,blue,copper,58,58,1.0
-Difficulty,blue,crystal,8,0,0.0
-Difficulty,blue,louise,25,25,1.0
-Difficulty,blue,sunshine,100,53,0.53
-Difficulty,green,all,318,289,0.909
-Difficulty,green,copper,56,55,0.982
-Difficulty,green,crystal,20,20,1.0
-Difficulty,green,louise,102,93,0.912
-Difficulty,green,norquay,43,43,1.0
-Difficulty,green,sunshine,97,78,0.804
-Pod,(not on the map),all,190,184,0.968
-Pod,(not on the map),copper,114,113,0.991
-Pod,(not on the map),norquay,43,43,1.0
-Pod,(not on the map),sunshine,33,28,0.848
-Pod,Chinook,all,5,5,1.0
-Pod,Chinook,crystal,5,5,1.0
-Pod,Discovery,all,5,5,1.0
-Pod,Discovery,crystal,5,5,1.0
-Pod,Glacier,all,71,71,1.0
-Pod,Glacier,louise,71,71,1.0
-Pod,Gondola to base,all,15,2,0.133
-Pod,Gondola to base,sunshine,15,2,0.133
-Pod,Green Valley,all,10,0,0.0
-Pod,Green Valley,crystal,10,0,0.0
-Pod,Grizzly Gondola,all,12,3,0.25
-Pod,Grizzly Gondola,louise,12,3,0.25
-Pod,Jackrabbit,all,43,40,0.93
-Pod,Jackrabbit,sunshine,43,40,0.93
-Pod,Juniper,all,26,26,1.0
-Pod,Juniper,louise,26,26,1.0
-Pod,Ptarmigan,all,7,7,1.0
-Pod,Ptarmigan,louise,7,7,1.0
-Pod,Quicksilver,all,10,10,1.0
-Pod,Quicksilver,crystal,10,10,1.0
-Pod,Rainier Express,all,2,0,0.0
-Pod,Rainier Express,crystal,2,0,0.0
-Pod,Strawberry,all,70,36,0.514
-Pod,Strawberry,sunshine,70,36,0.514
-Pod,Top of the World,all,11,11,1.0
-Pod,Top of the World,louise,11,11,1.0
-Pod,Wawa,all,12,6,0.5
-Pod,Wawa,sunshine,12,6,0.5
-Pod,Wolverine,all,63,30,0.476
-Pod,Wolverine,sunshine,63,30,0.476
+Weekday or weekend,weekday,all,578,422,0.73
+Weekday or weekend,weekday,copper,110,109,0.991
+Weekday or weekend,weekday,crystal,68,20,0.294
+Weekday or weekend,weekday,louise,115,108,0.939
+Weekday or weekend,weekday,norquay,53,49,0.925
+Weekday or weekend,weekday,sunshine,232,136,0.586
+Weekday or weekend,weekend,all,581,358,0.616
+Weekday or weekend,weekend,copper,103,100,0.971
+Weekday or weekend,weekend,crystal,101,34,0.337
+Weekday or weekend,weekend,louise,103,71,0.689
+Weekday or weekend,weekend,norquay,34,30,0.882
+Weekday or weekend,weekend,sunshine,240,123,0.512
+Season stage (base depth),early (under 39 in base),all,1159,780,0.673
+Season stage (base depth),early (under 39 in base),copper,213,209,0.981
+Season stage (base depth),early (under 39 in base),crystal,169,54,0.32
+Season stage (base depth),early (under 39 in base),louise,218,179,0.821
+Season stage (base depth),early (under 39 in base),norquay,87,79,0.908
+Season stage (base depth),early (under 39 in base),sunshine,472,259,0.549
+Difficulty,black,all,175,27,0.154
+Difficulty,black,copper,3,2,0.667
+Difficulty,black,crystal,32,1,0.031
+Difficulty,black,louise,22,0,0.0
+Difficulty,black,norquay,4,4,1.0
+Difficulty,black,sunshine,114,20,0.175
+Difficulty,blue,all,405,236,0.583
+Difficulty,blue,copper,96,95,0.99
+Difficulty,blue,crystal,81,7,0.086
+Difficulty,blue,louise,43,37,0.86
+Difficulty,blue,norquay,4,4,1.0
+Difficulty,blue,sunshine,181,93,0.514
+Difficulty,green,all,571,517,0.905
+Difficulty,green,copper,114,112,0.982
+Difficulty,green,crystal,48,46,0.958
+Difficulty,green,louise,153,142,0.928
+Difficulty,green,norquay,79,71,0.899
+Difficulty,green,sunshine,177,146,0.825
+Difficulty,very difficult,all,8,0,0.0
+Difficulty,very difficult,crystal,8,0,0.0
+Pod,(not on the map),all,360,326,0.906
+Pod,(not on the map),copper,213,209,0.981
+Pod,(not on the map),louise,8,0,0.0
+Pod,(not on the map),norquay,87,79,0.908
+Pod,(not on the map),sunshine,52,38,0.731
+Pod,Angel,all,10,6,0.6
+Pod,Angel,sunshine,10,6,0.6
+Pod,Chinook,all,11,11,1.0
+Pod,Chinook,crystal,11,11,1.0
+Pod,Discovery,all,11,11,1.0
+Pod,Discovery,crystal,11,11,1.0
+Pod,Forest Queen,all,34,5,0.147
+Pod,Forest Queen,crystal,34,5,0.147
+Pod,Glacier,all,105,101,0.962
+Pod,Glacier,louise,105,101,0.962
+Pod,Gondola to base,all,31,13,0.419
+Pod,Gondola to base,sunshine,31,13,0.419
+Pod,Great Divide,all,6,5,0.833
+Pod,Great Divide,sunshine,6,5,0.833
+Pod,Green Valley,all,56,3,0.054
+Pod,Green Valley,crystal,56,3,0.054
+Pod,Grizzly Gondola,all,21,12,0.571
+Pod,Grizzly Gondola,louise,21,12,0.571
+Pod,High Campbell,all,6,0,0.0
+Pod,High Campbell,crystal,6,0,0.0
+Pod,Jackrabbit,all,73,63,0.863
+Pod,Jackrabbit,sunshine,73,63,0.863
+Pod,Juniper,all,38,38,1.0
+Pod,Juniper,louise,38,38,1.0
+Pod,Northway,all,2,0,0.0
+Pod,Northway,crystal,2,0,0.0
+Pod,Ptarmigan,all,12,12,1.0
+Pod,Ptarmigan,louise,12,12,1.0
+Pod,Quicksilver,all,22,22,1.0
+Pod,Quicksilver,crystal,22,22,1.0
+Pod,Rainier Express,all,27,2,0.074
+Pod,Rainier Express,crystal,27,2,0.074
+Pod,Standish,all,20,3,0.15
+Pod,Standish,sunshine,20,3,0.15
+Pod,Strawberry,all,104,60,0.577
+Pod,Strawberry,sunshine,104,60,0.577
+Pod,Summit front,all,4,0,0.0
+Pod,Summit front,louise,4,0,0.0
+Pod,Teepee Town,all,8,0,0.0
+Pod,Teepee Town,sunshine,8,0,0.0
+Pod,Top of the World,all,30,16,0.533
+Pod,Top of the World,louise,30,16,0.533
+Pod,Wawa,all,50,16,0.32
+Pod,Wawa,sunshine,50,16,0.32
+Pod,Wolverine,all,118,55,0.466
+Pod,Wolverine,sunshine,118,55,0.466
