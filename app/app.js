@@ -106,6 +106,8 @@
     ".rf-warn { background: var(--patrol-soft); color: var(--patrol); border-radius: 6px; padding: 5px 8px; font-weight: 600; }",
     ".rf-ok { color: #1E7A3C; font-weight: 600; } .rf-bad { color: var(--patrol); font-weight: 600; }",
     ".rf-take { border-left: 3px solid var(--gold); padding: 2px 0 2px 8px; font-size: 13.5px; }",
+    ".rf-ov { display: block; width: 100%; max-width: 420px; height: auto; margin: 2px 0 6px; font-family: var(--body, system-ui, sans-serif); }",
+    ".rf-ov-runs { font-size: 12.5px; display: grid; gap: 3px; margin-bottom: 4px; }",
     "@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .rf-ok { color: #6FD08C; } }"
   ].join("\n");
   document.head.appendChild(css);
@@ -172,6 +174,12 @@
             snow: {name: "Lake Louise snow report", url: "https://ski-louise-status-page.vercel.app/status", as_of: feed},
             groom: {name: "Lake Louise grooming report", url: (by["louise-grooming-pdf"] || {}).url, as_of: feed}, model: by["open-meteo"]};
   }
+  // One elevation for the overnight-snow cartoon, as morning.py's tracker_zone().
+  function trackerZone(z) {
+    var sn = z.snow || {}, m = z.model || {}, w = m.snow_temp_c != null;
+    return {elev_m: z.elev_m, cm_overnight: sn.new_overnight_cm, cm_24h: sn.new_24h_cm, model_cm_24h: m.snow_24h_cm,
+            temp_c: w ? m.snow_temp_c : m.temp_c, temp_while: w, rain_mm: m.rain_24h_mm};
+  }
   // yLog: yesterday's day log, used only when the hourly file has no open_yesterday field yet.
   function liveToDay(t, match, yLog) {
     match = match || function (n) { return [n]; };
@@ -234,7 +242,7 @@
       lifts: (t.lifts || []).map(function (l) { return {name: l.name, status: TRACK[l.status] || "closed", time: l.status !== "open" ? l.typical_first_open || null : null}; }),
       groomed: anyGroomed ? {source: src.groom, names: Object.keys(groomed).sort(), unmatched: []} : null,
       snow: {claim: {source: src.snow, surface: null, new_cm: {overnight: claim("new_overnight_cm"), "24h": claim("new_24h_cm"), "48h": claim("new_48h_cm"), "7d": claim("new_7d_cm")}},
-             measured: measured},
+             measured: measured, zones: [low, mid, top].filter(function (z) { return z.elev_m != null; }).map(trackerZone)},
       base: season.base_cm != null ? {source: src.snow, cm: season.base_cm, upper_cm: snow[1].base_cm != null ? snow[1].base_cm : null, season: season.season,
                                        check: season.from && season.from !== "mid-mountain report" ? "Base is the " + season.from + "." : null} : null,
       notes: notesOut
@@ -442,6 +450,178 @@
     if ("base" in todo) { var bb = document.getElementById("basecm"); if (bb) { bb.value = todo.base; bb.dispatchEvent(new Event("input")); } }
   }
 
+  // ---------- overnight snow by elevation: the cartoon in the Snow panel ----------
+  // The user, 2026-12-17: "a cartoony diagram showing the snow at different depths from the night before accumulation,
+  // differentiated by low, medium, high density snow depending on the elevation of the middle of the run".
+  // Density comes from the temperature while the snow fell, with the snow quality rule's cuts (-4 and -1 °C); depth
+  // from the resort's per-zone figures, or, away from them, the same water at that elevation's snow-to-water ratio.
+  var LAPSE = 0.0065;                                  // °C per metre, the standard lapse rate, beyond the zones
+  function slr(t) { return Math.max(8, Math.min(20, 10 - (t + 1) * 0.7)); }   // morning.py ratio(): 10:1 at -1 °C, 20:1 at -14
+  function densityOf(t) { return t == null ? "unknown" : t > 1 ? "rain" : t > -1 ? "high" : t > -4 ? "medium" : "low"; }
+  var DENS = {low: {word: "Light, fluffy", fill: "#ffffff", dot: "#8fc0ec"}, medium: {word: "Medium", fill: "#eaf0f6", dot: "#8ea6bd"},
+              high: {word: "Heavy, wet", fill: "#c2d1df", dot: "#4f7aa3"}, rain: {word: "Rain", fill: "#c2d1df", dot: "#4f7aa3"},
+              unknown: {word: "Density unknown", fill: "#e4e4e4", dot: "#999999"}};
+  var MIDS = null;
+  // Each run's middle elevation: the height with half its length above and half below (its profiles, every piece).
+  function runMids() {
+    if (MIDS) return MIDS;
+    var segs = {};
+    MIDS = {};
+    ((D && D.map && D.map.pieces) || []).forEach(function (p) {
+      if (!p.name) return;
+      (p.profiles || []).forEach(function (pr) {
+        var h = pr.h || [], res = pr.res || 1;
+        for (var i = 0; i + 1 < h.length; i++) (segs[p.name] = segs[p.name] || []).push([(h[i] + h[i + 1]) / 2, res]);
+      });
+    });
+    Object.keys(segs).forEach(function (n) {
+      var a = segs[n].sort(function (x, y) { return y[0] - x[0]; }), tot = 0, run = 0;
+      a.forEach(function (x) { tot += x[1]; });
+      for (var i = 0; i < a.length; i++) { run += a[i][1]; if (run >= tot / 2) { MIDS[n] = a[i][0]; break; } }
+    });
+    return MIDS;
+  }
+  function overnight(day) {
+    var s = day.snow || {}, zs = (s.zones || []).filter(function (z) { return z && z.elev_m != null; })
+      .sort(function (a, b) { return a.elev_m - b.elev_m; });
+    if (!zs.length) return null;
+    // Which figure: the resort's overnight snow, else its 24 h, else the model's 24 h (also when the morning check
+    // found the resort's figure more than the data shows).
+    var keys = s.verdict === "overstated" ? ["model_cm_24h"] : ["cm_overnight", "cm_24h", "model_cm_24h"], key = null;
+    keys.forEach(function (k) { if (!key && zs.some(function (z) { return z[k] != null; })) key = k; });
+    var tZ = zs.filter(function (z) { return z.temp_c != null; }), dZ = key ? zs.filter(function (z) { return z[key] != null; }) : [];
+    function tempAt(e) {
+      if (!tZ.length) return null;
+      var lo = tZ[0], hi = tZ[tZ.length - 1];
+      if (e <= lo.elev_m) return lo.temp_c + (lo.elev_m - e) * LAPSE;
+      if (e >= hi.elev_m) return hi.temp_c - (e - hi.elev_m) * LAPSE;
+      for (var i = 0; i + 1 < tZ.length; i++) if (e <= tZ[i + 1].elev_m) {
+        var f = (e - tZ[i].elev_m) / (tZ[i + 1].elev_m - tZ[i].elev_m); return tZ[i].temp_c + f * (tZ[i + 1].temp_c - tZ[i].temp_c);
+      }
+      return hi.temp_c;
+    }
+    function cmAt(e) {
+      if (!dZ.length) return null;
+      var lo = dZ[0], hi = dZ[dZ.length - 1];
+      if (dZ.length > 1 && e >= lo.elev_m && e <= hi.elev_m) {
+        for (var i = 0; i + 1 < dZ.length; i++) if (e <= dZ[i + 1].elev_m) {
+          var f = (e - dZ[i].elev_m) / (dZ[i + 1].elev_m - dZ[i].elev_m); return dZ[i][key] + f * (dZ[i + 1][key] - dZ[i][key]);
+        }
+      }
+      var z = e < lo.elev_m ? lo : hi, t0 = tempAt(z.elev_m), t1 = tempAt(e);
+      if (t0 == null || t1 == null) return z[key];
+      if (t1 > 1) return 0;                            // rain down there
+      return t0 > 1 ? z[key] : z[key] / slr(t0) * slr(t1);
+    }
+    // The runs: open or expected today; with no run report, every run on the map (not a plan's planned runs).
+    var mids = runMids(), names;
+    var r = day.runs, fromReport = !!(r && ((r.open || []).length || (r.expected || []).length));
+    names = fromReport ? (r.open || []).concat((r.expected || []).map(function (x) { return x.name; }))
+                       : Object.keys(mids).filter(function (n) { return !PLANNED[n]; });
+    var runs = [], seen = {};
+    names.forEach(function (n) { if (!seen[n] && mids[n] != null) { seen[n] = 1; runs.push([n, mids[n]]); } });
+    var els = runs.length ? runs.map(function (x) { return x[1]; }) : zs.map(function (z) { return z.elev_m; });
+    var top = Math.max.apply(null, els), bot = Math.min.apply(null, els), span = top - bot;
+    var n = span < 90 ? 1 : span < 250 ? 2 : span < 450 ? 3 : 4, w = (span || 1) / n;
+    var bands = [];
+    for (var i = 0; i < n; i++) {
+      var hi_ = top - i * w, lo_ = n === 1 ? bot : top - (i + 1) * w, mid = (hi_ + lo_) / 2, t = tempAt(mid), c = cmAt(mid);
+      var cls = densityOf(t);
+      if (cls !== "rain" && c != null && c < 0.5) c = 0;
+      bands.push({hi: hi_, lo: lo_, mid: mid, temp: t, cm: c == null ? null : cls === "rain" ? 0 : c < 10 ? Math.round(c * 2) / 2 : Math.round(c), cls: cls,
+                  runs: runs.filter(function (x) { return i === n - 1 ? x[1] >= lo_ - 1 && x[1] <= hi_ + 1 : x[1] > lo_ && x[1] <= hi_ + (i === 0 ? 1 : 0); })
+                    .sort(function (a, b) { return b[1] - a[1]; }).map(function (x) { return x[0]; })});
+    }
+    return {bands: bands, key: key, zones: zs, fromReport: fromReport, nRuns: runs.length,
+            tempWhile: tZ.some(function (z) { return z.temp_while; }), depthAt: dZ.map(function (z) { return z.elev_m; })};
+  }
+  function inches(cm) { return Math.round(cm / 2.54); }
+  // The cartoon: a mountain cut into elevation bands, and for each band a pile of last night's snow, as tall as it is
+  // deep, filled and faced by its density.
+  function overnightSVG(o) {
+    var B = o.bands, rowH = 62, W = 340, H = B.length * rowH + 14, maxCm = 10;
+    B.forEach(function (b) { if (b.cm != null && b.cm > maxCm) maxCm = b.cm; });
+    var p = ['<svg class="rf-ov" viewBox="0 0 ' + W + " " + H + '" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-label="Overnight snow by elevation">',
+             '<rect x="0" y="0" width="' + W + '" height="' + H + '" rx="12" fill="#dbeefd"/>',
+             '<circle cx="106" cy="16" r="7" fill="#ffe28a"/>'];
+    // The mountain: two cartoon peaks with snowcaps, a few trees at the bottom, and the band lines across it.
+    var mx = 118, base = H - 2;
+    function Y(f) { return (8 + f * (H - 10)).toFixed(1); }
+    p.push('<path d="M2 ' + base + " L2 " + Y(0.74) + " Q14 " + Y(0.6) + " 26 " + Y(0.42) + " L50 " + Y(0.04) + " Q56 " + Y(-0.02) + " 62 " + Y(0.06) +
+           " L74 " + Y(0.3) + " L84 " + Y(0.2) + " Q88 " + Y(0.15) + " 92 " + Y(0.21) + " L" + (mx - 4) + " " + Y(0.62) + " L" + (mx + 2) + " " + base +
+           ' Z" fill="#8aa1b8" stroke="#5d7590" stroke-width="1.5" stroke-linejoin="round"/>');
+    p.push('<path d="M39 ' + Y(0.21) + " L50 " + Y(0.04) + " Q56 " + Y(-0.02) + " 62 " + Y(0.06) + " L71 " + Y(0.24) + " Q67 " + Y(0.29) + " 63 " + Y(0.23) +
+           " Q59 " + Y(0.31) + " 54 " + Y(0.24) + " Q49 " + Y(0.31) + " 45 " + Y(0.24) + " Q42 " + Y(0.27) + " 39 " + Y(0.21) + ' Z" fill="#ffffff"/>');
+    p.push('<path d="M79 ' + Y(0.26) + " L84 " + Y(0.2) + " Q88 " + Y(0.15) + " 92 " + Y(0.21) + " L95 " + Y(0.26) + " Q92 " + Y(0.3) + " 89 " + Y(0.26) +
+           " Q85 " + Y(0.3) + " 79 " + Y(0.26) + ' Z" fill="#ffffff"/>');
+    [[14, 0], [26, 4], [40, -2], [96, 2]].forEach(function (t) {
+      var x = t[0], y = base - 4 + t[1] * 0;
+      p.push('<path d="M' + x + " " + (y - 18) + " l7 13 h-3 l5 6 h-18 l5 -6 h-3 z" + '" fill="#4f8a5b"/>');
+    });
+    B.forEach(function (b, i) {
+      var y0 = 7 + i * rowH, y1 = y0 + rowH, d = DENS[b.cls];
+      if (i) p.push('<line x1="4" x2="' + (W - 6) + '" y1="' + y0 + '" y2="' + y0 + '" stroke="#5f7f9f" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>');
+      p.push('<text x="' + (mx + 6) + '" y="' + (y0 + 22) + '" font-size="11" font-weight="700" fill="#1d3247">' + feet(b.hi).replace(" ft", "") + "–</text>");
+      p.push('<text x="' + (mx + 6) + '" y="' + (y0 + 36) + '" font-size="11" font-weight="700" fill="#1d3247">' + feet(b.lo) + "</text>");
+      p.push('<text x="' + (mx + 6) + '" y="' + (y0 + 50) + '" font-size="10" fill="#3d566e">' + plural(b.runs.length, "run") + "</text>");
+      // The pile, on a strip of old packed snow.
+      var px = 196, pw = 58, gy = y1 - 10;
+      p.push('<rect x="' + (px - 4) + '" y="' + gy + '" width="' + (pw + 8) + '" height="6" rx="3" fill="#a9b9c9"/>');
+      var ph = b.cm ? 8 + b.cm / maxCm * 34 : 0;
+      if (b.cls === "rain") {
+        [0, 1, 2].forEach(function (k) { var x = px + 10 + k * 18, y = gy - 30 + (k % 2) * 8;
+          p.push('<path d="M' + x + " " + y + " q-4 7 0 9 q4 -2 0 -9 z" + '" fill="' + d.dot + '"/>'); });
+      } else if (ph) {
+        var ty = gy - ph, bumps = "M" + px + " " + gy + " L" + px + " " + (ty + 5);
+        for (var k = 0; k < 4; k++) bumps += " q" + (pw / 8) + " -7 " + (pw / 4) + " 0";
+        bumps += " L" + (px + pw) + " " + gy + " Z";
+        p.push('<path d="' + bumps + '" fill="' + d.fill + '" stroke="#6f8aa5" stroke-width="1"/>');
+        // Texture: sparse flakes for light, dots for medium, drips for heavy.
+        var nDots = b.cls === "low" ? 3 : b.cls === "medium" ? 6 : 4;
+        for (var j = 0; j < nDots && ph > 9; j++) {
+          var dx = px + 6 + (j * 37) % (pw - 12), dy = ph >= 14 ? gy - 4 - ((j * 5) % Math.max(2, ph * 0.3)) : ty + 7 + ((j * 13) % Math.max(4, ph - 10));
+          if (ph >= 14 && Math.abs(dx - (px + pw / 2)) < 12) continue;
+          if (b.cls === "low") p.push('<text x="' + dx + '" y="' + (dy + 4) + '" font-size="9" fill="' + d.dot + '">✻</text>');
+          else if (b.cls === "medium") p.push('<circle cx="' + dx + '" cy="' + dy + '" r="1.6" fill="' + d.dot + '"/>');
+          else p.push('<path d="M' + dx + " " + (dy - 2) + " q-2.5 4 0 5.5 q2.5 -1.5 0 -5.5 z" + '" fill="' + d.dot + '"/>');
+        }
+        if (ph >= 14) {                                // a face, once the pile is big enough to wear one
+          var fx = px + pw / 2, fy = ty + Math.min(ph * 0.4, 16);
+          p.push('<circle cx="' + (fx - 6) + '" cy="' + fy + '" r="1.8" fill="#26384a"/><circle cx="' + (fx + 6) + '" cy="' + fy + '" r="1.8" fill="#26384a"/>');
+          var mouth = b.cls === "low" ? "M" + (fx - 5) + " " + (fy + 5) + " q5 5 10 0" : b.cls === "medium" ? "M" + (fx - 4) + " " + (fy + 6) + " h8"
+                    : "M" + (fx - 5) + " " + (fy + 8) + " q5 -4 10 0";
+          p.push('<path d="' + mouth + '" stroke="#26384a" stroke-width="1.6" fill="none" stroke-linecap="round"/>');
+          if (b.cls === "high") p.push('<path d="M' + (fx + 11) + " " + (fy - 4) + ' q-2 3 0 4 q2 -1 0 -4 z" fill="#4f7aa3"/>');
+        }
+      }
+      var big = b.cm == null ? "?" : b.cls === "rain" ? "0 cm" : b.cm + " cm", small = b.cm == null ? "no figure" : b.cls === "rain" ? "rain, no new snow" : b.cm ? inches(b.cm) + " in" : "no new snow";
+      p.push('<text x="' + (px + pw + 10) + '" y="' + (y0 + 24) + '" font-size="14" font-weight="800" fill="#1d3247">' + big + "</text>");
+      p.push('<text x="' + (px + pw + 10) + '" y="' + (y0 + 38) + '" font-size="10" fill="#3d566e">' + small + "</text>");
+      if (b.cm || b.cls === "rain" || b.cls === "unknown")
+        p.push('<text x="' + (px + pw + 10) + '" y="' + (y0 + 51) + '" font-size="10" font-weight="700" fill="' + (b.cls === "low" ? "#2f74b5" : "#3d566e") + '">' + d.word + "</text>");
+    });
+    p.push("</svg>");
+    return p.join("");
+  }
+  function overnightRow(day) {
+    var o = overnight(day);
+    if (!o) return null;
+    var what = {cm_overnight: "the resort's overnight figure", cm_24h: "the resort's 24-hour figure (no overnight one posted)",
+                model_cm_24h: "the model's last 24 hours" + (day.snow && day.snow.verdict === "overstated" ? " (the morning check found the resort's figure high)" : "")}[o.key];
+    var txt = overnightSVG(o) + '<div class="rf-ov-runs">' + o.bands.map(function (b) {
+      var head = "<b>" + feet(b.lo).replace(" ft", "") + "–" + feet(b.hi) + "</b> · " +
+        (b.cm == null ? "no figure" : b.cls === "rain" ? "rain" : b.cm + " cm" + (b.cm ? " " + DENS[b.cls].word.toLowerCase() : "")) +
+        (b.temp != null ? ", about " + String(Math.round(b.temp)).replace("-", "\u2212") + " °C" : "") + " · " + plural(b.runs.length, "run");
+      return b.runs.length ? "<details><summary>" + head + "</summary><p>" + b.runs.map(esc).join(", ") + "</p></details>" : "<div>" + head + "</div>";
+    }).join("") + "</div>";
+    txt += '<div class="small">Each run sits in the band of its middle elevation' + (o.fromReport ? " (runs open or expected today)" : " (every run: no run report)") +
+      ". Depth: " + (what || "no new-snow figure") + (o.depthAt.length === 1 ? ", taken as " + feet(o.depthAt[0]) + " and scaled for the other bands, assuming the same water fell at every height"
+        : o.depthAt.length ? ", at " + o.depthAt.map(feet).join(", ") + ", in between those, and beyond them the same water at that height's snow-to-water ratio" : "") +
+      ". Density from the temperature " + (o.tempWhile ? "while it fell" : "now (no snow fell)") + ", " + LAPSE * 1000 + " °C per 1,000 m beyond the zones" +
+      ": light colder than −4 °C (12:1 snow to water or fluffier), medium −4 to −1 °C, heavy warmer than −1 °C, rain above +1 °C.</div>";
+    return ["Overnight", txt];
+  }
+
   function render(res, busy) {
     var today = document.querySelector(".today");
     if (!today) return;
@@ -483,6 +663,9 @@
         '<span class="src">' + [day.morning_at ? "Verdict and condition: morning check, " + clock(day.morning_at) : "",
           c.source ? "Claim: " + srcLine(c.source) : "", m.source ? "Measured: " + srcLine(m.source) : ""].filter(Boolean).join(" · ") + "</span>"]);
     }
+    // Overnight snow by elevation band: the cartoon.
+    var ov = s ? overnightRow(day) : null;
+    if (ov) rows.push(ov);
     // Base depth, the season it sets, and which runs that adds degrees to.
     var b = day.base;
     if (b && typeof b.cm === "number") {

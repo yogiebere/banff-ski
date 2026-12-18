@@ -426,6 +426,7 @@ def tracker_snapshot(resort, day, root):
     snap = {"schema": 1, "resort": resort, "fetched_at": t["local_time"], "_t": parse_time(t["local_time"]),
             "sources": [runs_src, snow_src, groom_src], "lifts": lifts, "trails": trails, "report": report,
             "stations": [], "measured": measured_, "base": base, "notes_text": text, "forecast_lift": forecast_lift,
+            "zones": [tracker_zone(z) for z in (low, mid, top) if z.get("elev_m") is not None],
             "errors": t.get("errors") or []}
     return snap, ysnaps
 
@@ -581,6 +582,33 @@ def forecast_today(model, day, tz):
             "vis_min": min(vals("visibility_m"), default=None), "temp_max": max(vals("temp_c"), default=None)}
 
 
+def tracker_zone(z):
+    """One elevation of the overnight-snow cartoon (app.js), from a tracker zone: the resort's new snow there, the
+    model's, and the temperature while it fell (the tracker's snow_temp_c; the model's current one if nothing fell)."""
+    sn, m = z.get("snow") or {}, z.get("model") or {}
+    t = m.get("snow_temp_c") if m.get("snow_temp_c") is not None else m.get("temp_c")
+    return {"elev_m": z["elev_m"], "cm_overnight": sn.get("new_overnight_cm"), "cm_24h": sn.get("new_24h_cm"),
+            "model_cm_24h": m.get("snow_24h_cm"), "temp_c": t, "temp_while": m.get("snow_temp_c") is not None,
+            "rain_mm": m.get("rain_24h_mm")}
+
+
+def model_zone(resort, claim_new, model, end):
+    """Crystal's one zone for the cartoon: its single all-mountain new-snow figure, taken as mid-mountain (the model's
+    point), and the model's temperature there while the last 24 h of snow fell, weighted by snowfall."""
+    rows = [r for r in (model or {}).get("rows", []) if end - dt.timedelta(hours=24) < parse_time(r["t"]) <= end]
+    fell = [(r["temp_c"], r["snowfall_cm"]) for r in rows if r.get("temp_c") is not None and (r.get("snowfall_cm") or 0) > 0]
+    tot = sum(s for _, s in fell)
+    if tot > 0:
+        t, while_ = round(sum(t * s for t, s in fell) / tot, 1), True
+    else:
+        recent = [r["temp_c"] for r in rows[-12:] if r.get("temp_c") is not None]
+        t, while_ = (round(sum(recent) / len(recent), 1) if recent else None), False
+    rain = sum(r.get("precip_mm") or 0 for r in rows if (r.get("snowfall_cm") or 0) == 0 and (r.get("temp_c") or -99) > 0)
+    return {"elev_m": RESORTS[resort]["elev_m"], "cm_overnight": claim_new.get("overnight"), "cm_24h": claim_new.get("24h"),
+            "model_cm_24h": round(sum(r.get("snowfall_cm") or 0 for r in rows), 1) if rows else None,
+            "temp_c": t, "temp_while": while_, "rain_mm": round(rain, 1) if rows else None}
+
+
 def snow_section(resort, snap, model, day, end):
     rep = (snap or {}).get("report") or {}
     claim_new = rep.get("new_cm") or {}
@@ -666,6 +694,8 @@ def snow_section(resort, snap, model, day, end):
         "condition": cond, "condition_why": why[0].upper() + why[1:],
         "new_snow": trusted24 is not None and trusted24 >= POWDER_CM,
         "forecast": fc,
+        # Per elevation, for the overnight-snow cartoon: the tracker's three zones (Banff), else one from the model.
+        "zones": (snap or {}).get("zones") or ([model_zone(resort, claim_new, model, end)] if model else []),
     }
 
 
