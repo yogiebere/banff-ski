@@ -1,0 +1,1196 @@
+{
+ "resort": "crystal",
+ "date": "2026-12-20",
+ "checks": [
+  {
+   "fetched_at": "2026-12-20T18:44:47Z",
+   "local_time": "2026-12-20T10:44:47-08:00",
+   "date": "2026-12-20",
+   "report_time": "2026-12-20T10:24:46-0800",
+   "ok": true,
+   "errors": [],
+   "sources": [
+    {
+     "source": "mtnfeed-config",
+     "url": "https://v4.mtnfeed.com/resorts/crystal-mountain.json",
+     "http_status": 200,
+     "bytes": 5078,
+     "sha256": "df8018f33ea3bc3388b489078ecfba78a3d43dc75f070b5eaa53345e3476ac4a",
+     "error": null
+    },
+    {
+     "source": "mtnpowder-feed",
+     "url": "https://mtnpowder.com/feed/v3.json?bearer_token=YUKps_bg1dtxd5ZM-ekRrkUD08tntV6XEJYssuGhWEQ&resortId%5B%5D=80",
+     "http_status": 200,
+     "bytes": 83676,
+     "sha256": "cc4f80b9963146f1307d5743fbdd498f80255f0345d9f043316f45879e822715",
+     "error": null
+    },
+    {
+     "source": "open-meteo",
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=46.9353&longitude=-121.4746&elevation=1676&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
+     "http_status": 200,
+     "bytes": 19179,
+     "sha256": "db3f5dbd1f7fa5f023bde0154621d187d509c1282d42dec232e93e3477c2afd9",
+     "error": null
+    }
+   ],
+   "snow": {
+    "overnight_cm": 5,
+    "new_24h_cm": 18,
+    "new_48h_cm": 61,
+    "new_72h_cm": 51,
+    "new_7d_cm": 0,
+    "base_cm": 165,
+    "temp_c": -7
+   },
+   "model": {
+    "temp_c": -6.1,
+    "tmin_24h_c": -9.0,
+    "tmax_24h_c": -4.2,
+    "snow_24h_cm": 14.1,
+    "snow_48h_cm": 24.1,
+    "snow_72h_cm": 31.0,
+    "snow_7d_cm": 47.7,
+    "hours_above_0_24h": 0,
+    "rain_24h_mm": 0.0
+   },
+   "snotel": {
+    "station": "642:WA:SNTL",
+    "date": "2026-12-19",
+    "depth_in": 64,
+    "swe_in": 15.7,
+    "depth_change_in": 5
+   }
+  }
+ ],
+ "runs": {
+  "After Burn": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Boondoggle": {
+   "difficulty": "black",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T15:02:51Z"
+   ]
+  },
+  "Broadway": {
+   "difficulty": "green",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Discover Meadow": {
+   "difficulty": "green",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Downhill": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Gold Hills": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Little Magoo": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Lower Arwine's": {
+   "difficulty": "green",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Lower Chappelle's": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Lower Magoo": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Mr. Magoo": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Queens": {
+   "difficulty": "green",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Quicksilver": {
+   "difficulty": "green",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Rolling Knolls": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Sideburn": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Snow Garden": {
+   "difficulty": "green",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Stump Farm": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Tinkerbell": {
+   "difficulty": "green",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Upper Chappelle's": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Wally's Way": {
+   "difficulty": "blue",
+   "area": "Lower Mountain",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Berry Patch": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T15:03:42Z"
+   ]
+  },
+  "Bill's Face": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Blazing Elk": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Buck": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Bull Run": {
+   "difficulty": "very difficult",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Deer Fly": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T14:59:02Z"
+   ]
+  },
+  "Exterminator": {
+   "difficulty": "very difficult",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Gandy's Run": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Green Valley": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Grubstake": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Howeirds": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T15:03:45Z"
+   ]
+  },
+  "Huckleberry": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Kelly's Gap Road": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Left Angle Trees": {
+   "difficulty": "very difficult",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T15:03:48Z"
+   ]
+  },
+  "Little Portillo": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Little Shot": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Lower Ferk's": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T14:58:55Z"
+   ]
+  },
+  "Lucky Shot": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Melby's": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T15:03:52Z"
+   ]
+  },
+  "Mel's Left": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Mel's Right": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T15:03:56Z"
+   ]
+  },
+  "Memorial Forest": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Middle Ferk's": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Pro Course": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Right Angle": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T14:57:58Z"
+   ]
+  },
+  "Right Angle Trees": {
+   "difficulty": "very difficult",
+   "area": "Frontside",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Sheppard": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Sled Face": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T15:04:13Z"
+   ]
+  },
+  "Sluiceway": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T15:04:16Z"
+   ]
+  },
+  "Snorting Elk": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Snorting Elk Bowl": {
+   "difficulty": "very difficult",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Sunnyside": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "The Doors": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Upper Arwine's": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Upper Ferk's": {
+   "difficulty": "blue",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "West Face": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Willie's Run": {
+   "difficulty": "black",
+   "area": "Frontside",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Bear Pits": {
+   "difficulty": "very difficult",
+   "area": "High Campbell",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T17:26:40Z"
+   ]
+  },
+  "Campbell Basin": {
+   "difficulty": "very difficult",
+   "area": "High Campbell",
+   "status": [
+    "standby"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Powder Bowl": {
+   "difficulty": "very difficult",
+   "area": "High Campbell",
+   "status": [
+    "standby"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "The Throne": {
+   "difficulty": "very difficult",
+   "area": "High Campbell",
+   "status": [
+    "standby"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Brand X": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Bruce's Bowl": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Employee Housing": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T18:11:22Z"
+   ]
+  },
+  "Glory Days": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "I-5": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Lower Brand-X Cliff": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Lower Otto Bahn": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Morning Glory Bowl": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Niagaras": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Northway": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "O-Meadows": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Paradise": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Paradise Bowl": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Paradise Trees": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Penny Dawg's": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Pucker's Gulch": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Spook Hill": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "The Nose": {
+   "difficulty": "very difficult",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Upper Northway": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Upper Otto Bahn": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Whit's End": {
+   "difficulty": "black",
+   "area": "North",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "A-Basin": {
+   "difficulty": "very difficult",
+   "area": "South",
+   "status": [
+    "standby"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Silver Basin": {
+   "difficulty": "very difficult",
+   "area": "South",
+   "status": [
+    "standby"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Silver King": {
+   "difficulty": "very difficult",
+   "area": "South",
+   "status": [
+    "standby"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  },
+  "Three Way Peak": {
+   "difficulty": "very difficult",
+   "area": "South",
+   "status": [
+    "standby"
+   ],
+   "groomed": [
+    false
+   ],
+   "updated": [
+    "2026-12-20T12:44:08Z"
+   ]
+  }
+ },
+ "model_days": {
+  "2026-12-20": 10.2,
+  "2026-12-19": 8.9,
+  "2026-12-18": 6.9,
+  "2026-12-17": 5.5,
+  "2026-12-16": 0.0,
+  "2026-12-15": 10.1,
+  "2026-12-14": 1.3
+ }
+}
