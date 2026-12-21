@@ -1,203 +1,335 @@
 {
  "_note": "Measured grooming per map run (analyze.py): the groomed share of open days, for runs with at least 10 open days. Thresholds in analysis.json.",
- "generated": "2026-12-14T09:15:45Z",
+ "generated": "2026-12-21T00:01:37Z",
  "resorts": {
   "sunshine": {
    "Banff Avenue": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Banff Ave"
    },
+   "Birdcage": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Birdcage"
+   },
+   "Bluebell": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Bluebell"
+   },
    "Bounty's Bowl": {
-    "category": "rarely",
-    "share": 0.118,
-    "open_days": 17,
+    "category": "rotational",
+    "share": 0.318,
+    "open_days": 22,
     "report_name": "Boutry's Bowl"
+   },
+   "Christmas Trees": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Christmas Tree"
    },
    "Cottontail": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Cottontail"
    },
    "Fireweed": {
     "category": "often",
-    "share": 0.846,
-    "open_days": 13,
+    "share": 0.722,
+    "open_days": 18,
     "report_name": "Fire Weed"
+   },
+   "Forget-Me-Not": {
+    "category": "always",
+    "share": 0.857,
+    "open_days": 14,
+    "report_name": "Forget Me Not"
    },
    "Goat Chicken Gully": {
     "category": "rarely",
-    "share": 0.154,
-    "open_days": 13,
+    "share": 0.111,
+    "open_days": 18,
     "report_name": "Goat Chicken Gully"
    },
    "Jackrabbit": {
     "category": "rotational",
-    "share": 0.4,
-    "open_days": 10,
+    "share": 0.267,
+    "open_days": 15,
     "report_name": "Jackrabbit"
    },
    "Juniper": {
     "category": "often",
-    "share": 0.692,
-    "open_days": 13,
+    "share": 0.778,
+    "open_days": 18,
     "report_name": "Juniper"
    },
    "Kid's Play": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Kid's Play"
    },
    "Larch Glade": {
     "category": "always",
     "share": 1.0,
-    "open_days": 13,
+    "open_days": 18,
     "report_name": "Larch Glade"
+   },
+   "Meadow Park": {
+    "category": "always",
+    "share": 0.917,
+    "open_days": 12,
+    "report_name": "Meadow Park"
    },
    "Miss Gratz": {
     "category": "always",
-    "share": 0.909,
-    "open_days": 11,
+    "share": 0.938,
+    "open_days": 16,
     "report_name": "Miss Gratz"
    },
-   "Short & Sweet": {
+   "Old T-Bar": {
+    "category": "rarely",
+    "share": 0.083,
+    "open_days": 12,
+    "report_name": "Old T-Bar"
+   },
+   "Rock Isle Road": {
     "category": "always",
-    "share": 0.923,
-    "open_days": 13,
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Rock Isle Road"
+   },
+   "Roller Coaster": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Roller Coaster"
+   },
+   "Short & Sweet": {
+    "category": "often",
+    "share": 0.667,
+    "open_days": 18,
     "report_name": "Short and Sweet"
    },
    "Slush Cup": {
-    "category": "rarely",
-    "share": 0.111,
-    "open_days": 18,
+    "category": "rotational",
+    "share": 0.304,
+    "open_days": 23,
     "report_name": "Slush Cup"
    },
    "Snowsnake": {
-    "category": "always",
-    "share": 0.947,
-    "open_days": 19,
+    "category": "often",
+    "share": 0.833,
+    "open_days": 24,
     "report_name": "Snowsnake"
    },
    "Strawberry Face": {
     "category": "rotational",
-    "share": 0.444,
-    "open_days": 18,
+    "share": 0.435,
+    "open_days": 23,
     "report_name": "Strawberry Face"
    },
    "Strawberry Surprise": {
     "category": "never",
     "share": 0.0,
-    "open_days": 18,
+    "open_days": 23,
     "report_name": "Strawberry Surprise"
    },
    "The Dell Valley": {
     "category": "always",
     "share": 1.0,
-    "open_days": 19,
+    "open_days": 24,
     "report_name": "The Dell Valley"
    },
-   "Wolverine": {
+   "Tilton Trail": {
+    "category": "rotational",
+    "share": 0.417,
+    "open_days": 12,
+    "report_name": "Tilton Trail"
+   },
+   "Tin Can Alley": {
     "category": "often",
-    "share": 0.846,
-    "open_days": 13,
+    "share": 0.667,
+    "open_days": 12,
+    "report_name": "Tin Can Alley"
+   },
+   "Tin Can Trees": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Tin Can Trees"
+   },
+   "Trappers": {
+    "category": "rarely",
+    "share": 0.214,
+    "open_days": 14,
+    "report_name": "Trapper's Trail"
+   },
+   "Wawa Bowl": {
+    "category": "rotational",
+    "share": 0.5,
+    "open_days": 12,
+    "report_name": "Wawa Bowl"
+   },
+   "Wolverine": {
+    "category": "always",
+    "share": 0.889,
+    "open_days": 18,
     "report_name": "Wolverine"
+   },
+   "Wolverine Liftline": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 13,
+    "report_name": "Wolverine Liftline"
    }
   },
   "louise": {
    "Bald Eagle": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
+    "open_days": 23,
     "report_name": "Bald Eagle"
    },
    "Deer Run": {
-    "category": "rotational",
-    "share": 0.471,
-    "open_days": 17,
+    "category": "often",
+    "share": 0.591,
+    "open_days": 22,
     "report_name": "Deer Run"
    },
    "Easy Street": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
+    "open_days": 23,
     "report_name": "Easy Street"
    },
    "Juniper": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
+    "open_days": 23,
     "report_name": "Juniper"
    },
    "Lower Flight": {
     "category": "always",
     "share": 1.0,
-    "open_days": 17,
+    "open_days": 22,
     "report_name": "Lower Flight"
    },
    "Pika": {
     "category": "always",
     "share": 1.0,
-    "open_days": 12,
+    "open_days": 17,
     "report_name": "Pika"
    },
    "Sunny Side": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
+    "open_days": 23,
     "report_name": "Sunny Side"
    },
    "Sunset Terrace": {
     "category": "always",
     "share": 1.0,
-    "open_days": 16,
+    "open_days": 21,
     "report_name": "Sunset Terrace"
    },
    "Upper Wiwaxy": {
     "category": "always",
     "share": 1.0,
-    "open_days": 16,
+    "open_days": 21,
     "report_name": "Upper Wiwaxy"
    },
    "Whitehorn Cat Track": {
     "category": "always",
     "share": 1.0,
-    "open_days": 16,
+    "open_days": 21,
     "report_name": "Whitehorn Cat Track"
    },
    "Wiwaxy": {
     "category": "always",
     "share": 1.0,
-    "open_days": 16,
+    "open_days": 21,
     "report_name": "Wiwaxy"
    }
   },
   "crystal": {
+   "Bill's face": {
+    "category": "rotational",
+    "share": 0.462,
+    "open_days": 13,
+    "report_name": "Bill's Face"
+   },
    "Broadway": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 17,
     "report_name": "Broadway"
    },
    "Discovery Meadow": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 17,
     "report_name": "Discover Meadow"
+   },
+   "Green Valley": {
+    "category": "rotational",
+    "share": 0.467,
+    "open_days": 15,
+    "report_name": "Green Valley"
+   },
+   "Grubstake": {
+    "category": "rotational",
+    "share": 0.5,
+    "open_days": 14,
+    "report_name": "Grubstake"
+   },
+   "Little Shot": {
+    "category": "often",
+    "share": 0.7,
+    "open_days": 10,
+    "report_name": "Little Shot"
+   },
+   "Lucky Shot": {
+    "category": "often",
+    "share": 0.7,
+    "open_days": 10,
+    "report_name": "Lucky Shot"
+   },
+   "Pro Course": {
+    "category": "rotational",
+    "share": 0.5,
+    "open_days": 14,
+    "report_name": "Pro Course"
    },
    "Quicksilver": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 17,
     "report_name": "Quicksilver"
    },
    "Tinkerbell": {
     "category": "always",
     "share": 1.0,
-    "open_days": 11,
+    "open_days": 17,
     "report_name": "Tinkerbell"
+   },
+   "Upper Ferk's Run": {
+    "category": "rarely",
+    "share": 0.067,
+    "open_days": 15,
+    "report_name": "Upper Ferk's"
+   },
+   "West Face": {
+    "category": "rarely",
+    "share": 0.143,
+    "open_days": 14,
+    "report_name": "West Face"
    }
   }
  }
