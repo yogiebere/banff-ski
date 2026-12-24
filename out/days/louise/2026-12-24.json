@@ -4,14 +4,16 @@
  "name": "Lake Louise",
  "date": "2026-12-24",
  "slots": [
-  "11:00"
+  "11:00",
+  "12:00"
  ],
  "first_check": "2026-12-24T17:54:06Z",
- "last_check": "2026-12-24T17:54:06Z",
+ "last_check": "2026-12-24T18:22:05Z",
  "lifts": [
   {
    "id": "201",
    "status": [
+    "open",
     "open"
    ],
    "name": "Magic Carpet",
@@ -24,6 +26,7 @@
   {
    "id": "202",
    "status": [
+    "open",
     "open"
    ],
    "name": "Lower Sunny Carpet",
@@ -36,6 +39,7 @@
   {
    "id": "203",
    "status": [
+    "open",
     "open"
    ],
    "name": "Upper Sunny Carpet",
@@ -48,6 +52,7 @@
   {
    "id": "204",
    "status": [
+    "open",
     "open"
    ],
    "name": "Glacier Express",
@@ -60,6 +65,7 @@
   {
    "id": "205",
    "status": [
+    "open",
     "open"
    ],
    "name": "Grizzly Gondola",
@@ -72,6 +78,7 @@
   {
    "id": "206",
    "status": [
+    "open",
     "open"
    ],
    "name": "Top of the World",
@@ -84,6 +91,7 @@
   {
    "id": "207",
    "status": [
+    "open",
     "open"
    ],
    "name": "Summit Chair",
@@ -96,6 +104,7 @@
   {
    "id": "213",
    "status": [
+    "open",
     "open"
    ],
    "name": "Juniper Express",
@@ -108,6 +117,7 @@
   {
    "id": "214",
    "status": [
+    "open",
     "open"
    ],
    "name": "Pipestone Express Chair",
@@ -120,6 +130,7 @@
   {
    "id": "208",
    "status": [
+    "open",
     "open"
    ],
    "name": "Paradise",
@@ -132,6 +143,7 @@
   {
    "id": "210",
    "status": [
+    "open",
     "open"
    ],
    "name": "Ptarmigan",
@@ -144,6 +156,7 @@
   {
    "id": "209",
    "status": [
+    "open",
     "open"
    ],
    "name": "Larch Express",
@@ -156,6 +169,7 @@
   {
    "id": "218",
    "status": [
+    "open",
     "open"
    ],
    "name": "Richardson's Ridge Express",
@@ -170,9 +184,11 @@
   {
    "id": "1",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Men's Downhill",
@@ -186,9 +202,11 @@
   {
    "id": "46",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Flight Chutes 4",
@@ -202,9 +220,11 @@
   {
    "id": "34",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Grizzly Bowl",
@@ -218,9 +238,11 @@
   {
    "id": "35",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Helen's",
@@ -234,9 +256,11 @@
   {
    "id": "36",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Home Run Chutes",
@@ -250,9 +274,11 @@
   {
    "id": "37",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Home Run",
@@ -266,9 +292,11 @@
   {
    "id": "38",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Mirkwood",
@@ -282,9 +310,11 @@
   {
    "id": "39",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Grizzly Gully",
@@ -298,9 +328,11 @@
   {
    "id": "40",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Flight Chutes Cat Track",
@@ -314,9 +346,11 @@
   {
    "id": "41",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Upshoots",
@@ -330,9 +364,11 @@
   {
    "id": "42",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Flight Chutes 1",
@@ -346,9 +382,11 @@
   {
    "id": "43",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Flight Chutes 2",
@@ -362,9 +400,11 @@
   {
    "id": "2",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Upper Juniper",
@@ -378,9 +418,11 @@
   {
    "id": "45",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Flight Chutes 3",
@@ -394,9 +436,11 @@
   {
    "id": "48",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Eagle Flight",
@@ -410,9 +454,11 @@
   {
    "id": "32",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Skyline",
@@ -426,9 +472,11 @@
   {
    "id": "49",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Eagle's Beak",
@@ -442,9 +490,11 @@
   {
    "id": "50",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Lower Flight",
@@ -458,9 +508,11 @@
   {
    "id": "51",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Eagle Trees",
@@ -474,9 +526,11 @@
   {
    "id": "52",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Race Pitch",
@@ -490,9 +544,11 @@
   {
    "id": "53",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Eagle Poma",
@@ -506,9 +562,11 @@
   {
    "id": "54",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Upper Grouse",
@@ -522,9 +580,11 @@
   {
    "id": "55",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Eagle Meadows",
@@ -538,9 +598,11 @@
   {
    "id": "56",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Deer Run",
@@ -554,9 +616,11 @@
   {
    "id": "57",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Wapta",
@@ -570,9 +634,11 @@
   {
    "id": "58",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Upper Meadowlark",
@@ -586,9 +652,11 @@
   {
    "id": "59",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Meadowlark",
@@ -602,9 +670,11 @@
   {
    "id": "60",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lower Grouse",
@@ -618,9 +688,11 @@
   {
    "id": "65",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Pika",
@@ -634,9 +706,11 @@
   {
    "id": "33",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Kernahan's",
@@ -650,9 +724,11 @@
   {
    "id": "44",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Steep & Flat",
@@ -666,9 +742,11 @@
   {
    "id": "31",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Whitehorn Cat Track",
@@ -682,9 +760,11 @@
   {
    "id": "175",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Bearberry",
@@ -698,9 +778,11 @@
   {
    "id": "3",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Juniper",
@@ -714,9 +796,11 @@
   {
    "id": "30",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Jerry's Jungle",
@@ -730,9 +814,11 @@
   {
    "id": "6",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Bald Eagle",
@@ -746,9 +832,11 @@
   {
    "id": "7",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lake Lindsey Way",
@@ -762,9 +850,11 @@
   {
    "id": "8",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Cameron's Way",
@@ -778,9 +868,11 @@
   {
    "id": "9",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Wiwaxy",
@@ -794,9 +886,11 @@
   {
    "id": "10",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Pinecone Way",
@@ -810,9 +904,11 @@
   {
    "id": "12",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Lowest Meadowlark",
@@ -826,9 +922,11 @@
   {
    "id": "13",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Easy Street",
@@ -842,9 +940,11 @@
   {
    "id": "14",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Sunny Side",
@@ -858,9 +958,11 @@
   {
    "id": "173",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Blueberry",
@@ -874,9 +976,11 @@
   {
    "id": "174",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Buffaloberry",
@@ -890,9 +994,11 @@
   {
    "id": "4",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Juniper Jungle",
@@ -906,9 +1012,11 @@
   {
    "id": "176",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Bunchberry",
@@ -922,9 +1030,11 @@
   {
    "id": "24",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Sunset Gully",
@@ -938,9 +1048,11 @@
   {
    "id": "29",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Wrong Turn",
@@ -954,9 +1066,11 @@
   {
    "id": "28",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Upper Wiwaxy",
@@ -970,9 +1084,11 @@
   {
    "id": "27",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Tight Turn",
@@ -986,9 +1102,11 @@
   {
    "id": "17",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Middle Limits",
@@ -1002,9 +1120,11 @@
   {
    "id": "25",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Charlie's Choice",
@@ -1018,9 +1138,11 @@
   {
    "id": "26",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Tickety Chutes",
@@ -1034,9 +1156,11 @@
   {
    "id": "23",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Sunset Terrace",
@@ -1050,9 +1174,11 @@
   {
    "id": "22",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Headwall",
@@ -1066,9 +1192,11 @@
   {
    "id": "21",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Sunset",
@@ -1082,9 +1210,11 @@
   {
    "id": "20",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Headwall Bowl",
@@ -1098,9 +1228,11 @@
   {
    "id": "19",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Outer Limits",
@@ -1114,9 +1246,11 @@
   {
    "id": "18",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Sunset Pocket",
@@ -1130,9 +1264,11 @@
   {
    "id": "62",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ptarmigan Chute 1",
@@ -1146,9 +1282,11 @@
   {
    "id": "63",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ptarmigan Chute 2",
@@ -1162,9 +1300,11 @@
   {
    "id": "64",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ptarmigan Chute 3",
@@ -1178,9 +1318,11 @@
   {
    "id": "66",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Exhibition",
@@ -1194,9 +1336,11 @@
   {
    "id": "67",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ptarmigan Cat Track",
@@ -1210,9 +1354,11 @@
   {
    "id": "68",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Exhibition Trees",
@@ -1226,9 +1372,11 @@
   {
    "id": "69",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ptarmigan Glades",
@@ -1242,9 +1390,11 @@
   {
    "id": "75",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Old Ptarmigan",
@@ -1258,9 +1408,11 @@
   {
    "id": "76",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ptarmigan",
@@ -1274,9 +1426,11 @@
   {
    "id": "77",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Raven",
@@ -1290,9 +1444,11 @@
   {
    "id": "78",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Pika Trees",
@@ -1306,9 +1462,11 @@
   {
    "id": "79",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Alley",
@@ -1322,9 +1480,11 @@
   {
    "id": "80",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Pikaboo",
@@ -1338,9 +1498,11 @@
   {
    "id": "83",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Corridor",
@@ -1354,9 +1516,11 @@
   {
    "id": "84",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "East Bowl",
@@ -1370,9 +1534,11 @@
   {
    "id": "85",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Crow Bowl",
@@ -1386,9 +1552,11 @@
   {
    "id": "86",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "East Bowl Trees",
@@ -1402,9 +1570,11 @@
   {
    "id": "87",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "2/3 Shoulder",
@@ -1418,9 +1588,11 @@
   {
    "id": "88",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Upper Alley",
@@ -1434,9 +1606,11 @@
   {
    "id": "89",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Cowboy",
@@ -1450,9 +1624,11 @@
   {
    "id": "90",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "E.R. 3",
@@ -1466,9 +1642,11 @@
   {
    "id": "91",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Swede's",
@@ -1482,9 +1660,11 @@
   {
    "id": "92",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "The Heart",
@@ -1498,9 +1678,11 @@
   {
    "id": "93",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Powder Pockets",
@@ -1514,9 +1696,11 @@
   {
    "id": "94",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Fenceline Gully",
@@ -1530,9 +1714,11 @@
   {
    "id": "95",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Paradise Bowl",
@@ -1546,9 +1732,11 @@
   {
    "id": "96",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "4/5 Shoulder",
@@ -1562,9 +1750,11 @@
   {
    "id": "97",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Hell's Kitchen",
@@ -1578,9 +1768,11 @@
   {
    "id": "98",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Paradise Cornice",
@@ -1594,9 +1786,11 @@
   {
    "id": "100",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lower 5",
@@ -1610,9 +1804,11 @@
   {
    "id": "82",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lily Pads",
@@ -1626,9 +1822,11 @@
   {
    "id": "101",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "E.R. 6",
@@ -1642,9 +1840,11 @@
   {
    "id": "102",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Big 7",
@@ -1658,9 +1858,11 @@
   {
    "id": "103",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Drop Out",
@@ -1674,9 +1876,11 @@
   {
    "id": "104",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Vertical Cornice",
@@ -1690,9 +1894,11 @@
   {
    "id": "105",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Couloir",
@@ -1706,9 +1912,11 @@
   {
    "id": "106",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Peyto's Pitch",
@@ -1722,9 +1930,11 @@
   {
    "id": "107",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "The Beast",
@@ -1738,9 +1948,11 @@
   {
    "id": "108",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Jackpot",
@@ -1754,9 +1966,11 @@
   {
    "id": "109",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Saddleback",
@@ -1770,9 +1984,11 @@
   {
    "id": "110",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Read's Way",
@@ -1786,9 +2002,11 @@
   {
    "id": "111",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Saddleback Bowl",
@@ -1802,9 +2020,11 @@
   {
    "id": "112",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Hour Glass",
@@ -1818,9 +2038,11 @@
   {
    "id": "113",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Wounded Knee",
@@ -1834,9 +2056,11 @@
   {
    "id": "114",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Kiddie's Corner",
@@ -1850,9 +2074,11 @@
   {
    "id": "115",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Split Rock",
@@ -1866,9 +2092,11 @@
   {
    "id": "116",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Warden's Run",
@@ -1882,9 +2110,11 @@
   {
    "id": "117",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Fourth Gate",
@@ -1898,9 +2128,11 @@
   {
    "id": "118",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Third Gate",
@@ -1914,9 +2146,11 @@
   {
    "id": "119",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Second Gate",
@@ -1930,9 +2164,11 @@
   {
    "id": "120",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Whitehorn 1",
@@ -1946,9 +2182,11 @@
   {
    "id": "121",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ridge Run",
@@ -1962,9 +2200,11 @@
   {
    "id": "123",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Rodney's Ridge",
@@ -1978,9 +2218,11 @@
   {
    "id": "124",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "A Gully",
@@ -1994,9 +2236,11 @@
   {
    "id": "125",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "B Gully",
@@ -2010,9 +2254,11 @@
   {
    "id": "126",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "C Gully",
@@ -2026,9 +2272,11 @@
   {
    "id": "127",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "D Gully",
@@ -2042,9 +2290,11 @@
   {
    "id": "128",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "E Gully",
@@ -2058,9 +2308,11 @@
   {
    "id": "129",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "F Gully",
@@ -2074,9 +2326,11 @@
   {
    "id": "130",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "G Gully",
@@ -2090,9 +2344,11 @@
   {
    "id": "131",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "H Gully",
@@ -2106,9 +2362,11 @@
   {
    "id": "132",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "I Gully",
@@ -2122,9 +2380,11 @@
   {
    "id": "133",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Boomerang",
@@ -2138,9 +2398,11 @@
   {
    "id": "134",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Little Pipestone",
@@ -2154,9 +2416,11 @@
   {
    "id": "135",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Upper Boomerang",
@@ -2170,9 +2434,11 @@
   {
    "id": "136",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Shoulder Roll",
@@ -2186,9 +2452,11 @@
   {
    "id": "137",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Brown Cow",
@@ -2202,9 +2470,11 @@
   {
    "id": "138",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Brown Cow 1st",
@@ -2218,9 +2488,11 @@
   {
    "id": "139",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Brown Cow Main",
@@ -2234,9 +2506,11 @@
   {
    "id": "70",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "North Cornice",
@@ -2250,9 +2524,11 @@
   {
    "id": "71",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Wild Gully",
@@ -2266,9 +2542,11 @@
   {
    "id": "72",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ghostly Gully",
@@ -2282,9 +2560,11 @@
   {
    "id": "73",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lake Pitch",
@@ -2298,9 +2578,11 @@
   {
    "id": "140",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "UNC",
@@ -2314,9 +2596,11 @@
   {
    "id": "141",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Boundary Bowl",
@@ -2330,9 +2614,11 @@
   {
    "id": "142",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Rock Garden",
@@ -2346,9 +2632,11 @@
   {
    "id": "143",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Marmot",
@@ -2362,9 +2650,11 @@
   {
    "id": "144",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Wolverine",
@@ -2378,9 +2668,11 @@
   {
    "id": "145",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "30 Goats",
@@ -2394,9 +2686,11 @@
   {
    "id": "146",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Larch Poma",
@@ -2410,9 +2704,11 @@
   {
    "id": "147",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lynx",
@@ -2426,9 +2722,11 @@
   {
    "id": "148",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Larch",
@@ -2442,9 +2740,11 @@
   {
    "id": "149",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lipalian Chutes",
@@ -2458,9 +2758,11 @@
   {
    "id": "150",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Lookout",
@@ -2474,9 +2776,11 @@
   {
    "id": "151",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Tower 12",
@@ -2490,9 +2794,11 @@
   {
    "id": "152",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Lookout Chutes",
@@ -2506,9 +2812,11 @@
   {
    "id": "153",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Bobcat",
@@ -2522,9 +2830,11 @@
   {
    "id": "154",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Prunepickers",
@@ -2538,9 +2848,11 @@
   {
    "id": "155",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ski Out",
@@ -2554,9 +2866,11 @@
   {
    "id": "177",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Merlin",
@@ -2570,9 +2884,11 @@
   {
    "id": "178",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Skoki",
@@ -2586,9 +2902,11 @@
   {
    "id": "179",
    "status": [
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true
    ],
    "name": "Fossil",
@@ -2602,9 +2920,11 @@
   {
    "id": "180",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Vermillion",
@@ -2618,9 +2938,11 @@
   {
    "id": "181",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Redoubt",
@@ -2634,9 +2956,11 @@
   {
    "id": "156",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Pipestone Ridge",
@@ -2650,9 +2974,11 @@
   {
    "id": "157",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "West Bowl",
@@ -2666,9 +2992,11 @@
   {
    "id": "158",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Temple",
@@ -2682,9 +3010,11 @@
   {
    "id": "159",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Ten Peaks",
@@ -2698,9 +3028,11 @@
   {
    "id": "160",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Instructors Bowl",
@@ -2714,9 +3046,11 @@
   {
    "id": "161",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Outback",
@@ -2730,9 +3064,11 @@
   {
    "id": "162",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "White Rabbit",
@@ -2746,9 +3082,11 @@
   {
    "id": "163",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Instructors Gully",
@@ -2762,9 +3100,11 @@
   {
    "id": "164",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Enchanted Forest",
@@ -2778,9 +3118,11 @@
   {
    "id": "165",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "West Bowl Gully",
@@ -2794,9 +3136,11 @@
   {
    "id": "166",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Doughnut Plains",
@@ -2810,9 +3154,11 @@
   {
    "id": "167",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Maintenance Gully",
@@ -2826,9 +3172,11 @@
   {
    "id": "168",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Maverick",
@@ -2842,9 +3190,11 @@
   {
    "id": "169",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Free Spirit",
@@ -2858,9 +3208,11 @@
   {
    "id": "170",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Oly Slides West",
@@ -2874,9 +3226,11 @@
   {
    "id": "171",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Oly Slides East",
@@ -2890,9 +3244,11 @@
   {
    "id": "172",
    "status": [
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false
    ],
    "name": "Egress",
@@ -2981,6 +3337,95 @@
      "station_wind_kmh": 0,
      "model_wind_kmh": 1.4,
      "model_gust_kmh": 26.3,
+     "new_24h_cm": 0,
+     "snow": {
+      "base_cm": 77,
+      "new_overnight_cm": 0,
+      "new_24h_cm": 0,
+      "new_48h_cm": 1,
+      "new_7d_cm": 48,
+      "season_cm": 208
+     },
+     "quality": "packed_powder",
+     "quality_label": "Packed powder"
+    }
+   ]
+  },
+  {
+   "slot": "12:00",
+   "fetched_at": "2026-12-24T18:22:05Z",
+   "ok": true,
+   "counts": {
+    "reported": {
+     "runs": 88,
+     "lifts": 13,
+     "groomed": 23
+    },
+    "lifts_open": 13,
+    "lifts_total": 13,
+    "runs_open": 88,
+    "runs_total": 171,
+    "runs_groomed": 23,
+    "lifts_standby": 0
+   },
+   "report_updated": {
+    "feed": "2026-12-24T12:20:58-06:00"
+   },
+   "zones": [
+    {
+     "zone": "base",
+     "elev_m": 1645,
+     "temp_c": -10,
+     "station_temp_c": -10,
+     "model_temp_c": -5.5,
+     "wind_kmh": 6,
+     "station_wind_kmh": 6,
+     "model_wind_kmh": 12.0,
+     "model_gust_kmh": 37.1,
+     "new_24h_cm": 0,
+     "snow": {
+      "base_cm": 64,
+      "new_overnight_cm": 0,
+      "new_24h_cm": 0,
+      "new_48h_cm": 1,
+      "new_7d_cm": 40,
+      "season_cm": 173
+     },
+     "quality": "packed_firm",
+     "quality_label": "Packed and firm"
+    },
+    {
+     "zone": "mid",
+     "elev_m": 2042,
+     "temp_c": -10,
+     "station_temp_c": -10,
+     "model_temp_c": -8.1,
+     "wind_kmh": 0,
+     "station_wind_kmh": 0,
+     "model_wind_kmh": 12.0,
+     "model_gust_kmh": 37.1,
+     "new_24h_cm": 0.0,
+     "snow": {
+      "base_cm": null,
+      "new_overnight_cm": null,
+      "new_24h_cm": null,
+      "new_48h_cm": null,
+      "new_7d_cm": null,
+      "season_cm": null
+     },
+     "quality": "packed_firm",
+     "quality_label": "Packed and firm"
+    },
+    {
+     "zone": "summit",
+     "elev_m": 2637,
+     "temp_c": -10,
+     "station_temp_c": -10,
+     "model_temp_c": -14.6,
+     "wind_kmh": 0,
+     "station_wind_kmh": 0,
+     "model_wind_kmh": 0.6,
+     "model_gust_kmh": 24.8,
      "new_24h_cm": 0,
      "snow": {
       "base_cm": 77,

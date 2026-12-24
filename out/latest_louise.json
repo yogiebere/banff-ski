@@ -2,14 +2,14 @@
  "format": "banfftrack/1",
  "resort": "louise",
  "name": "Lake Louise",
- "fetched_at": "2026-12-24T17:54:06Z",
- "local_time": "2026-12-24T11:54:06-06:00",
+ "fetched_at": "2026-12-24T18:22:05Z",
+ "local_time": "2026-12-24T12:22:05-06:00",
  "date": "2026-12-24",
- "slot": "11:00",
+ "slot": "12:00",
  "ok": true,
  "errors": [],
  "report_updated": {
-  "feed": "2026-12-24T11:50:15-06:00"
+  "feed": "2026-12-24T12:20:58-06:00"
  },
  "operations": {
   "resortStatus": "Open",
@@ -2985,15 +2985,15 @@
    "station": {
     "station": "Operations",
     "temp_c": -10,
-    "wind_kmh": 3,
+    "wind_kmh": 6,
     "wind_dir": "N",
-    "observed_at": "2026-12-24T11:45:14-06:00"
+    "observed_at": "2026-12-24T12:20:14-06:00"
    },
    "model": {
-    "temp_c": -6.9,
-    "humidity_pct": 77,
-    "tmin_24h_c": -14.7,
-    "tmax_24h_c": -6.9,
+    "temp_c": -5.5,
+    "humidity_pct": 82,
+    "tmin_24h_c": -12.4,
+    "tmax_24h_c": -5.5,
     "hours_above_0_24h": 0,
     "hours_above_0_72h": 0,
     "hours_since_thaw": null,
@@ -3009,14 +3009,14 @@
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.0,
     "precip_24h_mm": 0.0,
-    "wind_kmh": 13.4,
-    "gust_kmh": 29.9,
-    "wind_dir_deg": 173,
+    "wind_kmh": 12.0,
+    "gust_kmh": 37.1,
+    "wind_dir_deg": 201,
     "wind_max_24h_kmh": 17.0,
     "gust_max_24h_kmh": 39.6,
-    "freezing_level_m": 630.0,
-    "cloud_pct": 12,
-    "weather_code": 0,
+    "freezing_level_m": 850.0,
+    "cloud_pct": 30,
+    "weather_code": 1,
     "next_24h": {
      "snow_cm": 0.0,
      "rain_mm": 0.0,
@@ -3236,7 +3236,7 @@
     "why": "-10 °C now (station Operations)",
     "inputs": {
      "snow_temp_c": null,
-     "tmax_24h_c": -6.9,
+     "tmax_24h_c": -5.5,
      "hours_above_0_24h": 0,
      "hours_above_0_72h": 0,
      "snow_since_thaw_cm": null,
@@ -3271,15 +3271,15 @@
    "station": {
     "station": "SM-Control",
     "temp_c": -10,
-    "wind_kmh": 2,
+    "wind_kmh": 0,
     "wind_dir": "NE",
-    "observed_at": "2026-12-24T11:45:33-06:00"
+    "observed_at": "2026-12-24T12:20:33-06:00"
    },
    "model": {
-    "temp_c": -9.5,
-    "humidity_pct": 77,
-    "tmin_24h_c": -17.2,
-    "tmax_24h_c": -9.5,
+    "temp_c": -8.1,
+    "humidity_pct": 82,
+    "tmin_24h_c": -14.9,
+    "tmax_24h_c": -8.1,
     "hours_above_0_24h": 0,
     "hours_above_0_72h": 0,
     "hours_since_thaw": null,
@@ -3295,14 +3295,14 @@
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.0,
     "precip_24h_mm": 0.0,
-    "wind_kmh": 13.4,
-    "gust_kmh": 29.9,
-    "wind_dir_deg": 173,
+    "wind_kmh": 12.0,
+    "gust_kmh": 37.1,
+    "wind_dir_deg": 201,
     "wind_max_24h_kmh": 17.0,
     "gust_max_24h_kmh": 39.6,
-    "freezing_level_m": 630.0,
-    "cloud_pct": 12,
-    "weather_code": 0,
+    "freezing_level_m": 850.0,
+    "cloud_pct": 30,
+    "weather_code": 1,
     "next_24h": {
      "snow_cm": 0.0,
      "rain_mm": 0.0,
@@ -3522,7 +3522,7 @@
     "why": "-10 °C now (station SM-Control)",
     "inputs": {
      "snow_temp_c": null,
-     "tmax_24h_c": -9.5,
+     "tmax_24h_c": -8.1,
      "hours_above_0_24h": 0,
      "hours_above_0_72h": 0,
      "snow_since_thaw_cm": null,
@@ -3556,47 +3556,47 @@
    "snow_other": {},
    "station": {
     "station": "Paradise-Top",
-    "temp_c": -11,
+    "temp_c": -10,
     "wind_kmh": 0,
-    "wind_dir": "E",
-    "observed_at": "2026-12-24T11:45:45-06:00"
+    "wind_dir": "SW",
+    "observed_at": "2026-12-24T12:20:45-06:00"
    },
    "model": {
-    "temp_c": -16.5,
-    "humidity_pct": 90,
-    "tmin_24h_c": -26.1,
-    "tmax_24h_c": -16.5,
+    "temp_c": -14.6,
+    "humidity_pct": 88,
+    "tmin_24h_c": -23.5,
+    "tmax_24h_c": -14.6,
     "hours_above_0_24h": 0,
     "hours_above_0_72h": 0,
     "hours_since_thaw": null,
     "snow_since_thaw_cm": null,
     "hours_since_snow": 0,
     "snow_1h_cm": 0.21,
-    "snow_12h_cm": 0.5,
-    "snow_24h_cm": 0.5,
-    "snow_48h_cm": 0.5,
+    "snow_12h_cm": 0.7,
+    "snow_24h_cm": 0.7,
+    "snow_48h_cm": 0.7,
     "snow_72h_cm": 1.5,
-    "snow_7d_cm": 13.4,
-    "snow_temp_c": -18.4,
+    "snow_7d_cm": 13.7,
+    "snow_temp_c": -17.2,
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.0,
-    "precip_24h_mm": 0.5,
-    "wind_kmh": 1.4,
-    "gust_kmh": 26.3,
-    "wind_dir_deg": 67,
+    "precip_24h_mm": 0.8,
+    "wind_kmh": 0.6,
+    "gust_kmh": 24.8,
+    "wind_dir_deg": 56,
     "wind_max_24h_kmh": 7.8,
     "gust_max_24h_kmh": 41.8,
-    "freezing_level_m": 1240.0,
+    "freezing_level_m": 1310.0,
     "cloud_pct": 100,
     "weather_code": 73,
     "next_24h": {
-     "snow_cm": 1.8,
+     "snow_cm": 1.6,
      "rain_mm": 0.0,
      "tmin_c": -14.6,
      "tmax_c": -10.8,
-     "wind_max_kmh": 4.9
+     "wind_max_kmh": 5.7
     },
-    "next_72h_snow_cm": 2.5,
+    "next_72h_snow_cm": 2.3,
     "lift_hours": {
      "date": "2026-12-24",
      "snow_cm": 1.4,
@@ -3805,10 +3805,10 @@
     "code": "packed_powder",
     "label": "Packed powder",
     "flags": [],
-    "why": "-11 °C now (station Paradise-Top)",
+    "why": "-10 °C now (station Paradise-Top)",
     "inputs": {
-     "snow_temp_c": -18.4,
-     "tmax_24h_c": -16.5,
+     "snow_temp_c": -17.2,
+     "tmax_24h_c": -14.6,
      "hours_above_0_24h": 0,
      "hours_above_0_72h": 0,
      "snow_since_thaw_cm": null,
@@ -3819,9 +3819,9 @@
      "gust_max_24h_kmh": 41.8,
      "new_24h_cm": 0,
      "new_24h_source": "resort",
-     "temp_now_c": -11,
+     "temp_now_c": -10,
      "temp_now_source": "station Paradise-Top",
-     "model_snow_24h_cm": 0.5,
+     "model_snow_24h_cm": 0.7,
      "resort_new_overnight_cm": 0
     }
    }
@@ -3891,8 +3891,8 @@
    "source": "louise-feed",
    "url": "https://ski-louise-status-page.vercel.app/api/ski-data",
    "http_status": 200,
-   "bytes": 31255,
-   "sha256": "a743ed9ffc226d7b7cfb95f361a90dfb36b783875ad3bf69d0a31ee945bc11d2",
+   "bytes": 31256,
+   "sha256": "aa7d6f3541873392d5356603e1b6b529bd6780e56f1cc0112d9826cec4f6d4c4",
    "error": null
   },
   {
@@ -3915,14 +3915,15 @@
    "source": "open-meteo",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.442%2C51.453%2C51.466&longitude=-116.162%2C-116.149%2C-116.1384&elevation=1645%2C2042%2C2637&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
    "http_status": 200,
-   "bytes": 57109,
-   "sha256": "8b91900ddf11a1c6db1782177548bc6c4b7dd99646cfca8334a9929968816ba8",
+   "bytes": 57111,
+   "sha256": "0546840b040d431ae1f3c8af23deac7e8cbd904e8821e875a8266b0b7b89c88e",
    "error": null
   }
  ],
  "today": {
   "slots": [
-   "11:00"
+   "11:00",
+   "12:00"
   ],
   "changes": []
  }
