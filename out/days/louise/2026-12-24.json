@@ -5,14 +5,16 @@
  "date": "2026-12-24",
  "slots": [
   "11:00",
-  "12:00"
+  "12:00",
+  "13:00"
  ],
  "first_check": "2026-12-24T17:54:06Z",
- "last_check": "2026-12-24T18:22:05Z",
+ "last_check": "2026-12-24T19:29:09Z",
  "lifts": [
   {
    "id": "201",
    "status": [
+    "open",
     "open",
     "open"
    ],
@@ -27,6 +29,7 @@
    "id": "202",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "name": "Lower Sunny Carpet",
@@ -39,6 +42,7 @@
   {
    "id": "203",
    "status": [
+    "open",
     "open",
     "open"
    ],
@@ -53,6 +57,7 @@
    "id": "204",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "name": "Glacier Express",
@@ -65,6 +70,7 @@
   {
    "id": "205",
    "status": [
+    "open",
     "open",
     "open"
    ],
@@ -79,6 +85,7 @@
    "id": "206",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "name": "Top of the World",
@@ -91,6 +98,7 @@
   {
    "id": "207",
    "status": [
+    "open",
     "open",
     "open"
    ],
@@ -105,6 +113,7 @@
    "id": "213",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "name": "Juniper Express",
@@ -117,6 +126,7 @@
   {
    "id": "214",
    "status": [
+    "open",
     "open",
     "open"
    ],
@@ -131,6 +141,7 @@
    "id": "208",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "name": "Paradise",
@@ -143,6 +154,7 @@
   {
    "id": "210",
    "status": [
+    "open",
     "open",
     "open"
    ],
@@ -157,6 +169,7 @@
    "id": "209",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "name": "Larch Express",
@@ -169,6 +182,7 @@
   {
    "id": "218",
    "status": [
+    "open",
     "open",
     "open"
    ],
@@ -185,9 +199,11 @@
    "id": "1",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -203,9 +219,11 @@
    "id": "46",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -221,9 +239,11 @@
    "id": "34",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -239,9 +259,11 @@
    "id": "35",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -257,9 +279,11 @@
    "id": "36",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -275,9 +299,11 @@
    "id": "37",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -293,9 +319,11 @@
    "id": "38",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -311,9 +339,11 @@
    "id": "39",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -329,9 +359,11 @@
    "id": "40",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -347,9 +379,11 @@
    "id": "41",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -365,9 +399,11 @@
    "id": "42",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -383,9 +419,11 @@
    "id": "43",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -401,9 +439,11 @@
    "id": "2",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -419,9 +459,11 @@
    "id": "45",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -437,9 +479,11 @@
    "id": "48",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -455,9 +499,11 @@
    "id": "32",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -473,9 +519,11 @@
    "id": "49",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -491,9 +539,11 @@
    "id": "50",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -509,9 +559,11 @@
    "id": "51",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -527,9 +579,11 @@
    "id": "52",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -545,9 +599,11 @@
    "id": "53",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -563,9 +619,11 @@
    "id": "54",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -581,9 +639,11 @@
    "id": "55",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -599,9 +659,11 @@
    "id": "56",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -617,9 +679,11 @@
    "id": "57",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -635,9 +699,11 @@
    "id": "58",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -653,9 +719,11 @@
    "id": "59",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -671,9 +739,11 @@
    "id": "60",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -689,9 +759,11 @@
    "id": "65",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -707,9 +779,11 @@
    "id": "33",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -725,9 +799,11 @@
    "id": "44",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -743,9 +819,11 @@
    "id": "31",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -761,9 +839,11 @@
    "id": "175",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -779,9 +859,11 @@
    "id": "3",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -797,9 +879,11 @@
    "id": "30",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -815,9 +899,11 @@
    "id": "6",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -833,9 +919,11 @@
    "id": "7",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -851,9 +939,11 @@
    "id": "8",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -869,9 +959,11 @@
    "id": "9",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -887,9 +979,11 @@
    "id": "10",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -905,9 +999,11 @@
    "id": "12",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -923,9 +1019,11 @@
    "id": "13",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -941,9 +1039,11 @@
    "id": "14",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -959,9 +1059,11 @@
    "id": "173",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -977,9 +1079,11 @@
    "id": "174",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -995,9 +1099,11 @@
    "id": "4",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -1013,9 +1119,11 @@
    "id": "176",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1031,9 +1139,11 @@
    "id": "24",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1049,9 +1159,11 @@
    "id": "29",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1067,9 +1179,11 @@
    "id": "28",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -1085,9 +1199,11 @@
    "id": "27",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1103,9 +1219,11 @@
    "id": "17",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1121,9 +1239,11 @@
    "id": "25",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1139,9 +1259,11 @@
    "id": "26",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1157,9 +1279,11 @@
    "id": "23",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -1175,9 +1299,11 @@
    "id": "22",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1193,9 +1319,11 @@
    "id": "21",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -1211,9 +1339,11 @@
    "id": "20",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1229,9 +1359,11 @@
    "id": "19",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1247,9 +1379,11 @@
    "id": "18",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1265,9 +1399,11 @@
    "id": "62",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1283,9 +1419,11 @@
    "id": "63",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1301,9 +1439,11 @@
    "id": "64",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1319,9 +1459,11 @@
    "id": "66",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1337,9 +1479,11 @@
    "id": "67",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1355,9 +1499,11 @@
    "id": "68",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1373,9 +1519,11 @@
    "id": "69",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1391,9 +1539,11 @@
    "id": "75",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1409,9 +1559,11 @@
    "id": "76",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1427,9 +1579,11 @@
    "id": "77",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1445,9 +1599,11 @@
    "id": "78",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1463,9 +1619,11 @@
    "id": "79",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1481,9 +1639,11 @@
    "id": "80",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1499,9 +1659,11 @@
    "id": "83",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1517,9 +1679,11 @@
    "id": "84",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1535,9 +1699,11 @@
    "id": "85",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1553,9 +1719,11 @@
    "id": "86",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1571,9 +1739,11 @@
    "id": "87",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1589,9 +1759,11 @@
    "id": "88",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1607,9 +1779,11 @@
    "id": "89",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1625,9 +1799,11 @@
    "id": "90",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1643,9 +1819,11 @@
    "id": "91",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1661,9 +1839,11 @@
    "id": "92",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1679,9 +1859,11 @@
    "id": "93",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1697,9 +1879,11 @@
    "id": "94",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1715,9 +1899,11 @@
    "id": "95",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1733,9 +1919,11 @@
    "id": "96",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1751,9 +1939,11 @@
    "id": "97",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1769,9 +1959,11 @@
    "id": "98",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1787,9 +1979,11 @@
    "id": "100",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1805,9 +1999,11 @@
    "id": "82",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1823,9 +2019,11 @@
    "id": "101",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1841,9 +2039,11 @@
    "id": "102",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1859,9 +2059,11 @@
    "id": "103",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1877,9 +2079,11 @@
    "id": "104",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1895,9 +2099,11 @@
    "id": "105",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1913,9 +2119,11 @@
    "id": "106",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1931,9 +2139,11 @@
    "id": "107",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1949,9 +2159,11 @@
    "id": "108",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1967,9 +2179,11 @@
    "id": "109",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -1985,9 +2199,11 @@
    "id": "110",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2003,9 +2219,11 @@
    "id": "111",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2021,9 +2239,11 @@
    "id": "112",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2039,9 +2259,11 @@
    "id": "113",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2057,9 +2279,11 @@
    "id": "114",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2075,9 +2299,11 @@
    "id": "115",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2093,9 +2319,11 @@
    "id": "116",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2111,9 +2339,11 @@
    "id": "117",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2129,9 +2359,11 @@
    "id": "118",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2147,9 +2379,11 @@
    "id": "119",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2165,9 +2399,11 @@
    "id": "120",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2183,9 +2419,11 @@
    "id": "121",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2201,9 +2439,11 @@
    "id": "123",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2219,9 +2459,11 @@
    "id": "124",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2237,9 +2479,11 @@
    "id": "125",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2255,9 +2499,11 @@
    "id": "126",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2273,9 +2519,11 @@
    "id": "127",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2291,9 +2539,11 @@
    "id": "128",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2309,9 +2559,11 @@
    "id": "129",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2327,9 +2579,11 @@
    "id": "130",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2345,9 +2599,11 @@
    "id": "131",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2363,9 +2619,11 @@
    "id": "132",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2381,9 +2639,11 @@
    "id": "133",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2399,9 +2659,11 @@
    "id": "134",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2417,9 +2679,11 @@
    "id": "135",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2435,9 +2699,11 @@
    "id": "136",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2453,9 +2719,11 @@
    "id": "137",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2471,9 +2739,11 @@
    "id": "138",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2489,9 +2759,11 @@
    "id": "139",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2507,9 +2779,11 @@
    "id": "70",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2525,9 +2799,11 @@
    "id": "71",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2543,9 +2819,11 @@
    "id": "72",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2561,9 +2839,11 @@
    "id": "73",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2579,9 +2859,11 @@
    "id": "140",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2597,9 +2879,11 @@
    "id": "141",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2615,9 +2899,11 @@
    "id": "142",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2633,9 +2919,11 @@
    "id": "143",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2651,9 +2939,11 @@
    "id": "144",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2669,9 +2959,11 @@
    "id": "145",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2687,9 +2979,11 @@
    "id": "146",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2705,9 +2999,11 @@
    "id": "147",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2723,9 +3019,11 @@
    "id": "148",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -2741,9 +3039,11 @@
    "id": "149",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2759,9 +3059,11 @@
    "id": "150",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -2777,9 +3079,11 @@
    "id": "151",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2795,9 +3099,11 @@
    "id": "152",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2813,9 +3119,11 @@
    "id": "153",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2831,9 +3139,11 @@
    "id": "154",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2849,9 +3159,11 @@
    "id": "155",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2867,9 +3179,11 @@
    "id": "177",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2885,9 +3199,11 @@
    "id": "178",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2903,9 +3219,11 @@
    "id": "179",
    "status": [
     "open",
+    "open",
     "open"
    ],
    "groomed": [
+    true,
     true,
     true
    ],
@@ -2921,9 +3239,11 @@
    "id": "180",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2939,9 +3259,11 @@
    "id": "181",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2957,9 +3279,11 @@
    "id": "156",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2975,9 +3299,11 @@
    "id": "157",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -2993,9 +3319,11 @@
    "id": "158",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3011,9 +3339,11 @@
    "id": "159",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3029,9 +3359,11 @@
    "id": "160",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3047,9 +3379,11 @@
    "id": "161",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3065,9 +3399,11 @@
    "id": "162",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3083,9 +3419,11 @@
    "id": "163",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3101,9 +3439,11 @@
    "id": "164",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3119,9 +3459,11 @@
    "id": "165",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3137,9 +3479,11 @@
    "id": "166",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3155,9 +3499,11 @@
    "id": "167",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3173,9 +3519,11 @@
    "id": "168",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3191,9 +3539,11 @@
    "id": "169",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3209,9 +3559,11 @@
    "id": "170",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3227,9 +3579,11 @@
    "id": "171",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3245,9 +3599,11 @@
    "id": "172",
    "status": [
     "closed",
+    "closed",
     "closed"
    ],
    "groomed": [
+    false,
     false,
     false
    ],
@@ -3426,6 +3782,95 @@
      "station_wind_kmh": 0,
      "model_wind_kmh": 0.6,
      "model_gust_kmh": 24.8,
+     "new_24h_cm": 0,
+     "snow": {
+      "base_cm": 77,
+      "new_overnight_cm": 0,
+      "new_24h_cm": 0,
+      "new_48h_cm": 1,
+      "new_7d_cm": 48,
+      "season_cm": 208
+     },
+     "quality": "packed_powder",
+     "quality_label": "Packed powder"
+    }
+   ]
+  },
+  {
+   "slot": "13:00",
+   "fetched_at": "2026-12-24T19:29:09Z",
+   "ok": true,
+   "counts": {
+    "reported": {
+     "runs": 88,
+     "lifts": 13,
+     "groomed": 23
+    },
+    "lifts_open": 13,
+    "lifts_total": 13,
+    "runs_open": 88,
+    "runs_total": 171,
+    "runs_groomed": 23,
+    "lifts_standby": 0
+   },
+   "report_updated": {
+    "feed": "2026-12-24T13:28:16-06:00"
+   },
+   "zones": [
+    {
+     "zone": "base",
+     "elev_m": 1645,
+     "temp_c": -10,
+     "station_temp_c": -10,
+     "model_temp_c": -4.8,
+     "wind_kmh": 2,
+     "station_wind_kmh": 2,
+     "model_wind_kmh": 13.4,
+     "model_gust_kmh": 44.6,
+     "new_24h_cm": 0,
+     "snow": {
+      "base_cm": 64,
+      "new_overnight_cm": 0,
+      "new_24h_cm": 0,
+      "new_48h_cm": 1,
+      "new_7d_cm": 40,
+      "season_cm": 173
+     },
+     "quality": "packed_firm",
+     "quality_label": "Packed and firm"
+    },
+    {
+     "zone": "mid",
+     "elev_m": 2042,
+     "temp_c": -11,
+     "station_temp_c": -11,
+     "model_temp_c": -7.4,
+     "wind_kmh": 0,
+     "station_wind_kmh": 0,
+     "model_wind_kmh": 13.4,
+     "model_gust_kmh": 44.6,
+     "new_24h_cm": 0.0,
+     "snow": {
+      "base_cm": null,
+      "new_overnight_cm": null,
+      "new_24h_cm": null,
+      "new_48h_cm": null,
+      "new_7d_cm": null,
+      "season_cm": null
+     },
+     "quality": "packed_firm",
+     "quality_label": "Packed and firm"
+    },
+    {
+     "zone": "summit",
+     "elev_m": 2637,
+     "temp_c": -10,
+     "station_temp_c": -10,
+     "model_temp_c": -12.8,
+     "wind_kmh": 0,
+     "station_wind_kmh": 0,
+     "model_wind_kmh": 3.0,
+     "model_gust_kmh": 24.1,
      "new_24h_cm": 0,
      "snow": {
       "base_cm": 77,
