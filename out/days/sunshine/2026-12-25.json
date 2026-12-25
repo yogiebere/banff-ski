@@ -1,0 +1,2478 @@
+{
+ "format": "banfftrack/1",
+ "resort": "sunshine",
+ "name": "Banff Sunshine Village",
+ "date": "2026-12-25",
+ "slots": [
+  "11:00"
+ ],
+ "first_check": "2026-12-25T17:54:38Z",
+ "last_check": "2026-12-25T17:54:38Z",
+ "lifts": [
+  {
+   "id": "105",
+   "status": [
+    "open"
+   ],
+   "name": "Goat's Eye Express Quad",
+   "key": "goats eye express quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "104",
+   "status": [
+    "open"
+   ],
+   "name": "Gondola",
+   "key": "gondola",
+   "area": null,
+   "hours": "8:00am-5:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "98",
+   "status": [
+    "open"
+   ],
+   "name": "Great Divide Express Quad",
+   "key": "great divide express quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "103",
+   "status": [
+    "open"
+   ],
+   "name": "Jackrabbit Fixed Grip Quad",
+   "key": "jackrabbit fixed grip quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "99",
+   "status": [
+    "open"
+   ],
+   "name": "Mitey Mite Conveyor",
+   "key": "mitey mite conveyor",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "107",
+   "status": [
+    "open"
+   ],
+   "name": "Standish Express Quad",
+   "key": "standish express quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "106",
+   "status": [
+    "open"
+   ],
+   "name": "Strawberry Express Quad",
+   "key": "strawberry express quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "97",
+   "status": [
+    "open"
+   ],
+   "name": "Super Angel Luxury Express Six Pack",
+   "key": "super angel luxury express six pack",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "101",
+   "status": [
+    "open"
+   ],
+   "name": "Teepee Town Luxury Express Quad",
+   "key": "teepee town luxury express quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "108",
+   "status": [
+    "open"
+   ],
+   "name": "Tiny Tigers Conveyor",
+   "key": "tiny tigers conveyor",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "102",
+   "status": [
+    "open"
+   ],
+   "name": "Wawa Fixed Grip Quad",
+   "key": "wawa fixed grip quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  },
+  {
+   "id": "100",
+   "status": [
+    "open"
+   ],
+   "name": "Wolverine Express Quad",
+   "key": "wolverine express quad",
+   "area": null,
+   "hours": "9:30am-4:30pm",
+   "first_open": "11:00",
+   "standby_slots": []
+  }
+ ],
+ "runs": [
+  {
+   "id": "110",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Banff Ave",
+   "key": "banff ave",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "111",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Cayuse Creek",
+   "key": "cayuse creek",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "195",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Corral Cut-off",
+   "key": "corral cut off",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "158",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Cottontail",
+   "key": "cottontail",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "112",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Forget Me Not",
+   "key": "forget me not",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "113",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Juniper",
+   "key": "juniper",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "114",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Kid's Play",
+   "key": "kids play",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "500",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Kid's Play Terrain Park",
+   "key": "kids play terrain park",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "488",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Larch Glade",
+   "key": "larch glade",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "115",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Miss Gratz",
+   "key": "miss gratz",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "116",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Powerline",
+   "key": "powerline",
+   "area": "Goat's Eye Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "109",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "B-Line",
+   "key": "b line",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "117",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Bluebell",
+   "key": "bluebell",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "508",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Chicken",
+   "key": "chicken",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "118",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Christmas Tree",
+   "key": "christmas tree",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "503",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Eagle",
+   "key": "eagle",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "119",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lower Canyon",
+   "key": "lower canyon",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "501",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Raptor",
+   "key": "raptor",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "122",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Roller Coaster",
+   "key": "roller coaster",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "123",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Scapegoat",
+   "key": "scapegoat",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "120",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Sergie's Shortcut",
+   "key": "sergies shortcut",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "128",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Short and Sweet",
+   "key": "short and sweet",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "121",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Stampeders Way",
+   "key": "stampeders way",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "124",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Sunshine Coast",
+   "key": "sunshine coast",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "125",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Upper Canyon",
+   "key": "upper canyon",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "126",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Wildfire",
+   "key": "wildfire",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "127",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Wolverine",
+   "key": "wolverine",
+   "area": "Goat's Eye Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "134",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Afterburner",
+   "key": "afterburner",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "129",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Cleavage",
+   "key": "cleavage",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "135",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Eagle Creek",
+   "key": "eagle creek",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "130",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ewe First",
+   "key": "ewe first",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "136",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Fall Line",
+   "key": "fall line",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "137",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Fire Weed",
+   "key": "fire weed",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "495",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Gladerunner",
+   "key": "gladerunner",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "138",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Goat Chicken Glade",
+   "key": "goat chicken glade",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "131",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Goat Chicken Gully",
+   "key": "goat chicken gully",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "141",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Goat Sucker Glade",
+   "key": "goat sucker glade",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "132",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Goat's Head Soup",
+   "key": "goats head soup",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "142",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Jackrabbit",
+   "key": "jackrabbit",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "143",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Middle Canyon",
+   "key": "middle canyon",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "139",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Mother In Law",
+   "key": "mother in law",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "144",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Rolling Thunder",
+   "key": "rolling thunder",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "507",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Sasquatch",
+   "key": "sasquatch",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "145",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Sky Dive",
+   "key": "sky dive",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "496",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Supermodel",
+   "key": "supermodel",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "147",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "The Big Woody",
+   "key": "the big woody",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "133",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Tower 30",
+   "key": "tower 30",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "148",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Trapper's Trail",
+   "key": "trappers trail",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "149",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Wolverine Liftline",
+   "key": "wolverine liftline",
+   "area": "Goat's Eye Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "150",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Eagle Glades",
+   "key": "eagle glades",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "151",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Farside",
+   "key": "farside",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "152",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Freefall",
+   "key": "freefall",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "154",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Hell's Kitchen",
+   "key": "hells kitchen",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "155",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Renegade",
+   "key": "renegade",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "156",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Stampede",
+   "key": "stampede",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "157",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Think Again",
+   "key": "think again",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "502",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Wild West",
+   "key": "wild west",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "153",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Wildside",
+   "key": "wildside",
+   "area": "Goat's Eye Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "491",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Assiniboine Trail",
+   "key": "assiniboine trail",
+   "area": "Lookout Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "159",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Green Run",
+   "key": "green run",
+   "area": "Lookout Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "160",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Grizzly",
+   "key": "grizzly",
+   "area": "Lookout Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "161",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Packers",
+   "key": "packers",
+   "area": "Lookout Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "162",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Pilgrims",
+   "key": "pilgrims",
+   "area": "Lookout Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "163",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Slush Cup",
+   "key": "slush cup",
+   "area": "Lookout Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "165",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "The Yellowhead",
+   "key": "the yellowhead",
+   "area": "Lookout Mountain",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "489",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Barners",
+   "key": "barners",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "201",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Boutry's Bowl",
+   "key": "boutrys bowl",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "167",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Bronze Ecstasy",
+   "key": "bronze ecstasy",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "168",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Cherub",
+   "key": "cherub",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "169",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Highway One",
+   "key": "highway one",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "166",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Red 90",
+   "key": "red 90",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "170",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "South Divide",
+   "key": "south divide",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "504",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Springhill Terrain Park",
+   "key": "springhill terrain park",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "171",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "World Cup Downhill",
+   "key": "world cup downhill",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "172",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Yellowhead North",
+   "key": "yellowhead north",
+   "area": "Lookout Mountain",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "490",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Angel Flight",
+   "key": "angel flight",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "174",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Big Angel",
+   "key": "big angel",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "175",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Boundary Bowl",
+   "key": "boundary bowl",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "176",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Bushwackers",
+   "key": "bushwackers",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "177",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Bye Bye Bowl",
+   "key": "bye bye bowl",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "505",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Divide Terrain Park",
+   "key": "divide terrain park",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "178",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Gold Ecstasy",
+   "key": "gold ecstasy",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "179",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Horto's Revenge",
+   "key": "hortos revenge",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "180",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Little Angel",
+   "key": "little angel",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "181",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "N. Pocket",
+   "key": "n pocket",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "182",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "North Divide",
+   "key": "north divide",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "183",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "OS Pitch",
+   "key": "os pitch",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "184",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Piste Noir",
+   "key": "piste noir",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "185",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Rock Ledges",
+   "key": "rock ledges",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "188",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "S. Pocket",
+   "key": "s pocket",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "186",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Schoolmarm",
+   "key": "schoolmarm",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "187",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Silver Ecstasy",
+   "key": "silver ecstasy",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "173",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "South 205",
+   "key": "south 205",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "190",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Teepee Town Liftline",
+   "key": "teepee town liftline",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "191",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "The Shoulder",
+   "key": "the shoulder",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "189",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "TP Main Chutes",
+   "key": "tp main chutes",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "192",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Viking Ridge",
+   "key": "viking ridge",
+   "area": "Lookout Mountain",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "193",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Delirium Dive",
+   "key": "delirium dive",
+   "area": "Lookout Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "506",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Grizzly Terrain Park",
+   "key": "grizzly terrain park",
+   "area": "Lookout Mountain",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "492",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Angel Gully",
+   "key": "angel gully",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "194",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Borderline",
+   "key": "borderline",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "196",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Creek Run",
+   "key": "creek run",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "197",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Meadow Park",
+   "key": "meadow park",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "497",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Mitey Mite Learning Area",
+   "key": "mitey mite learning area",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "198",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Prune Pickers Pass",
+   "key": "prune pickers pass",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "199",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Rock Isle Road",
+   "key": "rock isle road",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "164",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Springhill",
+   "key": "springhill",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "200",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "The Dell Valley",
+   "key": "the dell valley",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "493",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Tiny Tigers Learning Area",
+   "key": "tiny tigers learning area",
+   "area": "Mount Standish",
+   "level": "green",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "202",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Bunkers",
+   "key": "bunkers",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "203",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Little Bunkers",
+   "key": "little bunkers",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "204",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Snowsnake",
+   "key": "snowsnake",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "205",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Strawberry Face",
+   "key": "strawberry face",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "206",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Strawberry Surprise",
+   "key": "strawberry surprise",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "498",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Strawberry Terrain Park",
+   "key": "strawberry terrain park",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "207",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Tilton Trail",
+   "key": "tilton trail",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "208",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Tin Can Alley",
+   "key": "tin can alley",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "209",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Wawa Bowl",
+   "key": "wawa bowl",
+   "area": "Mount Standish",
+   "level": "blue",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "210",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Big Bunkers",
+   "key": "big bunkers",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "494",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Birdcage",
+   "key": "birdcage",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "211",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Dirty Little Corner",
+   "key": "dirty little corner",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "212",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Donkey's Tail",
+   "key": "donkeys tail",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "228",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Garbage Chutes",
+   "key": "garbage chutes",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "213",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Headwall",
+   "key": "headwall",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "214",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Jerry's Run",
+   "key": "jerrys run",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "215",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Laryx",
+   "key": "laryx",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "216",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Old T-Bar",
+   "key": "old t bar",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "217",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Paris Basin",
+   "key": "paris basin",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "499",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Paris One",
+   "key": "paris one",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "218",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Paris Two",
+   "key": "paris two",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "219",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Shaken Not Stirred",
+   "key": "shaken not stirred",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "220",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Showboat",
+   "key": "showboat",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "221",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Sidewall",
+   "key": "sidewall",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "222",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Standish",
+   "key": "standish",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "223",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Standish Face",
+   "key": "standish face",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "224",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Star Trek",
+   "key": "star trek",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "225",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "The Waterfall",
+   "key": "the waterfall",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "226",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Tin Can Trees",
+   "key": "tin can trees",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "227",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Virgins",
+   "key": "virgins",
+   "area": "Mount Standish",
+   "level": "black",
+   "first_open": "11:00",
+   "standby_slots": [],
+   "groomed_today": false
+  }
+ ],
+ "changes": [],
+ "hourly": [
+  {
+   "slot": "11:00",
+   "fetched_at": "2026-12-25T17:54:38Z",
+   "ok": true,
+   "counts": {
+    "reported": {
+     "lifts_open": 12,
+     "lifts_total": 12,
+     "trails_open": 93,
+     "trails_total": 139
+    },
+    "lifts_open": 12,
+    "lifts_total": 12,
+    "runs_open": 93,
+    "runs_total": 139,
+    "runs_groomed": 43,
+    "lifts_standby": 0
+   },
+   "report_updated": {
+    "conditions": "2026-12-25T07:53:00-06:00"
+   },
+   "zones": [
+    {
+     "zone": "base",
+     "elev_m": 1660,
+     "temp_c": -9.8,
+     "station_temp_c": null,
+     "model_temp_c": -9.8,
+     "wind_kmh": 8.2,
+     "station_wind_kmh": null,
+     "model_wind_kmh": 8.2,
+     "model_gust_kmh": 22.7,
+     "new_24h_cm": 0.0,
+     "snow": {
+      "base_cm": null,
+      "new_overnight_cm": null,
+      "new_24h_cm": null,
+      "new_48h_cm": null,
+      "new_7d_cm": null,
+      "season_cm": null
+     },
+     "quality": "packed_firm",
+     "quality_label": "Packed and firm"
+    },
+    {
+     "zone": "mid",
+     "elev_m": 2160,
+     "temp_c": -11.7,
+     "station_temp_c": null,
+     "model_temp_c": -11.7,
+     "wind_kmh": 20.7,
+     "station_wind_kmh": null,
+     "model_wind_kmh": 20.7,
+     "model_gust_kmh": 37.8,
+     "new_24h_cm": 11,
+     "snow": {
+      "base_cm": 92,
+      "new_overnight_cm": 5,
+      "new_24h_cm": 11,
+      "new_48h_cm": null,
+      "new_7d_cm": 50,
+      "season_cm": 219
+     },
+     "quality": "cold_dry_powder",
+     "quality_label": "Cold, dry powder, wind-affected"
+    },
+    {
+     "zone": "summit",
+     "elev_m": 2730,
+     "temp_c": -16.4,
+     "station_temp_c": null,
+     "model_temp_c": -16.4,
+     "wind_kmh": 25.3,
+     "station_wind_kmh": null,
+     "model_wind_kmh": 25.3,
+     "model_gust_kmh": 40.7,
+     "new_24h_cm": 8,
+     "snow": {
+      "base_cm": 125,
+      "new_overnight_cm": 4,
+      "new_24h_cm": 8,
+      "new_48h_cm": null,
+      "new_7d_cm": 48,
+      "season_cm": 223
+     },
+     "quality": "cold_dry_powder",
+     "quality_label": "Cold, dry powder, wind-affected"
+    }
+   ]
+  }
+ ],
+ "notes": [],
+ "summary_text": "Looks like we made Santa’s nice list, Sunshiners! With a little fresh snow in the forecast for Christmas Eve, it looks like Santa’s dropping off an early Christmas present at Banff Sunshine Village. With all three mountains open, there’s plenty of Canada’s Best Snow to enjoy before the big guy takes flight!"
+}
