@@ -2,14 +2,14 @@
  "format": "banfftrack/1",
  "resort": "louise",
  "name": "Lake Louise",
- "fetched_at": "2026-12-26T16:57:12Z",
- "local_time": "2026-12-26T10:57:12-06:00",
+ "fetched_at": "2026-12-26T17:24:18Z",
+ "local_time": "2026-12-26T11:24:18-06:00",
  "date": "2026-12-26",
- "slot": "10:00",
+ "slot": "11:00",
  "ok": true,
  "errors": [],
  "report_updated": {
-  "feed": "2026-12-26T10:53:49-06:00"
+  "feed": "2026-12-26T11:23:16-06:00"
  },
  "operations": {
   "resortStatus": "Open",
@@ -2984,14 +2984,14 @@
    "snow_other": {},
    "station": {
     "station": "Operations",
-    "temp_c": -14,
+    "temp_c": -13,
     "wind_kmh": 0,
     "wind_dir": "N",
-    "observed_at": "2026-12-26T10:50:14-06:00"
+    "observed_at": "2026-12-26T11:20:14-06:00"
    },
    "model": {
-    "temp_c": -11.1,
-    "humidity_pct": 66,
+    "temp_c": -10.5,
+    "humidity_pct": 75,
     "tmin_24h_c": -11.1,
     "tmax_24h_c": -6.4,
     "hours_above_0_24h": 0,
@@ -3009,18 +3009,18 @@
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.0,
     "precip_24h_mm": 0.0,
-    "wind_kmh": 10.7,
-    "gust_kmh": 10.8,
-    "wind_dir_deg": 59,
+    "wind_kmh": 9.9,
+    "gust_kmh": 10.1,
+    "wind_dir_deg": 68,
     "wind_max_24h_kmh": 44.9,
     "gust_max_24h_kmh": 45.0,
-    "freezing_level_m": 0.0,
-    "cloud_pct": 7,
-    "weather_code": 0,
+    "freezing_level_m": 80.0,
+    "cloud_pct": 90,
+    "weather_code": 3,
     "next_24h": {
      "snow_cm": 0.0,
      "rain_mm": 0.0,
-     "tmin_c": -10.5,
+     "tmin_c": -10.3,
      "tmax_c": -4.7,
      "wind_max_kmh": 22.1
     },
@@ -3235,7 +3235,7 @@
     "flags": [
      "wind"
     ],
-    "why": "3 cm new in 24 h (resort); -14 °C now (station Operations); wind to 45 km/h, gusts 45",
+    "why": "3 cm new in 24 h (resort); -13 °C now (station Operations); wind to 45 km/h, gusts 45",
     "inputs": {
      "snow_temp_c": null,
      "tmax_24h_c": -6.4,
@@ -3249,7 +3249,7 @@
      "gust_max_24h_kmh": 45.0,
      "new_24h_cm": 3,
      "new_24h_source": "resort",
-     "temp_now_c": -14,
+     "temp_now_c": -13,
      "temp_now_source": "station Operations",
      "model_snow_24h_cm": 0.0,
      "resort_new_overnight_cm": 1
@@ -3273,13 +3273,13 @@
    "station": {
     "station": "SM-Control",
     "temp_c": -11,
-    "wind_kmh": 0,
-    "wind_dir": "N",
-    "observed_at": "2026-12-26T10:50:34-06:00"
+    "wind_kmh": 2,
+    "wind_dir": "NE",
+    "observed_at": "2026-12-26T11:20:33-06:00"
    },
    "model": {
-    "temp_c": -13.7,
-    "humidity_pct": 66,
+    "temp_c": -13.1,
+    "humidity_pct": 75,
     "tmin_24h_c": -13.7,
     "tmax_24h_c": -9.0,
     "hours_above_0_24h": 0,
@@ -3297,18 +3297,18 @@
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.0,
     "precip_24h_mm": 0.0,
-    "wind_kmh": 10.7,
-    "gust_kmh": 10.8,
-    "wind_dir_deg": 59,
+    "wind_kmh": 9.9,
+    "gust_kmh": 10.1,
+    "wind_dir_deg": 68,
     "wind_max_24h_kmh": 44.9,
     "gust_max_24h_kmh": 45.0,
-    "freezing_level_m": 0.0,
-    "cloud_pct": 7,
-    "weather_code": 0,
+    "freezing_level_m": 80.0,
+    "cloud_pct": 90,
+    "weather_code": 3,
     "next_24h": {
      "snow_cm": 0.0,
      "rain_mm": 0.0,
-     "tmin_c": -13.1,
+     "tmin_c": -12.8,
      "tmax_c": -7.3,
      "wind_max_kmh": 22.1
     },
@@ -3561,36 +3561,36 @@
    "station": {
     "station": "Paradise-Top",
     "temp_c": -12,
-    "wind_kmh": 2,
+    "wind_kmh": 0,
     "wind_dir": "E",
-    "observed_at": "2026-12-26T10:50:46-06:00"
+    "observed_at": "2026-12-26T11:20:45-06:00"
    },
    "model": {
-    "temp_c": -19.3,
-    "humidity_pct": 80,
+    "temp_c": -17.3,
+    "humidity_pct": 78,
     "tmin_24h_c": -21.0,
     "tmax_24h_c": -12.4,
     "hours_above_0_24h": 0,
     "hours_above_0_72h": 0,
     "hours_since_thaw": null,
     "snow_since_thaw_cm": null,
-    "hours_since_snow": 35,
+    "hours_since_snow": 36,
     "snow_1h_cm": 0.0,
     "snow_12h_cm": 0.0,
-    "snow_24h_cm": 0.6,
-    "snow_48h_cm": 2.9,
+    "snow_24h_cm": 0.5,
+    "snow_48h_cm": 2.7,
     "snow_72h_cm": 3.3,
     "snow_7d_cm": 8.9,
-    "snow_temp_c": -14.5,
+    "snow_temp_c": -14.4,
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.1,
-    "precip_24h_mm": 0.8,
-    "wind_kmh": 4.1,
-    "gust_kmh": 18.7,
-    "wind_dir_deg": 105,
+    "precip_24h_mm": 0.7,
+    "wind_kmh": 5.9,
+    "gust_kmh": 23.4,
+    "wind_dir_deg": 108,
     "wind_max_24h_kmh": 5.9,
     "gust_max_24h_kmh": 27.7,
-    "freezing_level_m": 1110.0,
+    "freezing_level_m": 1120.0,
     "cloud_pct": 100,
     "weather_code": 45,
     "next_24h": {
@@ -3811,12 +3811,12 @@
     "flags": [],
     "why": "4 cm new in 24 h (resort); fell at about -14 °C (~68 kg/m³); -12 °C now (station Paradise-Top)",
     "inputs": {
-     "snow_temp_c": -14.5,
+     "snow_temp_c": -14.4,
      "tmax_24h_c": -12.4,
      "hours_above_0_24h": 0,
      "hours_above_0_72h": 0,
      "snow_since_thaw_cm": null,
-     "hours_since_snow": 35,
+     "hours_since_snow": 36,
      "snow_72h_cm": 3.3,
      "rain_48h_mm": 0.1,
      "wind_max_24h_kmh": 5.9,
@@ -3825,7 +3825,7 @@
      "new_24h_source": "resort",
      "temp_now_c": -12,
      "temp_now_source": "station Paradise-Top",
-     "model_snow_24h_cm": 0.6,
+     "model_snow_24h_cm": 0.5,
      "resort_new_overnight_cm": 1
     }
    }
@@ -3895,8 +3895,8 @@
    "source": "louise-feed",
    "url": "https://ski-louise-status-page.vercel.app/api/ski-data",
    "http_status": 200,
-   "bytes": 33830,
-   "sha256": "a1129d51724693a328cfa0f679334d5d8692f0b6375fb2bea1b1e49f7b8552ec",
+   "bytes": 33831,
+   "sha256": "569dce80e961f1753124dbd9788c3b380b36a229ef12fde28e50f3d02538868c",
    "error": null
   },
   {
@@ -3919,14 +3919,15 @@
    "source": "open-meteo",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.442%2C51.453%2C51.466&longitude=-116.162%2C-116.149%2C-116.1384&elevation=1645%2C2042%2C2637&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
    "http_status": 200,
-   "bytes": 57030,
-   "sha256": "f9e9d00c4ff6f2b0184074f6189a9bd9a6ab78363660362d95a0e8d32ee69f8d",
+   "bytes": 57029,
+   "sha256": "7fa778c494c65bf7a6cf30c98f7d495537c992a13d44b5a732905513720fc87e",
    "error": null
   }
  ],
  "today": {
   "slots": [
-   "10:00"
+   "10:00",
+   "11:00"
   ],
   "changes": []
  }
