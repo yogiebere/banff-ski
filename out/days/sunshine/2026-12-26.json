@@ -8,7 +8,7 @@
   "11:00"
  ],
  "first_check": "2026-12-26T16:57:12Z",
- "last_check": "2026-12-26T17:24:18Z",
+ "last_check": "2026-12-26T17:59:40Z",
  "lifts": [
   {
    "id": "105",
@@ -1828,19 +1828,19 @@
    "id": "173",
    "status": [
     "closed",
-    "closed"
+    "open"
    ],
    "groomed": [
     false,
-    false
+    true
    ],
    "name": "South 205",
    "key": "south 205",
    "area": "Lookout Mountain",
    "level": "black",
-   "first_open": null,
+   "first_open": "11:00",
    "standby_slots": [],
-   "groomed_today": false
+   "groomed_today": true
   },
   {
    "id": "190",
@@ -2671,7 +2671,26 @@
    "groomed_today": false
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "slot": "11:00",
+   "kind": "run",
+   "id": "173",
+   "name": "South 205",
+   "field": "status",
+   "from": "closed",
+   "to": "open"
+  },
+  {
+   "slot": "11:00",
+   "kind": "run",
+   "id": "173",
+   "name": "South 205",
+   "field": "groomed",
+   "from": false,
+   "to": true
+  }
+ ],
  "hourly": [
   {
    "slot": "10:00",
@@ -2765,36 +2784,36 @@
   },
   {
    "slot": "11:00",
-   "fetched_at": "2026-12-26T17:24:18Z",
+   "fetched_at": "2026-12-26T17:59:40Z",
    "ok": true,
    "counts": {
     "reported": {
      "lifts_open": 12,
      "lifts_total": 12,
-     "trails_open": 94,
+     "trails_open": 95,
      "trails_total": 139
     },
     "lifts_open": 12,
     "lifts_total": 12,
-    "runs_open": 94,
+    "runs_open": 95,
     "runs_total": 139,
-    "runs_groomed": 43,
+    "runs_groomed": 44,
     "lifts_standby": 0
    },
    "report_updated": {
-    "conditions": "2026-12-26T08:45:00-06:00"
+    "conditions": "2026-12-26T11:40:00-06:00"
    },
    "zones": [
     {
      "zone": "base",
      "elev_m": 1660,
-     "temp_c": -8.1,
+     "temp_c": -8.2,
      "station_temp_c": null,
-     "model_temp_c": -8.1,
-     "wind_kmh": 9.3,
+     "model_temp_c": -8.2,
+     "wind_kmh": 4.8,
      "station_wind_kmh": null,
-     "model_wind_kmh": 9.3,
-     "model_gust_kmh": 9.0,
+     "model_wind_kmh": 4.8,
+     "model_gust_kmh": 6.1,
      "new_24h_cm": 0.0,
      "snow": {
       "base_cm": null,
@@ -2813,10 +2832,10 @@
      "temp_c": -9.6,
      "station_temp_c": null,
      "model_temp_c": -9.6,
-     "wind_kmh": 14.9,
+     "wind_kmh": 18.3,
      "station_wind_kmh": null,
-     "model_wind_kmh": 14.9,
-     "model_gust_kmh": 28.4,
+     "model_wind_kmh": 18.3,
+     "model_gust_kmh": 30.2,
      "new_24h_cm": 3,
      "snow": {
       "base_cm": 94,
@@ -2832,13 +2851,13 @@
     {
      "zone": "summit",
      "elev_m": 2730,
-     "temp_c": -14.3,
+     "temp_c": -14.1,
      "station_temp_c": null,
-     "model_temp_c": -14.3,
-     "wind_kmh": 19.2,
+     "model_temp_c": -14.1,
+     "wind_kmh": 21.8,
      "station_wind_kmh": null,
-     "model_wind_kmh": 19.2,
-     "model_gust_kmh": 29.5,
+     "model_wind_kmh": 21.8,
+     "model_gust_kmh": 33.1,
      "new_24h_cm": 4,
      "snow": {
       "base_cm": 127,

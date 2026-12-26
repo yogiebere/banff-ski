@@ -2,14 +2,14 @@
  "format": "banfftrack/1",
  "resort": "louise",
  "name": "Lake Louise",
- "fetched_at": "2026-12-26T17:24:18Z",
- "local_time": "2026-12-26T11:24:18-06:00",
+ "fetched_at": "2026-12-26T17:59:40Z",
+ "local_time": "2026-12-26T11:59:40-06:00",
  "date": "2026-12-26",
  "slot": "11:00",
  "ok": true,
  "errors": [],
  "report_updated": {
-  "feed": "2026-12-26T11:23:16-06:00"
+  "feed": "2026-12-26T11:58:16-06:00"
  },
  "operations": {
   "resortStatus": "Open",
@@ -2984,15 +2984,15 @@
    "snow_other": {},
    "station": {
     "station": "Operations",
-    "temp_c": -13,
+    "temp_c": -12,
     "wind_kmh": 0,
     "wind_dir": "N",
-    "observed_at": "2026-12-26T11:20:14-06:00"
+    "observed_at": "2026-12-26T11:50:14-06:00"
    },
    "model": {
-    "temp_c": -10.5,
-    "humidity_pct": 75,
-    "tmin_24h_c": -11.1,
+    "temp_c": -9.9,
+    "humidity_pct": 72,
+    "tmin_24h_c": -11.0,
     "tmax_24h_c": -6.4,
     "hours_above_0_24h": 0,
     "hours_above_0_72h": 0,
@@ -3009,19 +3009,19 @@
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.0,
     "precip_24h_mm": 0.0,
-    "wind_kmh": 9.9,
-    "gust_kmh": 10.1,
-    "wind_dir_deg": 68,
+    "wind_kmh": 9.8,
+    "gust_kmh": 12.2,
+    "wind_dir_deg": 95,
     "wind_max_24h_kmh": 44.9,
     "gust_max_24h_kmh": 45.0,
-    "freezing_level_m": 80.0,
-    "cloud_pct": 90,
-    "weather_code": 3,
+    "freezing_level_m": 180.0,
+    "cloud_pct": 17,
+    "weather_code": 0,
     "next_24h": {
      "snow_cm": 0.0,
      "rain_mm": 0.0,
-     "tmin_c": -10.3,
-     "tmax_c": -4.7,
+     "tmin_c": -8.6,
+     "tmax_c": -4.2,
      "wind_max_kmh": 22.1
     },
     "next_72h_snow_cm": 0.0,
@@ -3029,12 +3029,12 @@
      "date": "2026-12-26",
      "snow_cm": 0.0,
      "rain_mm": 0.0,
-     "temp_min_c": -11.1,
-     "temp_max_c": -4.7,
-     "wind_max_kmh": 16.5,
-     "gust_max_kmh": 31.7,
-     "cloud_mean_pct": 75,
-     "vis_min_m": 18300.0,
+     "temp_min_c": -10.8,
+     "temp_max_c": -4.2,
+     "wind_max_kmh": 15.8,
+     "gust_max_kmh": 40.3,
+     "cloud_mean_pct": 55,
+     "vis_min_m": 14700.0,
      "hours": [
       {
        "time": "09:00",
@@ -3049,46 +3049,46 @@
       },
       {
        "time": "10:00",
-       "temp_c": -11.1,
+       "temp_c": -10.8,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 7,
-       "wind_kmh": 10.7,
-       "gust_kmh": 10.8,
-       "vis_m": 21100.0,
+       "cloud_pct": 0,
+       "wind_kmh": 10.3,
+       "gust_kmh": 10.1,
+       "vis_m": 22100.0,
        "weather_code": 0
       },
       {
        "time": "11:00",
-       "temp_c": -10.5,
+       "temp_c": -9.9,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 90,
-       "wind_kmh": 9.9,
-       "gust_kmh": 10.1,
-       "vis_m": 19900.0,
-       "weather_code": 3
+       "cloud_pct": 17,
+       "wind_kmh": 9.8,
+       "gust_kmh": 12.2,
+       "vis_m": 19200.0,
+       "weather_code": 0
       },
       {
        "time": "12:00",
-       "temp_c": -10.3,
+       "temp_c": -8.1,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 100,
-       "wind_kmh": 9.9,
-       "gust_kmh": 10.1,
-       "vis_m": 18300.0,
-       "weather_code": 3
+       "cloud_pct": 31,
+       "wind_kmh": 9.5,
+       "gust_kmh": 11.9,
+       "vis_m": 16800.0,
+       "weather_code": 1
       },
       {
        "time": "13:00",
-       "temp_c": -8.6,
+       "temp_c": -7.9,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 100,
-       "wind_kmh": 8.7,
-       "gust_kmh": 13.0,
-       "vis_m": 19300.0,
+       "cloud_pct": 90,
+       "wind_kmh": 9.4,
+       "gust_kmh": 11.2,
+       "vis_m": 14700.0,
        "weather_code": 3
       },
       {
@@ -3097,31 +3097,31 @@
        "snow_cm": 0.0,
        "rain_mm": 0.0,
        "cloud_pct": 100,
-       "wind_kmh": 11.6,
-       "gust_kmh": 16.9,
-       "vis_m": 20600.0,
+       "wind_kmh": 9.0,
+       "gust_kmh": 13.3,
+       "vis_m": 16200.0,
        "weather_code": 3
       },
       {
        "time": "15:00",
-       "temp_c": -4.7,
+       "temp_c": -5.7,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
        "cloud_pct": 100,
-       "wind_kmh": 16.5,
-       "gust_kmh": 31.7,
-       "vis_m": 22500.0,
+       "wind_kmh": 11.9,
+       "gust_kmh": 16.6,
+       "vis_m": 17900.0,
        "weather_code": 3
       },
       {
        "time": "16:00",
-       "temp_c": -4.7,
+       "temp_c": -4.2,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
        "cloud_pct": 100,
-       "wind_kmh": 13.6,
-       "gust_kmh": 28.4,
-       "vis_m": 19400.0,
+       "wind_kmh": 15.8,
+       "gust_kmh": 40.3,
+       "vis_m": 19900.0,
        "weather_code": 3
       }
      ]
@@ -3235,7 +3235,7 @@
     "flags": [
      "wind"
     ],
-    "why": "3 cm new in 24 h (resort); -13 °C now (station Operations); wind to 45 km/h, gusts 45",
+    "why": "3 cm new in 24 h (resort); -12 °C now (station Operations); wind to 45 km/h, gusts 45",
     "inputs": {
      "snow_temp_c": null,
      "tmax_24h_c": -6.4,
@@ -3249,7 +3249,7 @@
      "gust_max_24h_kmh": 45.0,
      "new_24h_cm": 3,
      "new_24h_source": "resort",
-     "temp_now_c": -13,
+     "temp_now_c": -12,
      "temp_now_source": "station Operations",
      "model_snow_24h_cm": 0.0,
      "resort_new_overnight_cm": 1
@@ -3272,15 +3272,15 @@
    "snow_other": {},
    "station": {
     "station": "SM-Control",
-    "temp_c": -11,
-    "wind_kmh": 2,
+    "temp_c": -10,
+    "wind_kmh": 0,
     "wind_dir": "NE",
-    "observed_at": "2026-12-26T11:20:33-06:00"
+    "observed_at": "2026-12-26T11:57:31-06:00"
    },
    "model": {
-    "temp_c": -13.1,
-    "humidity_pct": 75,
-    "tmin_24h_c": -13.7,
+    "temp_c": -12.4,
+    "humidity_pct": 72,
+    "tmin_24h_c": -13.5,
     "tmax_24h_c": -9.0,
     "hours_above_0_24h": 0,
     "hours_above_0_72h": 0,
@@ -3297,19 +3297,19 @@
     "rain_24h_mm": 0.0,
     "rain_48h_mm": 0.0,
     "precip_24h_mm": 0.0,
-    "wind_kmh": 9.9,
-    "gust_kmh": 10.1,
-    "wind_dir_deg": 68,
+    "wind_kmh": 9.8,
+    "gust_kmh": 12.2,
+    "wind_dir_deg": 95,
     "wind_max_24h_kmh": 44.9,
     "gust_max_24h_kmh": 45.0,
-    "freezing_level_m": 80.0,
-    "cloud_pct": 90,
-    "weather_code": 3,
+    "freezing_level_m": 180.0,
+    "cloud_pct": 17,
+    "weather_code": 0,
     "next_24h": {
      "snow_cm": 0.0,
      "rain_mm": 0.0,
-     "tmin_c": -12.8,
-     "tmax_c": -7.3,
+     "tmin_c": -11.1,
+     "tmax_c": -6.8,
      "wind_max_kmh": 22.1
     },
     "next_72h_snow_cm": 0.0,
@@ -3317,12 +3317,12 @@
      "date": "2026-12-26",
      "snow_cm": 0.0,
      "rain_mm": 0.0,
-     "temp_min_c": -13.7,
-     "temp_max_c": -7.3,
-     "wind_max_kmh": 16.5,
-     "gust_max_kmh": 31.7,
-     "cloud_mean_pct": 75,
-     "vis_min_m": 18300.0,
+     "temp_min_c": -13.4,
+     "temp_max_c": -6.8,
+     "wind_max_kmh": 15.8,
+     "gust_max_kmh": 40.3,
+     "cloud_mean_pct": 55,
+     "vis_min_m": 14700.0,
      "hours": [
       {
        "time": "09:00",
@@ -3337,46 +3337,46 @@
       },
       {
        "time": "10:00",
-       "temp_c": -13.7,
+       "temp_c": -13.4,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 7,
-       "wind_kmh": 10.7,
-       "gust_kmh": 10.8,
-       "vis_m": 21100.0,
+       "cloud_pct": 0,
+       "wind_kmh": 10.3,
+       "gust_kmh": 10.1,
+       "vis_m": 22100.0,
        "weather_code": 0
       },
       {
        "time": "11:00",
-       "temp_c": -13.1,
+       "temp_c": -12.4,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 90,
-       "wind_kmh": 9.9,
-       "gust_kmh": 10.1,
-       "vis_m": 19900.0,
-       "weather_code": 3
+       "cloud_pct": 17,
+       "wind_kmh": 9.8,
+       "gust_kmh": 12.2,
+       "vis_m": 19200.0,
+       "weather_code": 0
       },
       {
        "time": "12:00",
-       "temp_c": -12.8,
+       "temp_c": -10.7,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 100,
-       "wind_kmh": 9.9,
-       "gust_kmh": 10.1,
-       "vis_m": 18300.0,
-       "weather_code": 3
+       "cloud_pct": 31,
+       "wind_kmh": 9.5,
+       "gust_kmh": 11.9,
+       "vis_m": 16800.0,
+       "weather_code": 1
       },
       {
        "time": "13:00",
-       "temp_c": -11.1,
+       "temp_c": -10.5,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
-       "cloud_pct": 100,
-       "wind_kmh": 8.7,
-       "gust_kmh": 13.0,
-       "vis_m": 19300.0,
+       "cloud_pct": 90,
+       "wind_kmh": 9.4,
+       "gust_kmh": 11.2,
+       "vis_m": 14700.0,
        "weather_code": 3
       },
       {
@@ -3385,31 +3385,31 @@
        "snow_cm": 0.0,
        "rain_mm": 0.0,
        "cloud_pct": 100,
-       "wind_kmh": 11.6,
-       "gust_kmh": 16.9,
-       "vis_m": 20600.0,
+       "wind_kmh": 9.0,
+       "gust_kmh": 13.3,
+       "vis_m": 16200.0,
        "weather_code": 3
       },
       {
        "time": "15:00",
-       "temp_c": -7.3,
+       "temp_c": -8.2,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
        "cloud_pct": 100,
-       "wind_kmh": 16.5,
-       "gust_kmh": 31.7,
-       "vis_m": 22500.0,
+       "wind_kmh": 11.9,
+       "gust_kmh": 16.6,
+       "vis_m": 17900.0,
        "weather_code": 3
       },
       {
        "time": "16:00",
-       "temp_c": -7.3,
+       "temp_c": -6.8,
        "snow_cm": 0.0,
        "rain_mm": 0.0,
        "cloud_pct": 100,
-       "wind_kmh": 13.6,
-       "gust_kmh": 28.4,
-       "vis_m": 19400.0,
+       "wind_kmh": 15.8,
+       "gust_kmh": 40.3,
+       "vis_m": 19900.0,
        "weather_code": 3
       }
      ]
@@ -3523,7 +3523,7 @@
     "flags": [
      "wind"
     ],
-    "why": "-11 °C now (station SM-Control); wind to 45 km/h, gusts 45",
+    "why": "-10 °C now (station SM-Control); wind to 45 km/h, gusts 45",
     "inputs": {
      "snow_temp_c": null,
      "tmax_24h_c": -9.0,
@@ -3537,7 +3537,7 @@
      "gust_max_24h_kmh": 45.0,
      "new_24h_cm": 0.0,
      "new_24h_source": "model",
-     "temp_now_c": -11,
+     "temp_now_c": -10,
      "temp_now_source": "station SM-Control",
      "model_snow_24h_cm": 0.0,
      "resort_new_overnight_cm": null
@@ -3563,7 +3563,7 @@
     "temp_c": -12,
     "wind_kmh": 0,
     "wind_dir": "E",
-    "observed_at": "2026-12-26T11:20:45-06:00"
+    "observed_at": "2026-12-26T11:57:43-06:00"
    },
    "model": {
     "temp_c": -17.3,
@@ -3590,7 +3590,7 @@
     "wind_dir_deg": 108,
     "wind_max_24h_kmh": 5.9,
     "gust_max_24h_kmh": 27.7,
-    "freezing_level_m": 1120.0,
+    "freezing_level_m": 1140.0,
     "cloud_pct": 100,
     "weather_code": 45,
     "next_24h": {
@@ -3896,7 +3896,7 @@
    "url": "https://ski-louise-status-page.vercel.app/api/ski-data",
    "http_status": 200,
    "bytes": 33831,
-   "sha256": "569dce80e961f1753124dbd9788c3b380b36a229ef12fde28e50f3d02538868c",
+   "sha256": "fcda2dd4232d9104926c49b7e5081382e6d434e29360c394725d6f13c716d7e4",
    "error": null
   },
   {
@@ -3919,8 +3919,8 @@
    "source": "open-meteo",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.442%2C51.453%2C51.466&longitude=-116.162%2C-116.149%2C-116.1384&elevation=1645%2C2042%2C2637&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
    "http_status": 200,
-   "bytes": 57029,
-   "sha256": "7fa778c494c65bf7a6cf30c98f7d495537c992a13d44b5a732905513720fc87e",
+   "bytes": 57027,
+   "sha256": "6c40e4d92c1fd4680ca0c9a41c7f7b08d5f7481db4628da23e439bce53cdddce",
    "error": null
   }
  ],
