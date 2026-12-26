@@ -1,0 +1,3010 @@
+{
+ "format": "banfftrack/1",
+ "resort": "louise",
+ "name": "Lake Louise",
+ "date": "2026-12-26",
+ "slots": [
+  "10:00"
+ ],
+ "first_check": "2026-12-26T16:57:12Z",
+ "last_check": "2026-12-26T16:57:12Z",
+ "lifts": [
+  {
+   "id": "201",
+   "status": [
+    "open"
+   ],
+   "name": "Magic Carpet",
+   "key": "magic carpet",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "202",
+   "status": [
+    "open"
+   ],
+   "name": "Lower Sunny Carpet",
+   "key": "lower sunny carpet",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "203",
+   "status": [
+    "open"
+   ],
+   "name": "Upper Sunny Carpet",
+   "key": "upper sunny carpet",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "204",
+   "status": [
+    "open"
+   ],
+   "name": "Glacier Express",
+   "key": "glacier express",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "205",
+   "status": [
+    "open"
+   ],
+   "name": "Grizzly Gondola",
+   "key": "grizzly gondola",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "206",
+   "status": [
+    "open"
+   ],
+   "name": "Top of the World",
+   "key": "top of the world",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "207",
+   "status": [
+    "open"
+   ],
+   "name": "Summit Chair",
+   "key": "summit chair",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "213",
+   "status": [
+    "open"
+   ],
+   "name": "Juniper Express",
+   "key": "juniper express",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "214",
+   "status": [
+    "open"
+   ],
+   "name": "Pipestone Express Chair",
+   "key": "pipestone express chair",
+   "area": "Front Side",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "208",
+   "status": [
+    "open"
+   ],
+   "name": "Paradise",
+   "key": "paradise",
+   "area": "Back Bowls",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "210",
+   "status": [
+    "open"
+   ],
+   "name": "Ptarmigan",
+   "key": "ptarmigan",
+   "area": "Back Bowls",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "209",
+   "status": [
+    "open"
+   ],
+   "name": "Larch Express",
+   "key": "larch express",
+   "area": "Larch",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  },
+  {
+   "id": "218",
+   "status": [
+    "open"
+   ],
+   "name": "Richardson's Ridge Express",
+   "key": "richardsons ridge express",
+   "area": "Richardson's Ridge",
+   "hours": null,
+   "first_open": "10:00",
+   "standby_slots": []
+  }
+ ],
+ "runs": [
+  {
+   "id": "1",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Men's Downhill",
+   "key": "mens downhill",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "46",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Flight Chutes 4",
+   "key": "flight chutes 4",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "34",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Grizzly Bowl",
+   "key": "grizzly bowl",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "35",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Helen's",
+   "key": "helens",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "36",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Home Run Chutes",
+   "key": "home run chutes",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "37",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Home Run",
+   "key": "home run",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "38",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Mirkwood",
+   "key": "mirkwood",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "39",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Grizzly Gully",
+   "key": "grizzly gully",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "40",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Flight Chutes Cat Track",
+   "key": "flight chutes cat track",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "41",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Upshoots",
+   "key": "upshoots",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "42",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Flight Chutes 1",
+   "key": "flight chutes 1",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "43",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Flight Chutes 2",
+   "key": "flight chutes 2",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "2",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Upper Juniper",
+   "key": "upper juniper",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "45",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Flight Chutes 3",
+   "key": "flight chutes 3",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "48",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Eagle Flight",
+   "key": "eagle flight",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "32",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Skyline",
+   "key": "skyline",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "49",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Eagle's Beak",
+   "key": "eagles beak",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "50",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Lower Flight",
+   "key": "lower flight",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "51",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Eagle Trees",
+   "key": "eagle trees",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "52",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Race Pitch",
+   "key": "race pitch",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "53",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Eagle Poma",
+   "key": "eagle poma",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "54",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Upper Grouse",
+   "key": "upper grouse",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "55",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Eagle Meadows",
+   "key": "eagle meadows",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "56",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Deer Run",
+   "key": "deer run",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "57",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Wapta",
+   "key": "wapta",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "58",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Upper Meadowlark",
+   "key": "upper meadowlark",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "59",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Meadowlark",
+   "key": "meadowlark",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "60",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lower Grouse",
+   "key": "lower grouse",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "65",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Pika",
+   "key": "pika",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "33",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Kernahan's",
+   "key": "kernahans",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "44",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Steep & Flat",
+   "key": "steep and flat",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "31",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Whitehorn Cat Track",
+   "key": "whitehorn cat track",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "175",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Bearberry",
+   "key": "bearberry",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "3",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Juniper",
+   "key": "juniper",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "30",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Jerry's Jungle",
+   "key": "jerrys jungle",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "6",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Bald Eagle",
+   "key": "bald eagle",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "7",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lake Lindsey Way",
+   "key": "lake lindsey way",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "8",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Cameron's Way",
+   "key": "camerons way",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "9",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Wiwaxy",
+   "key": "wiwaxy",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "10",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Pinecone Way",
+   "key": "pinecone way",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "12",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lowest Meadowlark",
+   "key": "lowest meadowlark",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "13",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Easy Street",
+   "key": "easy street",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "14",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Sunny Side",
+   "key": "sunny side",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "173",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Blueberry",
+   "key": "blueberry",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "174",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Buffaloberry",
+   "key": "buffaloberry",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "4",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Juniper Jungle",
+   "key": "juniper jungle",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "176",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Bunchberry",
+   "key": "bunchberry",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "24",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Sunset Gully",
+   "key": "sunset gully",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "29",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Wrong Turn",
+   "key": "wrong turn",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "28",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Upper Wiwaxy",
+   "key": "upper wiwaxy",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "27",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Tight Turn",
+   "key": "tight turn",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "17",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Middle Limits",
+   "key": "middle limits",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "25",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Charlie's Choice",
+   "key": "charlies choice",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "26",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Tickety Chutes",
+   "key": "tickety chutes",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "23",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Sunset Terrace",
+   "key": "sunset terrace",
+   "area": "Front Side",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "22",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Headwall",
+   "key": "headwall",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "21",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Sunset",
+   "key": "sunset",
+   "area": "Front Side",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "20",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Headwall Bowl",
+   "key": "headwall bowl",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "19",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Outer Limits",
+   "key": "outer limits",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "18",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Sunset Pocket",
+   "key": "sunset pocket",
+   "area": "Front Side",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "62",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ptarmigan Chute 1",
+   "key": "ptarmigan chute 1",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "63",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ptarmigan Chute 2",
+   "key": "ptarmigan chute 2",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "64",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ptarmigan Chute 3",
+   "key": "ptarmigan chute 3",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "66",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Exhibition",
+   "key": "exhibition",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "67",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ptarmigan Cat Track",
+   "key": "ptarmigan cat track",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "68",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Exhibition Trees",
+   "key": "exhibition trees",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "69",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ptarmigan Glades",
+   "key": "ptarmigan glades",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "75",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Old Ptarmigan",
+   "key": "old ptarmigan",
+   "area": "Back Bowls",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "76",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ptarmigan",
+   "key": "ptarmigan",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "77",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Raven",
+   "key": "raven",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "78",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Pika Trees",
+   "key": "pika trees",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "79",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Alley",
+   "key": "alley",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "80",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Pikaboo",
+   "key": "pikaboo",
+   "area": "Back Bowls",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "83",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Corridor",
+   "key": "corridor",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "84",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "East Bowl",
+   "key": "east bowl",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "85",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Crow Bowl",
+   "key": "crow bowl",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "86",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "East Bowl Trees",
+   "key": "east bowl trees",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "87",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "2/3 Shoulder",
+   "key": "2 3 shoulder",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "88",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Upper Alley",
+   "key": "upper alley",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "89",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Cowboy",
+   "key": "cowboy",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "90",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "E.R. 3",
+   "key": "e r 3",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "91",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Swede's",
+   "key": "swedes",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "92",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "The Heart",
+   "key": "the heart",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "93",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Powder Pockets",
+   "key": "powder pockets",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "94",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Fenceline Gully",
+   "key": "fenceline gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "95",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Paradise Bowl",
+   "key": "paradise bowl",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "96",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "4/5 Shoulder",
+   "key": "4 5 shoulder",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "97",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Hell's Kitchen",
+   "key": "hells kitchen",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "98",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Paradise Cornice",
+   "key": "paradise cornice",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "100",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lower 5",
+   "key": "lower 5",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "82",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lily Pads",
+   "key": "lily pads",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "101",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "E.R. 6",
+   "key": "e r 6",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "102",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Big 7",
+   "key": "big 7",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "103",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Drop Out",
+   "key": "drop out",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "104",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Vertical Cornice",
+   "key": "vertical cornice",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "105",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Couloir",
+   "key": "couloir",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "106",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Peyto's Pitch",
+   "key": "peytos pitch",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "107",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "The Beast",
+   "key": "the beast",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "108",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Jackpot",
+   "key": "jackpot",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "109",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Saddleback",
+   "key": "saddleback",
+   "area": "Back Bowls",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "110",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Read's Way",
+   "key": "reads way",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "111",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Saddleback Bowl",
+   "key": "saddleback bowl",
+   "area": "Back Bowls",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "112",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Hour Glass",
+   "key": "hour glass",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "113",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Wounded Knee",
+   "key": "wounded knee",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "114",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Kiddie's Corner",
+   "key": "kiddies corner",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "115",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Split Rock",
+   "key": "split rock",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "116",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Warden's Run",
+   "key": "wardens run",
+   "area": "Back Bowls",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "117",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Fourth Gate",
+   "key": "fourth gate",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "118",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Third Gate",
+   "key": "third gate",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "119",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Second Gate",
+   "key": "second gate",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "120",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Whitehorn 1",
+   "key": "whitehorn 1",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "121",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ridge Run",
+   "key": "ridge run",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "123",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Rodney's Ridge",
+   "key": "rodneys ridge",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "124",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "A Gully",
+   "key": "a gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "125",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "B Gully",
+   "key": "b gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "126",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "C Gully",
+   "key": "c gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "127",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "D Gully",
+   "key": "d gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "128",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "E Gully",
+   "key": "e gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "129",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "F Gully",
+   "key": "f gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "130",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "G Gully",
+   "key": "g gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "131",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "H Gully",
+   "key": "h gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "132",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "I Gully",
+   "key": "i gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "133",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Boomerang",
+   "key": "boomerang",
+   "area": "Back Bowls",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "134",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Little Pipestone",
+   "key": "little pipestone",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "135",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Upper Boomerang",
+   "key": "upper boomerang",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "136",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Shoulder Roll",
+   "key": "shoulder roll",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "137",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Brown Cow",
+   "key": "brown cow",
+   "area": "Back Bowls",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "138",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Brown Cow 1st",
+   "key": "brown cow 1st",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "139",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Brown Cow Main",
+   "key": "brown cow main",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "70",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "North Cornice",
+   "key": "north cornice",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "71",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Wild Gully",
+   "key": "wild gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "72",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ghostly Gully",
+   "key": "ghostly gully",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "73",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lake Pitch",
+   "key": "lake pitch",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "140",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "UNC",
+   "key": "unc",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "141",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Boundary Bowl",
+   "key": "boundary bowl",
+   "area": "Back Bowls",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "142",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Rock Garden",
+   "key": "rock garden",
+   "area": "Larch",
+   "level": "blue",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "143",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Marmot",
+   "key": "marmot",
+   "area": "Larch",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "144",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Wolverine",
+   "key": "wolverine",
+   "area": "Larch",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "145",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "30 Goats",
+   "key": "30 goats",
+   "area": "Larch",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "146",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Larch Poma",
+   "key": "larch poma",
+   "area": "Larch",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "147",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lynx",
+   "key": "lynx",
+   "area": "Larch",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "148",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Larch",
+   "key": "larch",
+   "area": "Larch",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "149",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lipalian Chutes",
+   "key": "lipalian chutes",
+   "area": "Larch",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "150",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Lookout",
+   "key": "lookout",
+   "area": "Larch",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "151",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Tower 12",
+   "key": "tower 12",
+   "area": "Larch",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "152",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Lookout Chutes",
+   "key": "lookout chutes",
+   "area": "Larch",
+   "level": "double",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "153",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Bobcat",
+   "key": "bobcat",
+   "area": "Larch",
+   "level": "black",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "154",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Prunepickers",
+   "key": "prunepickers",
+   "area": "Larch",
+   "level": "green",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "155",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ski Out",
+   "key": "ski out",
+   "area": "Larch",
+   "level": "green",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "177",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Merlin",
+   "key": "merlin",
+   "area": "Richardson's Ridge",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "178",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Skoki",
+   "key": "skoki",
+   "area": "Richardson's Ridge",
+   "level": "green",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "179",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    true
+   ],
+   "name": "Fossil",
+   "key": "fossil",
+   "area": "Richardson's Ridge",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": true
+  },
+  {
+   "id": "180",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Vermillion",
+   "key": "vermillion",
+   "area": "Richardson's Ridge",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "181",
+   "status": [
+    "open"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Redoubt",
+   "key": "redoubt",
+   "area": "Richardson's Ridge",
+   "level": "blue",
+   "first_open": "10:00",
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "156",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Pipestone Ridge",
+   "key": "pipestone ridge",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "157",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "West Bowl",
+   "key": "west bowl",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "158",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Temple",
+   "key": "temple",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "159",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Ten Peaks",
+   "key": "ten peaks",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "160",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Instructors Bowl",
+   "key": "instructors bowl",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "161",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Outback",
+   "key": "outback",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "162",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "White Rabbit",
+   "key": "white rabbit",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "163",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Instructors Gully",
+   "key": "instructors gully",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "164",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Enchanted Forest",
+   "key": "enchanted forest",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "165",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "West Bowl Gully",
+   "key": "west bowl gully",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "166",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Doughnut Plains",
+   "key": "doughnut plains",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "167",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Maintenance Gully",
+   "key": "maintenance gully",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "168",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Maverick",
+   "key": "maverick",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "169",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Free Spirit",
+   "key": "free spirit",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "170",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Oly Slides West",
+   "key": "oly slides west",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "171",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Oly Slides East",
+   "key": "oly slides east",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  },
+  {
+   "id": "172",
+   "status": [
+    "closed"
+   ],
+   "groomed": [
+    false
+   ],
+   "name": "Egress",
+   "key": "egress",
+   "area": "West Bowl",
+   "level": "black",
+   "first_open": null,
+   "standby_slots": [],
+   "groomed_today": false
+  }
+ ],
+ "changes": [],
+ "hourly": [
+  {
+   "slot": "10:00",
+   "fetched_at": "2026-12-26T16:57:12Z",
+   "ok": true,
+   "counts": {
+    "reported": {
+     "runs": 96,
+     "lifts": 13,
+     "groomed": 27
+    },
+    "lifts_open": 13,
+    "lifts_total": 13,
+    "runs_open": 96,
+    "runs_total": 171,
+    "runs_groomed": 27,
+    "lifts_standby": 0
+   },
+   "report_updated": {
+    "feed": "2026-12-26T10:53:49-06:00"
+   },
+   "zones": [
+    {
+     "zone": "base",
+     "elev_m": 1645,
+     "temp_c": -14,
+     "station_temp_c": -14,
+     "model_temp_c": -11.1,
+     "wind_kmh": 0,
+     "station_wind_kmh": 0,
+     "model_wind_kmh": 10.7,
+     "model_gust_kmh": 10.8,
+     "new_24h_cm": 3,
+     "snow": {
+      "base_cm": 72,
+      "new_overnight_cm": 1,
+      "new_24h_cm": 3,
+      "new_48h_cm": 15,
+      "new_7d_cm": 23,
+      "season_cm": 188
+     },
+     "quality": "dusting",
+     "quality_label": "A dusting over packed snow"
+    },
+    {
+     "zone": "mid",
+     "elev_m": 2042,
+     "temp_c": -11,
+     "station_temp_c": -11,
+     "model_temp_c": -13.7,
+     "wind_kmh": 0,
+     "station_wind_kmh": 0,
+     "model_wind_kmh": 10.7,
+     "model_gust_kmh": 10.8,
+     "new_24h_cm": 0.0,
+     "snow": {
+      "base_cm": null,
+      "new_overnight_cm": null,
+      "new_24h_cm": null,
+      "new_48h_cm": null,
+      "new_7d_cm": null,
+      "season_cm": null
+     },
+     "quality": "packed_firm",
+     "quality_label": "Packed and firm"
+    },
+    {
+     "zone": "summit",
+     "elev_m": 2637,
+     "temp_c": -12,
+     "station_temp_c": -12,
+     "model_temp_c": -19.3,
+     "wind_kmh": 2,
+     "station_wind_kmh": 2,
+     "model_wind_kmh": 4.1,
+     "model_gust_kmh": 18.7,
+     "new_24h_cm": 4,
+     "snow": {
+      "base_cm": 86,
+      "new_overnight_cm": 1,
+      "new_24h_cm": 4,
+      "new_48h_cm": 18,
+      "new_7d_cm": 28,
+      "season_cm": 227
+     },
+     "quality": "dusting",
+     "quality_label": "A dusting over packed snow"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "time": "09:30",
+   "text": "Winter lift hours are 9:30 am to 4:30 pm daily."
+  },
+  {
+   "time": "16:30",
+   "text": "Winter lift hours are 9:30 am to 4:30 pm daily."
+  }
+ ],
+ "summary_text": "18 CM IN 48 HOURS, ALL LIFTS & 96 RUNS OPEN\n\nHappy Boxing Day, skiers and riders! We’ve received 18 cm of snow in the past 48 hours, including 4 cm in the past 24 hours and 1 cm overnight. With 161 cm so far this December, the snowpack has been building nicely for your holiday turns.\n\nAll of Richardson’s Ridge is now open, along with 4 additional runs in the Ptarmigan area. All 13 lifts and 96 runs are open across our three mountains, giving you plenty to explore with family and friends. Mountain crews continue preparing more terrain for opening as conditions allow.\n\nYou’ll also find 3 terrain parks to explore and Sunny Tube Park open with 2 lanes for some sliding and spinning.\n\nEarly-season conditions exist. Please ski and ride with caution and within your ability. Adhere to all signage and never enter closed terrain for any reason.\n\nMake the most of your mountain time with our 7 tips for a smooth holiday visit. Winter lift hours are 9:30 am to 4:30 pm daily. Details here."
+}
