@@ -6,8 +6,8 @@
  "slots": [
   "11:00"
  ],
- "first_check": "2026-12-27T17:29:08Z",
- "last_check": "2026-12-27T17:29:08Z",
+ "first_check": "2026-12-27T17:49:39Z",
+ "last_check": "2026-12-27T17:49:39Z",
  "lifts": [
   {
    "id": "105",
@@ -2384,7 +2384,7 @@
  "hourly": [
   {
    "slot": "11:00",
-   "fetched_at": "2026-12-27T17:29:08Z",
+   "fetched_at": "2026-12-27T17:49:39Z",
    "ok": true,
    "counts": {
     "reported": {
@@ -2407,13 +2407,13 @@
     {
      "zone": "base",
      "elev_m": 1660,
-     "temp_c": -8.0,
+     "temp_c": -7.1,
      "station_temp_c": null,
-     "model_temp_c": -8.0,
-     "wind_kmh": 0.7,
+     "model_temp_c": -7.1,
+     "wind_kmh": 3.6,
      "station_wind_kmh": null,
-     "model_wind_kmh": 0.7,
-     "model_gust_kmh": 37.4,
+     "model_wind_kmh": 3.6,
+     "model_gust_kmh": 36.4,
      "new_24h_cm": 0.0,
      "snow": {
       "base_cm": null,
@@ -2429,13 +2429,13 @@
     {
      "zone": "mid",
      "elev_m": 2160,
-     "temp_c": -9.4,
+     "temp_c": -9.2,
      "station_temp_c": null,
-     "model_temp_c": -9.4,
-     "wind_kmh": 23.4,
+     "model_temp_c": -9.2,
+     "wind_kmh": 24.7,
      "station_wind_kmh": null,
-     "model_wind_kmh": 23.4,
-     "model_gust_kmh": 50.4,
+     "model_wind_kmh": 24.7,
+     "model_gust_kmh": 54.0,
      "new_24h_cm": 12,
      "snow": {
       "base_cm": 100,
@@ -2451,13 +2451,13 @@
     {
      "zone": "summit",
      "elev_m": 2730,
-     "temp_c": -13.9,
+     "temp_c": -13.3,
      "station_temp_c": null,
-     "model_temp_c": -13.9,
-     "wind_kmh": 24.6,
+     "model_temp_c": -13.3,
+     "wind_kmh": 25.6,
      "station_wind_kmh": null,
-     "model_wind_kmh": 24.6,
-     "model_gust_kmh": 46.4,
+     "model_wind_kmh": 25.6,
+     "model_gust_kmh": 52.2,
      "new_24h_cm": 18,
      "snow": {
       "base_cm": 130,
