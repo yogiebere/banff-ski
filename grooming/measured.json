@@ -1,335 +1,983 @@
 {
  "_note": "Measured grooming per map run (analyze.py): the groomed share of open days, for runs with at least 10 open days. Thresholds in analysis.json.",
- "generated": "2026-12-21T00:01:37Z",
+ "generated": "2026-12-28T00:25:12Z",
  "resorts": {
   "sunshine": {
+   "Angel Gully": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Angel Gully"
+   },
+   "Assiniboine Trail": {
+    "category": "rotational",
+    "share": 0.286,
+    "open_days": 14,
+    "report_name": "Assiniboine Trail"
+   },
    "Banff Avenue": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
+    "open_days": 25,
     "report_name": "Banff Ave"
+   },
+   "Barners": {
+    "category": "always",
+    "share": 0.929,
+    "open_days": 14,
+    "report_name": "Barners"
+   },
+   "Big Bunkers": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Big Bunkers"
    },
    "Birdcage": {
     "category": "never",
     "share": 0.0,
-    "open_days": 12,
+    "open_days": 19,
     "report_name": "Birdcage"
    },
    "Bluebell": {
-    "category": "never",
-    "share": 0.0,
-    "open_days": 14,
+    "category": "rarely",
+    "share": 0.19,
+    "open_days": 21,
     "report_name": "Bluebell"
    },
    "Bounty's Bowl": {
     "category": "rotational",
-    "share": 0.318,
-    "open_days": 22,
+    "share": 0.483,
+    "open_days": 29,
     "report_name": "Boutry's Bowl"
+   },
+   "Ecstasy": {
+    "category": "rarely",
+    "share": 0.2,
+    "open_days": 10,
+    "report_name": "Silver Ecstasy"
+   },
+   "Bunkers": {
+    "category": "rarely",
+    "share": 0.167,
+    "open_days": 12,
+    "report_name": "Bunkers"
+   },
+   "Bye Bye Bowl": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Bye Bye Bowl"
+   },
+   "Cherub": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Cherub"
    },
    "Christmas Trees": {
     "category": "never",
     "share": 0.0,
-    "open_days": 14,
+    "open_days": 21,
     "report_name": "Christmas Tree"
    },
    "Cottontail": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
+    "open_days": 25,
     "report_name": "Cottontail"
+   },
+   "Creek Run": {
+    "category": "always",
+    "share": 0.929,
+    "open_days": 14,
+    "report_name": "Creek Run"
+   },
+   "Donkey's Tail": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Donkey's Tail"
    },
    "Fireweed": {
     "category": "often",
-    "share": 0.722,
-    "open_days": 18,
+    "share": 0.6,
+    "open_days": 25,
     "report_name": "Fire Weed"
    },
    "Forget-Me-Not": {
     "category": "always",
-    "share": 0.857,
-    "open_days": 14,
+    "share": 0.905,
+    "open_days": 21,
     "report_name": "Forget Me Not"
    },
    "Goat Chicken Gully": {
     "category": "rarely",
-    "share": 0.111,
-    "open_days": 18,
+    "share": 0.24,
+    "open_days": 25,
     "report_name": "Goat Chicken Gully"
+   },
+   "Green Run": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Green Run"
+   },
+   "Grizzly": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Grizzly"
+   },
+   "Headwall": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 13,
+    "report_name": "Headwall"
+   },
+   "Highway One": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Highway One"
    },
    "Jackrabbit": {
     "category": "rotational",
-    "share": 0.267,
-    "open_days": 15,
+    "share": 0.273,
+    "open_days": 22,
     "report_name": "Jackrabbit"
+   },
+   "Jerry's Run": {
+    "category": "often",
+    "share": 0.786,
+    "open_days": 14,
+    "report_name": "Jerry's Run"
    },
    "Juniper": {
     "category": "often",
-    "share": 0.778,
-    "open_days": 18,
+    "share": 0.84,
+    "open_days": 25,
     "report_name": "Juniper"
    },
    "Kid's Play": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
-    "report_name": "Kid's Play"
+    "open_days": 12,
+    "report_name": "Kid's Play Terrain Park"
    },
    "Larch Glade": {
     "category": "always",
     "share": 1.0,
-    "open_days": 18,
+    "open_days": 25,
     "report_name": "Larch Glade"
+   },
+   "Laryx": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 13,
+    "report_name": "Laryx"
+   },
+   "Little Bunkers": {
+    "category": "rarely",
+    "share": 0.143,
+    "open_days": 14,
+    "report_name": "Little Bunkers"
    },
    "Meadow Park": {
     "category": "always",
-    "share": 0.917,
-    "open_days": 12,
+    "share": 0.947,
+    "open_days": 19,
     "report_name": "Meadow Park"
    },
    "Miss Gratz": {
     "category": "always",
-    "share": 0.938,
-    "open_days": 16,
+    "share": 0.957,
+    "open_days": 23,
     "report_name": "Miss Gratz"
+   },
+   "North Divide": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "North Divide"
    },
    "Old T-Bar": {
     "category": "rarely",
-    "share": 0.083,
-    "open_days": 12,
+    "share": 0.053,
+    "open_days": 19,
     "report_name": "Old T-Bar"
+   },
+   "Packers": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Packers"
+   },
+   "Paris": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Paris Basin"
+   },
+   "Paris One": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Paris One"
+   },
+   "Paris Two": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Paris Two"
+   },
+   "Pilgrims": {
+    "category": "always",
+    "share": 0.929,
+    "open_days": 14,
+    "report_name": "Pilgrims"
+   },
+   "Prune Pickers Pass": {
+    "category": "always",
+    "share": 0.857,
+    "open_days": 14,
+    "report_name": "Prune Pickers Pass"
    },
    "Rock Isle Road": {
     "category": "always",
     "share": 1.0,
-    "open_days": 14,
+    "open_days": 21,
     "report_name": "Rock Isle Road"
+   },
+   "Rock Ledges": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Rock Ledges"
    },
    "Roller Coaster": {
     "category": "never",
     "share": 0.0,
-    "open_days": 14,
+    "open_days": 21,
     "report_name": "Roller Coaster"
+   },
+   "Schoolmarm": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Schoolmarm"
    },
    "Short & Sweet": {
     "category": "often",
-    "share": 0.667,
-    "open_days": 18,
+    "share": 0.68,
+    "open_days": 25,
     "report_name": "Short and Sweet"
+   },
+   "Sidewall": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Sidewall"
    },
    "Slush Cup": {
     "category": "rotational",
-    "share": 0.304,
-    "open_days": 23,
+    "share": 0.467,
+    "open_days": 30,
     "report_name": "Slush Cup"
    },
    "Snowsnake": {
     "category": "often",
-    "share": 0.833,
-    "open_days": 24,
+    "share": 0.645,
+    "open_days": 31,
     "report_name": "Snowsnake"
+   },
+   "South Divide": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "South Divide"
+   },
+   "Springhill": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Springhill"
+   },
+   "Standish Face": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Standish Face"
+   },
+   "Star Trek": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Star Trek"
    },
    "Strawberry Face": {
     "category": "rotational",
-    "share": 0.435,
-    "open_days": 23,
+    "share": 0.433,
+    "open_days": 30,
     "report_name": "Strawberry Face"
    },
    "Strawberry Surprise": {
     "category": "never",
     "share": 0.0,
-    "open_days": 23,
+    "open_days": 30,
     "report_name": "Strawberry Surprise"
+   },
+   "Teepee Main Chutes": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "TP Main Chutes"
+   },
+   "Teepee Town Liftline": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Teepee Town Liftline"
    },
    "The Dell Valley": {
     "category": "always",
     "share": 1.0,
-    "open_days": 24,
+    "open_days": 31,
     "report_name": "The Dell Valley"
    },
    "Tilton Trail": {
     "category": "rotational",
-    "share": 0.417,
-    "open_days": 12,
+    "share": 0.474,
+    "open_days": 19,
     "report_name": "Tilton Trail"
    },
    "Tin Can Alley": {
     "category": "often",
-    "share": 0.667,
-    "open_days": 12,
+    "share": 0.737,
+    "open_days": 19,
     "report_name": "Tin Can Alley"
    },
    "Tin Can Trees": {
     "category": "never",
     "share": 0.0,
-    "open_days": 12,
+    "open_days": 19,
     "report_name": "Tin Can Trees"
    },
    "Trappers": {
     "category": "rarely",
-    "share": 0.214,
-    "open_days": 14,
+    "share": 0.238,
+    "open_days": 21,
     "report_name": "Trapper's Trail"
+   },
+   "Virgins": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Virgins"
    },
    "Wawa Bowl": {
     "category": "rotational",
-    "share": 0.5,
-    "open_days": 12,
+    "share": 0.526,
+    "open_days": 19,
     "report_name": "Wawa Bowl"
    },
    "Wolverine": {
     "category": "always",
-    "share": 0.889,
-    "open_days": 18,
+    "share": 0.92,
+    "open_days": 25,
     "report_name": "Wolverine"
    },
    "Wolverine Liftline": {
     "category": "never",
     "share": 0.0,
-    "open_days": 13,
+    "open_days": 20,
     "report_name": "Wolverine Liftline"
+   },
+   "World Cup Downhill": {
+    "category": "rotational",
+    "share": 0.417,
+    "open_days": 12,
+    "report_name": "World Cup Downhill"
    }
   },
   "louise": {
    "Bald Eagle": {
     "category": "always",
     "share": 1.0,
-    "open_days": 23,
+    "open_days": 30,
     "report_name": "Bald Eagle"
+   },
+   "Blueberry": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Blueberry"
+   },
+   "Cameron's Way": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 12,
+    "report_name": "Cameron's Way"
+   },
+   "Charlie's Choice": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Charlie's Choice"
    },
    "Deer Run": {
     "category": "often",
-    "share": 0.591,
-    "open_days": 22,
+    "share": 0.69,
+    "open_days": 29,
     "report_name": "Deer Run"
+   },
+   "Eagles Flight": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Eagle Flight"
+   },
+   "Eagle Meadows": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 16,
+    "report_name": "Eagle Meadows"
+   },
+   "Eagle Poma": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Eagle Poma"
+   },
+   "Eagles Beak": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Eagle's Beak"
    },
    "Easy Street": {
     "category": "always",
     "share": 1.0,
-    "open_days": 23,
+    "open_days": 30,
     "report_name": "Easy Street"
+   },
+   "Flight Chutes 1": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Flight Chutes 1"
+   },
+   "Flight Chutes 2": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Flight Chutes 2"
+   },
+   "Flight Chutes Cat Track": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Flight Chutes Cat Track"
+   },
+   "Headwall Bowl": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Headwall Bowl"
+   },
+   "Jerry's Jungle": {
+    "category": "rarely",
+    "share": 0.071,
+    "open_days": 14,
+    "report_name": "Jerry's Jungle"
    },
    "Juniper": {
     "category": "always",
     "share": 1.0,
-    "open_days": 23,
+    "open_days": 30,
     "report_name": "Juniper"
+   },
+   "Larch": {
+    "category": "often",
+    "share": 0.75,
+    "open_days": 12,
+    "report_name": "Larch"
+   },
+   "Larch Poma": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Larch Poma"
    },
    "Lower Flight": {
     "category": "always",
     "share": 1.0,
-    "open_days": 22,
+    "open_days": 29,
     "report_name": "Lower Flight"
+   },
+   "Lynx": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 11,
+    "report_name": "Lynx"
+   },
+   "Outer Limits": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Outer Limits"
    },
    "Pika": {
     "category": "always",
     "share": 1.0,
-    "open_days": 17,
+    "open_days": 24,
     "report_name": "Pika"
+   },
+   "Ptarmigan": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Ptarmigan"
+   },
+   "Race Pitch": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Race Pitch"
+   },
+   "Reads' Way": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 10,
+    "report_name": "Read's Way"
+   },
+   "Skyline": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 10,
+    "report_name": "Skyline"
+   },
+   "Split Rock": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 10,
+    "report_name": "Split Rock"
+   },
+   "Steep & Flat": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Steep & Flat"
    },
    "Sunny Side": {
     "category": "always",
     "share": 1.0,
-    "open_days": 23,
+    "open_days": 30,
     "report_name": "Sunny Side"
+   },
+   "Sunset": {
+    "category": "often",
+    "share": 0.8,
+    "open_days": 10,
+    "report_name": "Sunset"
+   },
+   "Sunset Pocket": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 10,
+    "report_name": "Sunset Pocket"
    },
    "Sunset Terrace": {
     "category": "always",
     "share": 1.0,
-    "open_days": 21,
+    "open_days": 28,
     "report_name": "Sunset Terrace"
+   },
+   "Tickety Chute": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Tickety Chutes"
+   },
+   "Tight Turn": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Tight Turn"
+   },
+   "Upper Grouse": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Upper Grouse"
+   },
+   "Upper Juniper": {
+    "category": "always",
+    "share": 0.909,
+    "open_days": 11,
+    "report_name": "Upper Juniper"
+   },
+   "Upper Meadowlark": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 10,
+    "report_name": "Upper Meadowlark"
    },
    "Upper Wiwaxy": {
     "category": "always",
     "share": 1.0,
-    "open_days": 21,
+    "open_days": 28,
     "report_name": "Upper Wiwaxy"
+   },
+   "Upshoots": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 14,
+    "report_name": "Upshoots"
+   },
+   "Warden's Run": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 10,
+    "report_name": "Warden's Run"
    },
    "Whitehorn Cat Track": {
     "category": "always",
     "share": 1.0,
-    "open_days": 21,
+    "open_days": 28,
     "report_name": "Whitehorn Cat Track"
    },
    "Wiwaxy": {
     "category": "always",
     "share": 1.0,
-    "open_days": 21,
+    "open_days": 28,
     "report_name": "Wiwaxy"
+   },
+   "Wrong Turn": {
+    "category": "rarely",
+    "share": 0.071,
+    "open_days": 14,
+    "report_name": "Wrong Turn"
    }
   },
   "crystal": {
+   "Afterburn": {
+    "category": "always",
+    "share": 0.875,
+    "open_days": 16,
+    "report_name": "After Burn"
+   },
+   "Bear Pits": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 11,
+    "report_name": "Bear Pits"
+   },
    "Bill's face": {
-    "category": "rotational",
-    "share": 0.462,
-    "open_days": 13,
+    "category": "often",
+    "share": 0.65,
+    "open_days": 20,
     "report_name": "Bill's Face"
+   },
+   "Blazing Elk": {
+    "category": "rotational",
+    "share": 0.312,
+    "open_days": 16,
+    "report_name": "Blazing Elk"
    },
    "Broadway": {
     "category": "always",
     "share": 1.0,
-    "open_days": 17,
+    "open_days": 24,
     "report_name": "Broadway"
+   },
+   "Buck": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 16,
+    "report_name": "Buck"
+   },
+   "Chairline Left": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Campbell Basin"
+   },
+   "Chairline Right": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Campbell Basin"
+   },
+   "Rabbit Ears": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Campbell Basin"
+   },
+   "Screaming Babies": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Campbell Basin"
+   },
+   "Silver Ridge": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Campbell Basin"
+   },
+   "T-Slot": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Campbell Basin"
+   },
+   "Faith's Slide": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Campbell Basin"
    },
    "Discovery Meadow": {
     "category": "always",
     "share": 1.0,
-    "open_days": 17,
+    "open_days": 24,
     "report_name": "Discover Meadow"
    },
+   "Downhill": {
+    "category": "always",
+    "share": 0.875,
+    "open_days": 16,
+    "report_name": "Downhill"
+   },
+   "Gandy's Run": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 10,
+    "report_name": "Gandy's Run"
+   },
    "Green Valley": {
-    "category": "rotational",
-    "share": 0.467,
-    "open_days": 15,
+    "category": "often",
+    "share": 0.636,
+    "open_days": 22,
     "report_name": "Green Valley"
    },
    "Grubstake": {
+    "category": "often",
+    "share": 0.667,
+    "open_days": 21,
+    "report_name": "Grubstake"
+   },
+   "Huckleberry": {
     "category": "rotational",
     "share": 0.5,
-    "open_days": 14,
-    "report_name": "Grubstake"
+    "open_days": 16,
+    "report_name": "Huckleberry"
+   },
+   "Little Magoo": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 16,
+    "report_name": "Little Magoo"
+   },
+   "Little Portillo": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 13,
+    "report_name": "Little Portillo"
    },
    "Little Shot": {
     "category": "often",
-    "share": 0.7,
-    "open_days": 10,
+    "share": 0.824,
+    "open_days": 17,
     "report_name": "Little Shot"
+   },
+   "Lower Arwine's": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 10,
+    "report_name": "Lower Arwine's"
+   },
+   "Chappelle's": {
+    "category": "often",
+    "share": 0.75,
+    "open_days": 16,
+    "report_name": "Upper Chappelle's"
+   },
+   "Lower Magoo": {
+    "category": "rarely",
+    "share": 0.062,
+    "open_days": 16,
+    "report_name": "Lower Magoo"
    },
    "Lucky Shot": {
     "category": "often",
-    "share": 0.7,
-    "open_days": 10,
+    "share": 0.824,
+    "open_days": 17,
     "report_name": "Lucky Shot"
    },
-   "Pro Course": {
+   "Mel's Left": {
+    "category": "often",
+    "share": 0.846,
+    "open_days": 13,
+    "report_name": "Mel's Left"
+   },
+   "Memorial Forest": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 16,
+    "report_name": "Memorial Forest"
+   },
+   "Middle Ferk's Run": {
     "category": "rotational",
-    "share": 0.5,
-    "open_days": 14,
+    "share": 0.25,
+    "open_days": 16,
+    "report_name": "Middle Ferk's"
+   },
+   "Mr Magoo": {
+    "category": "often",
+    "share": 0.625,
+    "open_days": 16,
+    "report_name": "Mr. Magoo"
+   },
+   "Upper Field": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Powder Bowl"
+   },
+   "Lower Field": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Powder Bowl"
+   },
+   "Divider Chute": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Powder Bowl"
+   },
+   "Summit Chute": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "Powder Bowl"
+   },
+   "Pro Course": {
+    "category": "often",
+    "share": 0.619,
+    "open_days": 21,
     "report_name": "Pro Course"
+   },
+   "Queens": {
+    "category": "always",
+    "share": 0.875,
+    "open_days": 16,
+    "report_name": "Queens"
    },
    "Quicksilver": {
     "category": "always",
     "share": 1.0,
-    "open_days": 17,
+    "open_days": 24,
     "report_name": "Quicksilver"
+   },
+   "Rolling Knolls": {
+    "category": "rotational",
+    "share": 0.312,
+    "open_days": 16,
+    "report_name": "Rolling Knolls"
+   },
+   "Sheooard": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 16,
+    "report_name": "Sheppard"
+   },
+   "Side Burn": {
+    "category": "always",
+    "share": 0.875,
+    "open_days": 16,
+    "report_name": "Sideburn"
+   },
+   "Snorting Elk": {
+    "category": "rotational",
+    "share": 0.533,
+    "open_days": 15,
+    "report_name": "Snorting Elk"
+   },
+   "Snorting Elk Bowl": {
+    "category": "rarely",
+    "share": 0.067,
+    "open_days": 15,
+    "report_name": "Snorting Elk Bowl"
+   },
+   "Snow Garden": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 14,
+    "report_name": "Snow Garden"
+   },
+   "Stump Farm": {
+    "category": "always",
+    "share": 1.0,
+    "open_days": 10,
+    "report_name": "Stump Farm"
+   },
+   "Sunnyside": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 16,
+    "report_name": "Sunnyside"
+   },
+   "The Doors": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 13,
+    "report_name": "The Doors"
+   },
+   "Narnia": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 12,
+    "report_name": "The Throne"
    },
    "Tinkerbell": {
     "category": "always",
     "share": 1.0,
-    "open_days": 17,
+    "open_days": 24,
     "report_name": "Tinkerbell"
    },
+   "Upper Arwine's": {
+    "category": "often",
+    "share": 0.714,
+    "open_days": 14,
+    "report_name": "Upper Arwine's"
+   },
    "Upper Ferk's Run": {
-    "category": "rarely",
-    "share": 0.067,
-    "open_days": 15,
+    "category": "rotational",
+    "share": 0.364,
+    "open_days": 22,
     "report_name": "Upper Ferk's"
+   },
+   "Wally's Way": {
+    "category": "rarely",
+    "share": 0.188,
+    "open_days": 16,
+    "report_name": "Wally's Way"
    },
    "West Face": {
     "category": "rarely",
-    "share": 0.143,
-    "open_days": 14,
+    "share": 0.238,
+    "open_days": 21,
     "report_name": "West Face"
+   },
+   "Willie's Run": {
+    "category": "never",
+    "share": 0.0,
+    "open_days": 15,
+    "report_name": "Willie's Run"
    }
   }
  }
