@@ -288,3 +288,9 @@
 2026-12-27 19:02:38Z collect 2026-12-27T19:02:31Z norquay (2026-12-27T13:02 local): 79 runs, 39 open, 17 groomed, report Sunday, December 27
 2026-12-27 19:02:40Z collect 2026-12-27T19:02:31Z copper (2026-12-27T12:02 local): 166 runs, 120 open, 39 groomed, report 2026-12-27 05:00:00
 2026-12-27 19:02:40Z log.csv: 19627 rows
+2026-12-28 00:10:14Z collect 2026-12-28T00:10:13Z sunshine (2026-12-27T18:10 local): 139 runs, 97 open, 45 groomed, report 2026-12-27T12:18:00-06:00
+2026-12-28 00:10:15Z collect 2026-12-28T00:10:13Z louise (2026-12-27T18:10 local): 171 runs, 99 open, 26 groomed, report 2026-12-27T11:07:29Z
+2026-12-28 00:10:17Z collect 2026-12-28T00:10:13Z crystal (2026-12-27T16:10 local): 86 runs, 82 open, 35 groomed, report 2026-12-27T14:03:56-0800
+2026-12-28 00:10:17Z collect 2026-12-28T00:10:13Z norquay (2026-12-27T18:10 local): 79 runs, 39 open, 17 groomed, report Sunday, December 27
+2026-12-28 00:10:19Z collect 2026-12-28T00:10:13Z copper (2026-12-27T17:10 local): 166 runs, 122 open, 39 groomed, report 2026-12-27 05:00:00
+2026-12-28 00:10:20Z log.csv: 19627 rows
