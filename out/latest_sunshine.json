@@ -2,8 +2,8 @@
  "format": "banfftrack/1",
  "resort": "sunshine",
  "name": "Banff Sunshine Village",
- "fetched_at": "2026-12-29T19:01:45Z",
- "local_time": "2026-12-29T13:01:45-06:00",
+ "fetched_at": "2026-12-29T19:39:56Z",
+ "local_time": "2026-12-29T13:39:56-06:00",
  "date": "2026-12-29",
  "slot": "13:00",
  "ok": true,
@@ -3631,8 +3631,8 @@
    "source": "open-meteo",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.1145%2C51.0786%2C51.071&longitude=-115.7625%2C-115.782%2C-115.8056&elevation=1660%2C2160%2C2730&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cfreezing_level_height%2Cvisibility&past_days=7&forecast_days=3&timezone=GMT&wind_speed_unit=kmh",
    "http_status": 200,
-   "bytes": 57324,
-   "sha256": "5e93c4f91315cc5f5656b4c830e210c2242afb5059fea2f3591090d70cd69960",
+   "bytes": 57325,
+   "sha256": "ca8d8b51e084c3a091eed5b880eda46a34f79afe66d8396007dc6a41a88195b3",
    "error": null
   }
  ],

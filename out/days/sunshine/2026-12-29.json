@@ -6,8 +6,8 @@
  "slots": [
   "13:00"
  ],
- "first_check": "2026-12-29T19:01:45Z",
- "last_check": "2026-12-29T19:01:45Z",
+ "first_check": "2026-12-29T19:39:56Z",
+ "last_check": "2026-12-29T19:39:56Z",
  "lifts": [
   {
    "id": "105",
@@ -2384,7 +2384,7 @@
  "hourly": [
   {
    "slot": "13:00",
-   "fetched_at": "2026-12-29T19:01:45Z",
+   "fetched_at": "2026-12-29T19:39:56Z",
    "ok": true,
    "counts": {
     "reported": {
