@@ -306,3 +306,14 @@
 2026-12-29 21:28:01Z collect 2026-12-29T21:27:59Z norquay (2026-12-29T15:27 local): 79 runs, 43 open, 17 groomed, report Tuesday, December 29
 2026-12-29 21:28:02Z collect 2026-12-29T21:27:59Z copper (2026-12-29T14:27 local): 166 runs, 135 open, 42 groomed, report 2026-12-29 05:00:00
 2026-12-29 21:28:02Z log.csv: 20914 rows
+2026-12-30 20:52:00Z collect 2026-12-30T20:51:59Z sunshine (2026-12-30T14:51 local): 139 runs, 103 open, 53 groomed, report 2026-12-30T09:40:00-06:00
+  ERROR open-meteo: HTTP 429
+2026-12-30 20:52:00Z collect 2026-12-30T20:51:59Z louise (2026-12-30T14:51 local): 176 runs, 106 open, 24 groomed, report 2026-12-30T11:18:17Z
+  ERROR open-meteo: HTTP 429
+2026-12-30 20:52:01Z collect 2026-12-30T20:51:59Z crystal (2026-12-30T12:51 local): 86 runs, 86 open, 34 groomed, report 2026-12-30T10:06:15-0800
+  ERROR open-meteo: HTTP 429
+2026-12-30 20:52:02Z collect 2026-12-30T20:51:59Z norquay (2026-12-30T14:51 local): 79 runs, 43 open, 17 groomed, report Wednesday, December 30
+  ERROR open-meteo: HTTP 429
+2026-12-30 20:52:02Z collect 2026-12-30T20:51:59Z copper (2026-12-30T13:51 local): 166 runs, 129 open, 42 groomed, report 2026-12-30 05:00:00
+  ERROR open-meteo: HTTP 429
+2026-12-30 20:52:02Z log.csv: 21560 rows
